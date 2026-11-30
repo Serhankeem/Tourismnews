@@ -60,6 +60,9 @@ def compose(code, snapshot, output, cfg, macro_config=None,monthly_authority=Non
         verify_public(snapshot,code,macro_config=macro_config,monthly_authority=monthly_authority,at=at)
         if hashes(candidate,[str(Path(n).relative_to('site')) for n in cfg['public_files']])!={str(Path(n).relative_to('site')):v for n,v in hashes(snapshot,cfg['public_files']).items()}:
             raise ValidationError('pages_copy_changed')
+        # Bind this exact, twice-validated public snapshot to its Pages HTML. No ledger writes.
+        from .macro_integrity import stamp
+        stamp(candidate)
         if output.exists():os.replace(output,backup)
         try:os.replace(candidate,output)
         except Exception:

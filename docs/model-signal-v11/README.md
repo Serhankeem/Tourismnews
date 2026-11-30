@@ -1,5 +1,7 @@
 # Model Signal v1.1 — 공표 시차 대응 운영 후보
 
+> 아래는 PR #73의 연구·검수 시점 기록이다. 후속 브라우저 운영 연결은 [production-integration.md](production-integration.md)를 참고한다.
+
 2026-11-27 KST · main `683ae241` 기준. **채택안은 기존 정확한 산식 + 마지막 공통 기준월 정렬**이다. 신규 판본은 `model-signal-v1.1.0-draft`이며 운영 등록부·홈·상세·월간 발행물에는 연결하지 않았다. 현재 운영 v1.0의 산식·판본·판정 로직은 그대로다.
 
 ## 실제 입력과 재현

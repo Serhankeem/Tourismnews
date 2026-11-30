@@ -8,7 +8,7 @@ try{
   const page=await browser.newPage({viewport:{width,height:1000},reducedMotion:'reduce'}),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.clock.install({time:new Date('2026-11-20T08:30:00Z')});await page.goto(base+'/#weather-simulator');
   await page.waitForFunction(()=>window.MarketSignalUI?.result?.status==='observed');
-  const result=await page.evaluate(()=>MarketSignalUI.result);assert.equal(result.model_version,'model-signal-v1.0.0');assert.equal(result.reference_period,'2026-09');
+  const result=await page.evaluate(()=>MarketSignalUI.result);assert.equal(result.model_version,'model-signal-v1.1.0');assert.equal(result.reference_period,'2026-09');
   assert.equal(await page.locator('#weather-score').textContent(),result.score_display);assert.equal(await page.locator('#home-weather-score').textContent(),result.score_display);
   assert.equal(await page.locator('#s-arrivals,#s-spend,#s-air,#reset-weather').count(),0);
   assert.equal(await page.locator('#weather-page-title').textContent(),'관광시장 모델 · 공식 관측');

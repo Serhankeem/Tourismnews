@@ -46,7 +46,7 @@ try{for(const width of [320,390,768,1024,1440]){
    await assertSharedModel(page);
   }
   if(route==='macro'){
-   const db=await page.evaluate(()=>MacroMonitor.database);assert.equal(db.indicators.filter(i=>i.connected).reduce((n,i)=>n+i.observations.length,0),621);
+   const db=await page.evaluate(()=>MacroMonitor.database);assert.deepEqual(db,await(await page.request.get(base+'/data/macro.json')).json());
    assert.equal(await page.locator('#page-macro').count(),1);assert.ok(await page.locator('#chart-macro svg').count());
    await nav(page,'weather');if(compact)await menu.click();await weather.click();await page.locator('#weather-submenu a[href="#macro"]').click();assert.equal(await page.locator('#page-macro').isVisible(),true);
   }
@@ -61,5 +61,5 @@ try{for(const width of [320,390,768,1024,1440]){
  for(const route of ['weather','weather-simulator','macro']){await page.goto(base+'/#'+route);await page.reload();assert.equal(await page.locator('#'+(route==='macro'?'page-macro':route==='weather'?'weather-monthly':'weather-legacy')).isVisible(),true);}
  await nav(page,'news');assert.equal(await weather.getAttribute('aria-current'),null);assert.equal(await news.getAttribute('aria-current'),'true');
  assert.deepEqual(errors,[]);await page.close();
-}console.log('PASS Step 19.5: five widths; both disclosures/native Enter+Space/ArrowDown/Escape/Tab/outside click/mobile; all weather routes/direct/reload/history/active states; monthly reader; 621 Macro; shared model/no manual controls; WCAG 2 A/AA+2.1 AA if AXE_PATH supplied');
+}console.log('PASS Step 19.5: five widths; both disclosures/native Enter+Space/ArrowDown/Escape/Tab/outside click/mobile; all weather routes/direct/reload/history/active states; monthly reader; exact current Macro; shared model/no manual controls; WCAG 2 A/AA+2.1 AA if AXE_PATH supplied');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});
