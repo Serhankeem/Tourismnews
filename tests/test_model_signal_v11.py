@@ -43,5 +43,6 @@ class ModelSignalV11Tests(unittest.TestCase):
     def test_preview_assets_are_not_in_operating_pages_allowlist(self):
         root=Path(__file__).resolve().parents[1]
         config=json.loads((root/'pipeline.json').read_text())
-        self.assertFalse(any('v11' in p for p in config['static_public_files']))
-        self.assertNotIn('v11',(root/'site/index.html').read_text())
+        self.assertEqual([p for p in config['static_public_files'] if 'v11' in p], ['market-signal-v11.js'])
+        self.assertNotIn('preview/', (root/'site/index.html').read_text())
+        self.assertFalse(any('preview/' in p for p in config['static_public_files']))

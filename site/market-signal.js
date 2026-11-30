@@ -4,20 +4,31 @@
  const entries=window.MarketSignalModel.CONFIG.indicators,byId=Object.fromEntries(entries.map(e=>[e.id,e]));
  const weight=id=>{const w=byId[id].weight;return 100*w.numerator/w.denominator;};
  const weather={rain:'비',cloudy:'흐림',partly:'구름 조금',sunny:'맑음'};
- const reasons={verified_database_required:'검증된 공식 통계를 확인할 수 없습니다.',series_not_connected:'두 핵심 계열이 모두 연결되지 않았습니다.',latest_period_unavailable:'최신 기준월을 확인할 수 없습니다.',latest_period_mismatch:'두 핵심 계열의 최신 기준월이 다릅니다.',insufficient_reference_history:'39개월 연속 원값과 24개월 참조 분포가 필요합니다.',missing_observation:'필수 월의 관측치가 누락됐습니다.',zero_yoy_denominator:'전년 같은 월의 비교 분모가 0입니다.',degenerate_reference_distribution:'참조 분포에 변동이 없어 상대 위치를 판단하지 않습니다.',tourgo_scope_exceeded:'현재 허용된 TOURGO 기간을 벗어났습니다.',stale_reference_period:'통계 기준월이 모델의 허용 시차를 넘었습니다.',future_or_incomplete_month:'완료되지 않은 월은 계산하지 않습니다.',backtest_failed:'회고 계산의 검증 조건을 충족하지 못했습니다.',macro_load_failed:'새 공식 데이터 확인에 실패해 모델 판정을 유보합니다.'};
+ const reasons={verified_database_required:'검증된 공식 통계를 확인할 수 없습니다.',series_not_connected:'두 핵심 계열이 모두 연결되지 않았습니다.',latest_period_unavailable:'최신 기준월을 확인할 수 없습니다.',target_common_month_unavailable:'예상 공통 기준월의 관측치가 누락돼 이전 월로 후퇴하지 않고 유보합니다.',macro_integrity_missing:'검증된 Pages의 원장 무결성 정보를 확인할 수 없습니다.',macro_integrity_mismatch:'공식 원장과 Pages의 검증 해시가 일치하지 않습니다.',macro_integrity_unavailable:'원장 무결성 검증을 완료하지 못했습니다.',insufficient_reference_history:'39개월 연속 원값과 24개월 참조 분포가 필요합니다.',missing_observation:'필수 월의 관측치가 누락됐습니다.',zero_yoy_denominator:'전년 같은 월의 비교 분모가 0입니다.',degenerate_reference_distribution:'참조 분포에 변동이 없어 상대 위치를 판단하지 않습니다.',tourgo_scope_exceeded:'현재 허용된 TOURGO 기간을 벗어났습니다.',stale_reference_period:'통계 기준월이 모델의 허용 시차를 넘었습니다.',future_or_incomplete_month:'완료되지 않은 월은 계산하지 않습니다.',backtest_failed:'회고 계산의 검증 조건을 충족하지 못했습니다.',macro_load_failed:'새 공식 데이터 확인에 실패해 모델 판정을 유보합니다.'};
  const pct=s=>{const n=Number(s);return Number.isFinite(n)?(n>0?'+':'')+n.toFixed(2)+'%':'비교 자료 없음';};
  const fixed=s=>Number(s).toFixed(2);
- let result=null;
+ let result=null,lastInput=null,lastKey=null,computations=0;
  function analysisMonth(){const parts=new Intl.DateTimeFormat('en',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit'}).formatToParts(new Date());return parts.find(p=>p.type==='year').value+'-'+parts.find(p=>p.type==='month').value;}
  function render(db,context={}){
-  const model=window.MarketSignalModel;
-  result=model.run(context.failed?null:db,{as_of_period:analysisMonth()});
-  if(context.failed)result={...result,reason:'macro_load_failed'};
+  const model=window.MarketSignalV11,asOf=analysisMonth(),usable=!context.failed&&context.integrity?.verified;
+  const key=asOf+'|'+(context.integrity?.sha256||'')+'|'+(context.failed?context.failureReason:'')+'|'+!!usable;
+  if(db!==lastInput||key!==lastKey||!result){
+   result=model.run(usable?db:null,{as_of_period:asOf});computations++;
+   if(context.failed)result={...result,reason:context.failureReason||'macro_load_failed'};
+   else if(db&&!usable)result={...result,reason:'macro_integrity_missing'};
+   result={...result,input_sha256:usable?context.integrity.sha256:null};lastInput=db;lastKey=key;
+  }
   const ready=result.status==='observed',title=ready?weather[result.weather]:'모델 판정 유보',score=ready?result.score_display:'—';
   for(const prefix of ['','home-']){el(prefix+'weather-title').textContent=title;el(prefix+'weather-score').textContent=score;}
   el('weather-description').textContent=ready?'방한 수요·일반여행수입의 평활 성장률을 과거 분포와 비교한 자체 부분 신호입니다. 관광시장 전체의 경기 판정이 아닙니다.':(reasons[result.reason]||'입력의 정의·단위·출처·비교 수치를 검증하지 못했습니다.');
   el('home-weather-description').textContent=ready?'과거 대비 상대 성장 신호입니다. 시장 전체의 경기 수준이나 미래 예측이 아닙니다.':el('weather-description').textContent;
-  const reference=`기준 ${result.reference_period||'미확인'} · ${result.model_version}`;
+  const period=p=>p?/^\d{4}-\d{2}$/.test(p)?Number(p.slice(0,4))+'년 '+Number(p.slice(5))+'월':'미확인':'미확인';
+  const reference=`기준 ${period(result.reference_period)} · v1.1 (${result.model_version})`;
+  const latest=result.latest_observation_periods||{},labels={kto_inbound:'방한객',kto_tourism_receipts:'일반여행수입'};
+  const latestText=Object.entries(latest).map(([id,p])=>`${labels[id]}은 ${period(p)}까지 확인`).join(', ');
+  const alignment=ready?(result.alignment_reason==='latest_months_aligned'?`${latestText}되어 같은 기준월로 진단했습니다.`:`${latestText}되어 마지막 공통 기준월로 진단했습니다.`):'';
+  el('model-alignment').textContent=alignment;
+  el('home-model-alignment').textContent=ready?(result.alignment_reason==='latest_months_aligned'?'두 통계의 최신월이 일치합니다.':`방한 ${period(latest.kto_inbound)} · 수입 ${period(latest.kto_tourism_receipts)} → 공통 기준월 사용`):'';
   el('model-reference').textContent=reference;el('home-model-reference').textContent=reference;
   const status=el('model-signal-status');status.textContent=ready?'공식 관측 기반 부분 신호 · 실험 모델':el('weather-description').textContent;status.dataset.status=result.status;status.dataset.reason=result.reason||'';
   document.querySelectorAll('.weather-panel,.weather-result').forEach(n=>n.dataset.weather=ready?result.weather:'withheld');
@@ -28,6 +39,6 @@
   const warnings=new Set(result.axes.flatMap(a=>a.warnings));
   el('model-warnings').textContent=[warnings.has('pandemic_baseline_in_reference')?'비교에 코로나19 기저가 포함됩니다.':'',warnings.has('ties_can_be_revision_sensitive')?'동률 참조값이 있어 작은 정정도 상대 위치를 바꿀 수 있습니다.':'',warnings.has('outside_reference_range')?'평활 성장률이 참조 분포 범위 밖에 있습니다.':'',warnings.has('revised_input_vintage')?'정정된 원값이 포함됩니다.':'',context.healthUnknown?'수집 상태 확인이 제한됩니다.':'','항공·고용·내국인 카드소비·산업 활동은 모델에 포함되지 않습니다.'].filter(Boolean).join(' ');
  }
- window.MarketSignalUI={render,get result(){return result;}};
+ window.MarketSignalUI={render,get result(){return result;},get computations(){return computations;}};
  render(null);
 })();

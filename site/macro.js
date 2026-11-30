@@ -2,6 +2,7 @@
 (() => {
  const el=id=>document.getElementById(id),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
  const core=[['kto_inbound','방한 외래관광객 수'],['kto_outbound','국민 해외관광객 수'],['kto_tourism_receipts','관광수입'],['kto_tourism_expenditure','관광지출']];
+ let integrity=null,loadFailureReason=null;
  let db=null,health=null,loading=false,failed=false,healthUnknown=false,metric='kto_inbound',range=36;
  const fmt=n=>Number(n).toLocaleString('ko-KR'),pct=window.PercentageUI.html;
  const money=i=>i?.value_kind==='money_nonnegative'&&i?.unit==='US$';
@@ -129,19 +130,35 @@
    el('macro-registry').innerHTML=db.indicators.map(i=>`<div class="source-row macro-registry-row"><div class="macro-registry-heading"><b>${esc(i.name)}</b><span class="pill ${i.connected?'':'amber'}">${esc(sourceState(i))}</span></div><p>${esc(i.publisher)} · ${i.frequency==='A'?'연간':'월간'} · ${esc(unit(i))}${money(i)?' (원장 US$)':''}<br>최신 기준 ${esc(i.latest_period||'미연동')} · 최종 수집 ${esc(date(i.latest?.last_collected_at))}</p><details><summary>정의·집계 기준</summary>${esc(i.definition)}${!i.connected?'<p>'+esc(i.reason||'자료 경로 확인 필요')+'</p>':''}</details>${link(i.source_url,'공식 출처')}</div>`).join('');
   }
   renderCharts();
-  window.MarketSignalUI?.render(db,{failed,healthUnknown});
+  window.MarketSignalUI?.render(db,{failed,healthUnknown,integrity,failureReason:loadFailureReason});
   window.DataObservation?.render(db,health,failed||healthUnknown);
   window.MarketObservation?.render(db, sourceState);
  }
  async function load(){
   if(loading)return;loading=true;
   try{
-   const r=await fetch('./data/macro.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('macro_not_available');const candidate=await r.json();
-   if(candidate.schema_version!==1||candidate.mode!=='verified_official_statistics'||!Array.isArray(candidate.indicators)||candidate.indicators.some(i=>!Array.isArray(i.observations)||(i.connected&&(!i.latest?.comparisons||!i.observations.some(o=>o.period===i.latest.period&&o.value===i.latest.value)))||i.observations.some(o=>!Number.isSafeInteger(o.value)||o.value<0||(money(i)?(!['kto_tourism_receipts','kto_tourism_expenditure'].includes(i.id)||!financialValid(i,o)):(o.verification_status!=='official_file_validated'||i.unit!=='명')))))throw Error('macro_invalid');
+   const r=await fetch('./data/macro.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('macro_not_available');const raw=await r.arrayBuffer();
+   const currentPin=()=>{const nodes=document.querySelectorAll('meta[name="macro-snapshot-sha256"]');return nodes.length===1&&nodes[0].dataset.contract==='macro-bytes-sha256-v1'?nodes[0].content:'';};
+   let expected=currentPin();
+   const error=code=>Object.assign(Error(code),{integrityCode:code});
+   if(!/^[a-f0-9]{64}$/.test(expected))throw error('macro_integrity_missing');
+   if(!globalThis.crypto?.subtle)throw error('macro_integrity_unavailable');
+   const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),b=>b.toString(16).padStart(2,'0')).join('');
+   if(actual!==expected){
+    // A running page may predate a normal publication. Refresh ONLY the build's pin, not Macro.
+    const pinResponse=await fetch('./index.html?macro_integrity='+Date.now(),{cache:'no-store'});
+    if(!pinResponse.ok)throw error('macro_integrity_unavailable');
+    const doc=new DOMParser().parseFromString(await pinResponse.text(),'text/html'),nodes=doc.querySelectorAll('meta[name="macro-snapshot-sha256"]');
+    expected=nodes.length===1&&nodes[0].dataset.contract==='macro-bytes-sha256-v1'?nodes[0].content:'';
+    if(!/^[a-f0-9]{64}$/.test(expected)||actual!==expected)throw error('macro_integrity_mismatch');
+   }
+   const candidate=JSON.parse(new TextDecoder().decode(raw));
+   if(candidate.schema_version!==1||candidate.mode!=='verified_official_statistics'||!Array.isArray(candidate.indicators)||candidate.indicators.some(i=>!Array.isArray(i.observations)||(i.connected&&(!i.latest?.comparisons||(i.frequency==='M'&&(!Array.isArray(i.latest.comparisons.ytd_range)||i.latest.comparisons.ytd_range.length!==2))||!i.observations.some(o=>o.period===i.latest.period&&o.value===i.latest.value)))||i.observations.some(o=>!Number.isSafeInteger(o.value)||o.value<0||(money(i)?(!['kto_tourism_receipts','kto_tourism_expenditure'].includes(i.id)||!financialValid(i,o)):(o.verification_status!=='official_file_validated'||i.unit!=='명')))))throw Error('macro_invalid');
    if(!tourgoPairValid(candidate))throw Error('tourgo_pair_invalid');
-   db=candidate;failed=false;healthUnknown=false;
+   db=window.MarketSignalRegistry.freeze(candidate);integrity={verified:true,sha256:actual};failed=false;loadFailureReason=null;healthUnknown=false;
+   document.querySelector('meta[name="macro-snapshot-sha256"]').content=expected;
    try{const h=await fetch('./data/macro_health.json?v='+Date.now(),{cache:'no-store'});if(!h.ok)throw Error();health=await h.json();}catch(_){healthUnknown=true;}
-  }catch(_){failed=true;}
+  }catch(e){failed=true;loadFailureReason=e.integrityCode||'macro_load_failed';}
   finally{loading=false;render();}
  }
  el('macro-metric').addEventListener('change',e=>{metric=e.target.value;render();});el('macro-range').addEventListener('change',e=>{range=Number(e.target.value);renderCharts();});

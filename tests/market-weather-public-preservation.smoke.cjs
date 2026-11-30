@@ -9,7 +9,8 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
       page.on('pageerror',e=>errors.push(e.message));await page.goto(base);
       await page.waitForFunction(()=>MacroMonitor?.database&&document.querySelector('#market-demand-chart svg'));
       const db=await page.evaluate(()=>MacroMonitor.database),connected=db.indicators.filter(i=>i.connected);
-      assert.equal(connected.length,9);assert.equal(connected.reduce((n,i)=>n+i.observations.length,0),621);
+      assert.equal(connected.length,9);
+      const served=await(await page.request.get(base+'/data/macro.json')).json();assert.deepEqual(db,served);
       assert.ok(connected.every(i=>i.id.startsWith('kto_')));
       for(const id of ['kto_inbound','kto_outbound','kto_tourism_receipts','kto_tourism_expenditure']){
         const i=db.indicators.find(i=>i.id===id);
@@ -32,6 +33,6 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
       assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);assert.deepEqual(errors,[]);
       await page.close();
     }
-    console.log('PASS: current public Macro 9 connected/621 exact observations; four core cards; financial separation; chart/failure preservation; shared model/no manual controls; four widths; no Preview assets');
+    console.log('PASS: current public Macro 9 connected/exact current observations; four core cards; financial separation; chart/failure preservation; shared model/no manual controls; four widths; no Preview assets');
   }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});
