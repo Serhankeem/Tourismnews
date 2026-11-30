@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T22:57:38+09:00",
+  "checked_at": "2026-12-01T00:43:15+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -1742,6 +1742,70 @@
       "decision": "publish"
     },
     {
+      "id": "f64e8983af935d144b",
+      "title": "외국인 환자 200만 명…의료관광, ‘병원 밖 소비’가 과제",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500843",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "a33f9e9e4f5ca98153",
+      "title": "호텔 객실 부족, 모텔로 해결?…2,000곳 전환 시 1만8,800실 효과",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500842",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "호텔객실"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "027886da7ecca7b9cc",
+      "title": "성수기를 피해 짧게, 콘텐츠 따라 빠르게…2027년 여행의 변화",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500841",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "f6abeb82b0fc05e2e0",
       "title": "한국서 팔리는 해외 OTA 항공권, 관리는 사각지대?",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500776",
@@ -2176,114 +2240,6 @@
         "signals": [],
         "impact_targets": [],
         "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "ea38e13ceb6d28b82f",
-      "title": "중국 여행, 저가 경쟁 넘어 프리미엄 상품에 눈길",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500710",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9cd679bde379269b4b",
-      "title": "한국인의 뉴욕 사랑은 여전… 올해 45만 명 돌파 전망",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500763",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "f16fbc228b1edc5131",
-      "title": "ITB 차이나, 한국 바이어 초청 확대…항공료 최대 750달러 지원",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500744",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "552331517d3f8d0b55",
-      "title": "이 대통령, 문관부 장관 후보자로 강유정 청와대 수석대변인 지명",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500775",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "300830e995fbc27066",
-      "title": "인천공항공사 박남춘 신임 사장 취임…여객 9,000만 명 목표",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500771",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "aca69e3a96b5de16ee",
-      "title": "THE 50 BEST RESTAURANTS LATIN AMERICA 2026, 51~100위 명단 발표",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500781",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     },
@@ -4130,6 +4086,114 @@
       "decision": "exclude"
     },
     {
+      "id": "fdd8b21311ad69feff",
+      "title": "The Leela Expands Its Leisure Portfolio with Two New Signings in The Andaman and Nicobar Islands",
+      "url": "https://www.hospitalitynet.org/news/4135755/the-leela-expands-its-leisure-portfolio-with-two-new-signings-in-the-andaman-and-nicobar-islands",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "735c65ca0b2bc2de0b",
+      "title": "LW Hospitality Advisors (LWHA) Q3 2026 Major U.S. Hotel Sales Survey & Lodging Sector Overview",
+      "url": "https://www.hospitalitynet.org/opinion/4135754/lw-hospitality-advisors-lwha-q3-2026-major-us-hotel-sales-survey-lodging-sector-overview",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "3cd1f4a7571cef881c",
+      "title": "Amadeus Delphi products to enhance the Groups & Events experience across IHG Hotels & Resorts’ global portfolio",
+      "url": "https://www.hospitalitynet.org/news/4135753/amadeus-delphi-products-to-enhance-the-groups-events-experience-across-ihg-hotels-resorts-global-portfolio",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "41f401d7f619d25973",
+      "title": "Introducing the HSMAI Europe Lifetime Achievement Award",
+      "url": "https://www.hospitalitynet.org/news/4135752/introducing-the-hsmai-europe-lifetime-achievement-award",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9c9ea886dd8d1cbeff",
+      "title": "Building HSMAI in Türkiye",
+      "url": "https://www.hospitalitynet.org/news/4135751/building-hsmai-in-turkiye",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d7dba49a621a5e877f",
+      "title": "WorldHotels GB unveils new loyalty programme",
+      "url": "https://www.hospitalitynet.org/news/4135750/worldhotels-gb-unveils-new-loyalty-programme",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "6474af8b2298d4e6d5",
       "title": "Trump Hotels Returns to Growth With Middle East and Asian Expansion",
       "url": "https://www.hospitalitynet.org/external/4135747/trump-hotels-returns-to-growth-with-middle-east-and-asian-expansion",
@@ -4339,9 +4403,9 @@
       "decision": "exclude"
     },
     {
-      "id": "331ccef39ea2c65eca",
-      "title": "Thoughtful Design and Sleep Amenities with Chris Norton of Equinox Hotels",
-      "url": "https://www.hospitalitynet.org/opinion/4135131/thoughtful-design-and-sleep-amenities-with-chris-norton-of-equinox-hotels",
+      "id": "1aa07caabe6aa937ec",
+      "title": "Guests Don't Rate Your Spa. They Rate Your Hotel.",
+      "url": "https://www.hospitalitynet.org/opinion/4135670/guests-dont-rate-your-spa-they-rate-your-hotel",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4375,119 +4439,9 @@
       "decision": "exclude"
     },
     {
-      "id": "1aa07caabe6aa937ec",
-      "title": "Guests Don't Rate Your Spa. They Rate Your Hotel.",
-      "url": "https://www.hospitalitynet.org/opinion/4135670/guests-dont-rate-your-spa-they-rate-your-hotel",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "0711614a359ed2d9c5",
-      "title": "From More to Better: Minor Hotels Travel Trends Report 2027 Charts the Rise of the Deliberate Traveller",
-      "url": "https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e30392db69ab88ba64",
-      "title": "Your hotel can be ChatGPT’s source while Expedia buys the ad",
-      "url": "https://www.hospitalitynet.org/opinion/4135733/your-hotel-can-be-chatgpts-source-while-expedia-buys-the-ad",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "41db6217ad9d292558",
-      "title": "How to Specify Repeatable Guestroom Vanities and Wardrobes Before Production Starts",
-      "url": "https://www.hospitalitynet.org/opinion/4135732/how-to-specify-repeatable-guestroom-vanities-and-wardrobes-before-production-starts",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "general_industry_howto_not_operating_news"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "일반적인 방법 안내 제목은 실제 산업 변화 뉴스로 간주하지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "60f48adfc1d2f4d274",
-      "title": "Hotel Tech’s Shelf Reaches 1,900 Products, Everyone Courts the Small-Company Traveler, and Promises Go Missing Between Sales and Operations",
-      "url": "https://www.hospitalitynet.org/editorial/4135730/hotel-techs-shelf-reaches-1900-products-everyone-courts-the-small-company-traveler-and-promises-go-missing-between-sales-and-operations",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "40b80c42f6a2106eeb",
-      "title": "The technology of independent luxury: why Small Luxury Hotels of the World likes to keep things simple",
-      "url": "https://www.hospitalitynet.org/opinion/4135729/the-technology-of-independent-luxury-why-small-luxury-hotels-of-the-world-likes-to-keep-things-simple",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9e34221c51b8375ef8",
-      "title": "Your Best Client Didn’t Leave Because of Rate",
-      "url": "https://www.hospitalitynet.org/opinion/4134967/your-best-client-didnt-leave-because-of-rate",
+      "id": "331ccef39ea2c65eca",
+      "title": "Thoughtful Design and Sleep Amenities with Chris Norton of Equinox Hotels",
+      "url": "https://www.hospitalitynet.org/opinion/4135131/thoughtful-design-and-sleep-amenities-with-chris-norton-of-equinox-hotels",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
