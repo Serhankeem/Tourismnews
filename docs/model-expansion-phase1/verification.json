@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "audit_date_kst": "2026-12-01",
+  "base_main": "e64793232993fdaf84b5d71005f18e22e80edff0",
+  "audit_code_sha256": "efd97c1d63ccf994a0e49704c0583f8d8411c9ab1826c7755763ff2bdc0621cd",
+  "status": "needs_targeted_validation",
+  "operational_model_modified": false,
+  "correlations_computed": false,
+  "model_B_computed": false,
+  "new_statistical_original_downloads": 0,
+  "new_authenticated_api_requests": 0,
+  "reused_ecos": {
+    "original_response_pages": 63,
+    "baseline_fingerprints": 628,
+    "series": 9
+  },
+  "c10": {
+    "observations": 69,
+    "period": [
+      "2021-01",
+      "2026-09"
+    ],
+    "decimal_precision_preserved": true,
+    "duplicates": 0,
+    "missing": 0,
+    "negative": 0,
+    "zero": 0,
+    "finite_values": 69,
+    "positive_range_checked": true,
+    "exact_min_max_retained_privately": true,
+    "continuous_39_months": true,
+    "technical_39_month_target_count": 31,
+    "yoy_comparable_months": 57,
+    "codes_observed_in_retained_ecos_response": [
+      "901Y038",
+      "I51ADA",
+      "2"
+    ],
+    "unit": "2020=100",
+    "current_kosis_table_and_item_codes_verified": false,
+    "original_publication_dates_verified": false,
+    "original_finality_verified": false,
+    "aggregate_sha256": "5aab7182e8356d59f5bdfb6671489fabc8dfc40a5e37b3c174f2527d34a2b6d9",
+    "first_collected_utc": "2026-11-12T06:42:04.574460+00:00",
+    "last_collected_utc": "2026-11-12T06:42:11.119309+00:00"
+  },
+  "crosscheck": {
+    "republication_pdf_sha256": "89ab92638699d01a7d111e07ce7c46cebad7f34827a417dba1ce6b96044497d1",
+    "republication_months_compared": 3,
+    "periods": [
+      "2022-11",
+      "2023-10",
+      "2023-11"
+    ],
+    "matches": 0,
+    "discrepancies": 3,
+    "direct_kosis_level_months_compared": 0,
+    "direct_primary_unverified_months": 69,
+    "new_primary_files": 0,
+    "prior_extraction_reproduced": true,
+    "source_pdf_pages_visually_reviewed": [
+      1,
+      2
+    ],
+    "cause": "unconfirmed",
+    "uniform_conversion_factor_supported": false
+  },
+  "rights": {
+    "kosis_domestic_statistics_attribution_basis_reconfirmed": true,
+    "kosis_guidance": "https://kosis.kr/serviceInfo/useGuide.do",
+    "existing_ecos_rights_capture_hashes_rechecked": true,
+    "new_collection_or_publication_approval": false
+  },
+  "retained_model_A": {
+    "model_version": "model-signal-v1.1.0",
+    "data_commit": "f8a908638cdce0e1f7bb6e9b171185c638376489",
+    "macro_sha256": "4742bc169e0a296eb4e5d49fd2a6185508fbfa802bc34865afca3846b9ed2d4d",
+    "model_source_sha256": "af7c62ce687e17401cf5256ce8c1551caff48ef5c622ca053d81e21675d648a4",
+    "analysis_period": "2026-12",
+    "reference_period": "2026-09",
+    "score_display": "62.50",
+    "lag_months": 3,
+    "mode": "retrospective_current_vintage",
+    "historical_as_of_verified": false
+  },
+  "local_regression": {
+    "existing_js_tests_passed": 61
+  },
+  "category_counts": {
+    "1": 1,
+    "4": 2,
+    "3": 11,
+    "2": 4
+  },
+  "asset_inventory": [
+    {
+      "candidate_id": "C01",
+      "name": "국민 해외출국",
+      "category": 1,
+      "current_reading_scope": "Two retained official KTO XLSX files reopened and hashes matched; prior 69-month value checks retained, not re-parsed this phase.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C02",
+      "name": "내국인 국내여행 횟수",
+      "category": 4,
+      "current_reading_scope": "Retained survey PDF hash matched; prior 42-month normalization only; six-month lag in December; earlier aggregate differences preserved.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C03",
+      "name": "내국인 국내여행 숙박일수",
+      "category": 3,
+      "current_reading_scope": "Target overnight-month table not extracted; do not transfer C02 validation.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C04",
+      "name": "외국인 관광 카드소비",
+      "category": 3,
+      "current_reading_scope": "No original file retained for this target; normal login/download and provider conditions required.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C05",
+      "name": "내국인 외지인 관광 카드소비",
+      "category": 3,
+      "current_reading_scope": "No original file retained for this target; national total and provider rights/definitions unverified.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C06",
+      "name": "국내여행 지출액",
+      "category": 3,
+      "current_reading_scope": "Target monthly survey expenditure table not verified; receipts are not a substitute.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C07",
+      "name": "전국 국제선 운항편수",
+      "category": 3,
+      "current_reading_scope": "Six statistical airport files and three supporting PDFs hashes matched; no fresh numeric reparse; joint reuse/collection terms unresolved.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C08",
+      "name": "국제선 공급좌석",
+      "category": 3,
+      "current_reading_scope": "No supply-seat original; operations not a substitute.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C09",
+      "name": "관광숙박업 가용 객실수",
+      "category": 4,
+      "current_reading_scope": "Identified annual/year-end stock and no-derivatives conditions unsuitable for this monthly transformation.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C10",
+      "name": "숙박업 생산지수",
+      "category": 2,
+      "current_reading_scope": "69 ECOS levels rechecked, 3 old republication discrepancies persist, current KOSIS mapping/direct levels unavailable.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C11",
+      "name": "예술·스포츠·여가 생산지수",
+      "category": 2,
+      "current_reading_scope": "69 ECOS originals rechecked; full independent crosscheck and tourism scope remain incomplete.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C12",
+      "name": "숙박업 월별 피보험자",
+      "category": 3,
+      "current_reading_scope": "No original file; lodging-only industry classification, export and table-specific scope needed.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C13",
+      "name": "원·달러 월평균 환율",
+      "category": 2,
+      "current_reading_scope": "70 ECOS originals and 38 prior official PDF byte hashes matched; existing one difference and one precision-limited month preserved; PDF numbers not re-extracted.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C14",
+      "name": "숙박서비스 CPI",
+      "category": 2,
+      "current_reading_scope": "70 ECOS originals rechecked; independent crosscheck/base-year issues remain.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C15",
+      "name": "한국은행 기준금리",
+      "category": 3,
+      "current_reading_scope": "No target observations acquired; existing BOK attribution permission retained; mapping/approved authenticated access not validated.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C16",
+      "name": "여행비 지출전망 CSI",
+      "category": 3,
+      "current_reading_scope": "No target observations acquired; existing BOK attribution permission retained; item/transform/authentication scope needed.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C17",
+      "name": "소비자심리지수 CCSI",
+      "category": 3,
+      "current_reading_scope": "No target observations acquired; existing BOK attribution permission retained; contextual role, not observed consumption.",
+      "adopted": false
+    },
+    {
+      "candidate_id": "C18",
+      "name": "숙박·음식점업 기업경기 BSI",
+      "category": 3,
+      "current_reading_scope": "No target observations acquired; existing BOK attribution permission retained; combined sector and expectations scope unverified.",
+      "adopted": false
+    }
+  ],
+  "next_candidate": "C12",
+  "source_paths": [
+    "docs/model-minimum-data-gap/",
+    "docs/data-first-model-rebuild/",
+    "docs/model-lodging-crosscheck/",
+    "docs/model-fx-crosscheck/",
+    "docs/model-signal-v11/"
+  ]
+}
