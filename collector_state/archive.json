@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "rule_version": "0.2",
-  "generated_at": "2026-12-02T06:21:53+09:00",
-  "last_successful_fetch": "2026-12-02T06:21:53+09:00",
+  "generated_at": "2026-12-02T15:04:07+09:00",
+  "last_successful_fetch": "2026-12-02T15:04:07+09:00",
   "count": 204,
   "mode": "live_rss",
   "articles": [
@@ -89,17 +89,17 @@
       }
     },
     {
-      "id": "66471b4de66df78f07",
+      "id": "773f4ac46b0fa56384",
       "published_at": "2026-12-01T23:00:00+09:00",
       "date": "2026.12.01",
       "category": "항공·숙박",
       "source": "Hospitality Net",
       "source_id": "hospitalitynet",
-      "title": "Same Demand, Different Results: How Operational Design Shapes Hotel Performance",
+      "title": "Trybe launches Advanced Yield Management, bringing hotel-style dynamic pricing to spa and wellness",
       "desc": "원문 링크에서 보도자료 또는 기사 내용을 확인하세요. (본문 자동 분석 전)",
       "insight": "원문을 확인한 후 산업적 시사점을 판단해 주세요.",
       "summary_type": "metadata_only",
-      "url": "https://www.hospitalitynet.org/opinion/4135759/same-demand-different-results-how-operational-design-shapes-hotel-performance",
+      "url": "https://www.hospitalitynet.org/news/4135758/trybe-launches-advanced-yield-management-bringing-hotel-style-dynamic-pricing-to-spa-and-wellness",
       "relevance": 8,
       "relevance_label": "Direct",
       "relevance_evidence": {
@@ -116,7 +116,7 @@
             "field": "title",
             "terms": [
               "hotel",
-              "demand"
+              "launch"
             ]
           }
         ],
@@ -171,17 +171,17 @@
       }
     },
     {
-      "id": "773f4ac46b0fa56384",
+      "id": "66471b4de66df78f07",
       "published_at": "2026-12-01T23:00:00+09:00",
       "date": "2026.12.01",
       "category": "항공·숙박",
       "source": "Hospitality Net",
       "source_id": "hospitalitynet",
-      "title": "Trybe launches Advanced Yield Management, bringing hotel-style dynamic pricing to spa and wellness",
+      "title": "Same Demand, Different Results: How Operational Design Shapes Hotel Performance",
       "desc": "원문 링크에서 보도자료 또는 기사 내용을 확인하세요. (본문 자동 분석 전)",
       "insight": "원문을 확인한 후 산업적 시사점을 판단해 주세요.",
       "summary_type": "metadata_only",
-      "url": "https://www.hospitalitynet.org/news/4135758/trybe-launches-advanced-yield-management-bringing-hotel-style-dynamic-pricing-to-spa-and-wellness",
+      "url": "https://www.hospitalitynet.org/opinion/4135759/same-demand-different-results-how-operational-design-shapes-hotel-performance",
       "relevance": 8,
       "relevance_label": "Direct",
       "relevance_evidence": {
@@ -198,7 +198,7 @@
             "field": "title",
             "terms": [
               "hotel",
-              "launch"
+              "demand"
             ]
           }
         ],
