@@ -63,3 +63,21 @@
 .weather-panel[data-weather="withheld"] {background:#edf1f6;}
 .model-signal-section #model-reference,.model-preview #home-model-reference {font-size:.9rem;line-height:1.7;}
 @media(max-width:700px){.model-evidence,.model-signal-main{grid-template-columns:minmax(0,1fr);}.model-raw-value{font-size:1.3rem!important;}.model-signal-section h2{font-size:1.4rem;line-height:1.5;}.model-axis{padding:1rem;}}
+
+/* Existing model areas: observed inputs first, calculation metadata in disclosure. */
+.model-input-rows {min-width:0;}
+.model-input-row {padding:1rem 0;border-top:1px solid #c5d9f2;}
+.model-input-row:first-child {border-top:0;}
+.model-input-row h4 {margin:0 0 .4rem;font-size:1rem;}
+.model-input-row .model-raw-value {margin:.35rem 0;overflow-wrap:anywhere;}
+.model-input-row .model-input-yoy,.model-input-row .model-input-source {margin:.3rem 0;font-size:.85rem;line-height:1.7;overflow-wrap:anywhere;}
+.model-input-source .external {font-size:inherit;}
+.model-preview #home-market-observation {margin:1rem 0;padding:0;border:0;background:transparent;}
+.model-preview .model-raw-value {font-size:1.15rem!important;}
+.model-preview .model-input-row h4 {font-size:.9rem;}
+.model-explanation {line-height:1.8;margin:0 0 1rem;}
+.model-axis-detail {padding:.5rem 0;border-top:1px solid #d7e1ef;}
+.model-axis-detail h4 {margin:1rem 0 .5rem;}
+.model-signal-section .model-input-row {padding:1rem 0;}
+.model-preview .weather-footer {justify-content:flex-end;}
+.model-input-rows a:focus-visible,.model-details summary:focus-visible {outline:3px solid #1d5fa6;outline-offset:3px;}
