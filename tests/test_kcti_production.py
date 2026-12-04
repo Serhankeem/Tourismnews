@@ -27,13 +27,11 @@ def fixtures():
 
 
 def reviewed(info):
-    review = {'status': 'verified', 'evidence_url': 'https://example.invalid/synthetic', 'basis': 'SYNTHETIC TEST ONLY'}
     return {'enabled': True, 'collection_approved': True, 'review_valid_through': '2027-01-01T00:00:00+00:00',
-        'definition_review': dict(review, base_year=2020, index_type='volume', seasonal_adjustment='unadjusted',
-            component_codes=['SYNTHETIC'], weights_reference_url='https://example.invalid/synthetic',
-            origin_series_reference_url='https://example.invalid/synthetic', identity_sha256=k.sha(k.encoded(k.definition(info)))),
-        'rights_review': dict(review, scope=['download', 'private_processing', 'recurring_collection']),
-        'vintage_review': dict(review)}
+        'definition_review': {'base_year': 2020, 'identity_sha256': k.sha(k.encoded(k.definition(info)))},
+        'rights_review': {'status': 'verified', 'confirmation_source': 'operator_confirmation',
+            'basis': 'SYNTHETIC TEST ONLY', 'scope': ['download', 'private_processing']},
+        'collection_mode': 'manual'}
 
 
 class KctiTests(unittest.TestCase):
@@ -79,7 +77,7 @@ class KctiTests(unittest.TestCase):
         self.assertFalse(self.root.exists())
 
     def test_unresolved_review_each_blocks_before_network(self):
-        for field in ('definition_review', 'rights_review', 'vintage_review'):
+        for field in ('definition_review', 'rights_review'):
             policy = reviewed(self.info)
             policy[field] = None
             with self.subTest(field=field), self.assertRaises(k.Hold):
@@ -90,16 +88,36 @@ class KctiTests(unittest.TestCase):
         with self.assertRaisesRegex(k.Hold, 'review_expired'):
             k.collect(self.root, reviewed(self.info), transport=self.transport, at=AT.replace(year=2028))
 
-    def test_missing_component_or_reuse_scope_blocks(self):
-        for field in ('component_codes', 'weights_reference_url', 'origin_series_reference_url', 'seasonal_adjustment'):
-            policy = reviewed(self.info)
-            policy['definition_review'].pop(field)
-            with self.subTest(field=field), self.assertRaises(k.Hold):
-                k.collect(self.root, policy, transport=self.transport, at=AT)
+    def test_unknown_components_and_pdf_causes_do_not_block_private_collection(self):
+        self.assertEqual(self.collect()['new'], 24)
+        unknown = self.parse()['unconfirmed_metadata']
+        self.assertIsNone(unknown['component_codes'])
+        self.assertIsNone(unknown['weights'])
+        self.assertIsNone(unknown['seasonal_adjustment'])
+        self.assertEqual(unknown['pdf_difference_causes'], 'unresolved_6_pairs_5_months')
+        self.assertFalse(k.load(self.root)['publication_approved'])
+
+    def test_private_scope_required_and_recurring_scope_separate(self):
         policy = reviewed(self.info)
-        policy['rights_review']['scope'].remove('recurring_collection')
-        with self.assertRaises(k.Hold):
+        policy['rights_review']['scope'] = ['download']
+        with self.assertRaisesRegex(k.Hold, 'rights_review_pending'):
             k.collect(self.root, policy, transport=self.transport, at=AT)
+        policy = reviewed(self.info)
+        policy['collection_mode'] = 'recurring'
+        with self.assertRaisesRegex(k.Hold, 'recurring_collection_not_confirmed'):
+            k.collect(self.root, policy, transport=self.transport, at=AT)
+        self.assertEqual(self.calls, [])
+        policy['rights_review']['scope'].append('recurring_collection')
+        self.assertEqual(k.collect(self.root, policy, transport=self.transport, at=AT)['new'], 24)
+
+    def test_operator_confirmation_is_not_publication_permission(self):
+        policy = reviewed(self.info)
+        policy['rights_review']['confirmation_source'] = 'unconfirmed'
+        with self.assertRaisesRegex(k.Hold, 'rights_review_pending'):
+            k.collect(self.root, policy, transport=self.transport, at=AT)
+        self.assertEqual(self.calls, [])
+        self.collect()
+        self.assertFalse(k.load(self.root)['publication_approved'])
 
     def test_duplicate_missing_negative_bool_zero_and_schema_hold(self):
         mutations = [lambda x: x['data'].append(copy.deepcopy(x['data'][0])),

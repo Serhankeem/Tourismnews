@@ -24,7 +24,7 @@ def main(argv=None):
             kcti.need(kcti.sha(raw) == args.source_sha256 and kcti.sha(info) == args.metadata_sha256, 'input_hash_mismatch')
             snapshot = kcti.parse(raw, info, args.retrieved_at)
             # A candidate is not CURRENT, an approved collection, or a public export.
-            content = kcti.encoded(dict(snapshot, status='candidate_only', eligibility='hold_definition_rights_vintage'))
+            content = kcti.encoded(dict(snapshot, status='candidate_only', eligibility='private_candidate_no_collection_or_publication_approval'))
             kcti.immutable(root / 'candidates' / (kcti.sha(content) + '.json'), content)
             result = {'status': 'candidate_only', 'observations': len(snapshot['records']),
                       'first_period': snapshot['records'][0]['period'],

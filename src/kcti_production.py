@@ -29,7 +29,7 @@ LIMIT = 4 * 1024 * 1024
 MIN_INTERVAL = dt.timedelta(days=1)
 DEFAULT_POLICY = {'enabled': False, 'collection_approved': False,
                   'definition_review': None, 'rights_review': None,
-                  'vintage_review': None, 'review_valid_through': None}
+                  'review_valid_through': None, 'collection_mode': 'manual'}
 
 
 class Hold(ValueError):
@@ -129,7 +129,10 @@ def parse(raw, info_raw, retrieved_at):
             'identity_sha256': sha(encoded(identity)), 'source_url': DATA_URL,
             'metadata_url': INFO_URL, 'source_sha256': sha(raw), 'metadata_sha256': sha(info_raw),
             'retrieved_at': retrieved_at, 'release_published_at': None,
-            'publication_approved': False, 'records': [records[p] for p in periods]}
+            'publication_approved': False,
+            'unconfirmed_metadata': {'component_codes': None, 'weights': None,
+                'seasonal_adjustment': None, 'pdf_difference_causes': 'unresolved_6_pairs_5_months'},
+            'records': [records[p] for p in periods]}
 
 
 def private_root(root):
@@ -238,20 +241,24 @@ def review(policy, at):
     need(policy.get('enabled') is True, 'disabled')
     need(policy.get('collection_approved') is True, 'collection_not_approved')
     need(timestamp(policy.get('review_valid_through')) >= at, 'review_expired')
-    for key in ('definition_review', 'rights_review', 'vintage_review'):
-        item = policy.get(key)
-        need(isinstance(item, dict) and item.get('status') == 'verified'
-             and isinstance(item.get('evidence_url'), str) and item['evidence_url'].startswith('https://')
-             and isinstance(item.get('basis'), str) and bool(item['basis'].strip()), key + '_pending')
-    identity = policy['definition_review']
-    need(identity.get('base_year') == 2020 and identity.get('index_type') == 'volume'
-         and identity.get('seasonal_adjustment') in ('unadjusted', 'adjusted')
-         and isinstance(identity.get('component_codes'), list) and bool(identity['component_codes'])
-         and all(isinstance(v, str) and bool(v) for v in identity['component_codes'])
-         and all(isinstance(identity.get(k), str) and identity[k].startswith('https://')
-                 for k in ('weights_reference_url', 'origin_series_reference_url'))
-         and re.fullmatch('[a-f0-9]{64}', identity.get('identity_sha256', '')), 'definition_review_pending')
-    need({'download', 'private_processing', 'recurring_collection'} <= set(policy['rights_review'].get('scope', [])), 'rights_review_pending')
+    # Validate the provided aggregate, not its undisclosed component formula.
+    identity = policy.get('definition_review')
+    need(isinstance(identity, dict) and identity.get('base_year') == 2020
+         and re.fullmatch('[a-f0-9]{64}', identity.get('identity_sha256', '')),
+         'definition_review_pending')
+    rights = policy.get('rights_review')
+    need(isinstance(rights, dict) and rights.get('status') == 'verified'
+         and rights.get('confirmation_source') in ('official_document', 'operator_confirmation')
+         and isinstance(rights.get('basis'), str) and bool(rights['basis'].strip()),
+         'rights_review_pending')
+    mode = policy.get('collection_mode', 'manual')
+    need(mode in ('manual', 'recurring'), 'collection_mode_invalid')
+    scope = rights.get('scope')
+    need(isinstance(scope, list) and {'download', 'private_processing'} <= set(scope),
+         'rights_review_pending')
+    if mode == 'recurring':
+        need('recurring_collection' in scope, 'recurring_collection_not_confirmed')
+
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
