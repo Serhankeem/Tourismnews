@@ -59,3 +59,11 @@ class PrivateBridgeTest(unittest.TestCase):
             code, result = self.invoke(request)
             self.assertEqual(code, 0)
             self.assertEqual(str(permitted.call_args.args[2]), '2026-12-05')
+
+    def test_private_node_integration_is_included_in_existing_python_ci(self):
+        import subprocess
+        root = Path(__file__).resolve().parents[1]
+        result = subprocess.run(
+            ['node', '--test', 'tests/balanced-private-pipeline.test.cjs'],
+            cwd=root, capture_output=True, text=True, timeout=90, check=False)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
