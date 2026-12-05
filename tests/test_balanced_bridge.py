@@ -51,3 +51,11 @@ class PrivateBridgeTest(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertTrue(result['ok'])
             parser.assert_called_once()
+
+    def test_permission_date_uses_the_existing_kst_clock(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(bridge, 'public_view', return_value={}), patch.object(bridge.tourgo, 'permitted', return_value=True) as permitted:
+            request = self.macro(Path(d), require_tourgo=True)
+            request['at'] = '2026-12-04T16:00:00+00:00'
+            code, result = self.invoke(request)
+            self.assertEqual(code, 0)
+            self.assertEqual(str(permitted.call_args.args[2]), '2026-12-05')

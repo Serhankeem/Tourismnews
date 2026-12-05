@@ -3,7 +3,7 @@ import datetime as dt
 import json
 import sys
 from pathlib import Path
-from ..macro.engine import public_view
+from ..macro.engine import public_view, KST
 from ..macro import tourgo
 from ..kcti_production import parse, load
 
@@ -15,6 +15,7 @@ def main():
             at = dt.datetime.fromisoformat(request['at'])
             if at.tzinfo is None:
                 raise ValueError('timestamp_invalid')
+            at = at.astimezone(KST)
             config = json.loads(Path(request['config']).read_bytes())
             ledger = json.loads(Path(request['archive']).read_bytes())
             policy = json.loads(Path(request['policy']).read_bytes())
