@@ -118,6 +118,7 @@ public preview service. Do not expose it through an uncontrolled public URL.
   a previous month's observation into the missing month.
 - Current Weather is null beyond three months; historical results remain traceable.
   Common-month comparison remains separate from each market's actual latest pair.
+- The separate LAST_ATTEMPT diagnostic marks incomplete/global failed updates. Readers withhold current Weather while retaining the prior evidence. The loopback reader also applies the current KST month even if no new collection has run.
 - Lock conflict, damaged history, symlinks or a write-boundary error stop the run;
   the previous CURRENT pointer remains usable. No automatic stale-lock removal or
   history reset is performed. Inspect the fixed safe code before retrying.

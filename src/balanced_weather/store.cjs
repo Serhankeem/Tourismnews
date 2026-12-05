@@ -11,17 +11,18 @@ function readObject(root,h){need(/^[a-f0-9]{64}$/.test(h||''),'manifest_referenc
 function pinSpec(root,spec){const files={};for(const [k,f] of Object.entries(spec.files)){const x=I.pinned(f),h=object(root,x.raw);files[k]={path:'objects/'+h,sha256:h};}return {...spec,files};}
 function load(root){privateRoot(root);const p=path.join(root,'CURRENT.json');if(!fs.existsSync(p)){need(!fs.existsSync(path.join(root,'objects')),'head_missing_with_history');return null;}need(!fs.lstatSync(p).isSymbolicLink(),'pointer_symlink_forbidden');const pointer=JSON.parse(fs.readFileSync(p)),m=JSON.parse(readObject(root,pointer.sha256));need(m.schema_version===1&&m.private_only===true&&m.publication_approved===false,'manifest_invalid');return {hash:pointer.sha256,manifest:m};}
 function decorate(template,indicators,sources,analysisMonth){return {...template,analysisMonth,indicators:template.indicators.map(def=>{const s=indicators.find(s=>s.id===def.id),source=sources.find(x=>x.status.ids.includes(def.id)),latest=s.rows.at(-1).period;return {...s,source_id:source.status.id,latest_period:latest,input_state:source.status.input_state,latest_input_is_retained:source.status.input_state!=='verified_snapshot',freshness:{analysis_month:analysisMonth,observation_month:latest,age_months:(+analysisMonth.slice(0,4)-+latest.slice(0,4))*12+(+analysisMonth.slice(5)-+latest.slice(5))},usage:{private_analysis_allowed:source.status.private_analysis_allowed,publication_approved:false,publication_permission:source.status.publication_permission}};})};}
-function materialize(root,loaded=load(root)){
+function materialize(root,loaded=load(root),options={}){
  need(loaded,'no_validated_input');const m=loaded.manifest,indicators=[];
  for(const source of m.sources){const files={};for(const [key,f] of Object.entries(source.spec.files)){readObject(root,f.sha256);files[key]={path:path.join(root,'objects',f.sha256),sha256:f.sha256};}const d=I.loadSource({...source.spec,files},m.template.indicators,m.analysis_month,source.validated_at);indicators.push(...d.series);}
- const data=decorate(m.template,indicators,m.sources,m.analysis_month);need(O.valid(data),'input_contract_invalid');return {data,sources:m.sources.map(s=>s.status),input_manifest_sha256:loaded.hash,results:m.results};
+ const analysisMonth=options.analysisMonth||m.analysis_month;const data=decorate(m.template,indicators,m.sources,analysisMonth);need(O.valid(data),'input_contract_invalid');let sources=m.sources.map(s=>s.status);const attemptPath=path.join(root,'LAST_ATTEMPT.json');if(!options.ignoreAttempt&&fs.existsSync(attemptPath)){need(!fs.lstatSync(attemptPath).isSymbolicLink(),'attempt_symlink_forbidden');const attempt=JSON.parse(fs.readFileSync(attemptPath));if(attempt.status!=='completed'||attempt.manifest!==loaded.hash)sources=sources.map(s=>({...s,input_state:'failed_retained',error_code:'private_update_incomplete_or_failed',collection:{...s.collection,status:'failed_update_previous_values_retained'}}));}for(const s of data.indicators){const state=sources.find(v=>v.ids.includes(s.id));s.input_state=state.input_state;s.latest_input_is_retained=state.input_state!=='verified_snapshot';}return {data,sources,input_manifest_sha256:loaded.hash,results:R.results(data,sources)};
 }
 function commit(root,plan,{analysisMonth,at,synthetic=false,beforeCommit}={}){
  privateRoot(root);need(plan.schema_version===1&&plan.private_only===true&&plan.publication_approved===false,'private_plan_required');need(/^\d{4}-(0[1-9]|1[0-2])$/.test(analysisMonth||'')&&typeof at==='string'&&/(Z|[+-]\d{2}:\d{2})$/.test(at)&&Number.isFinite(Date.parse(at)),'analysis_clock_required');
  need(new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit'}).format(new Date(at))===analysisMonth,'analysis_clock_mismatch');
  fs.mkdirSync(root,{recursive:true,mode:0o700});const lock=path.join(root,'.update-lock');try{fs.mkdirSync(lock,{mode:0o700});}catch{need(false,'update_in_progress');}
  try{
-  const before=load(root),old=before?materialize(root,before):null;
+  atomic(path.join(root,'LAST_ATTEMPT.json'),encode({at,status:'updating',manifest:null}));
+  const before=load(root),old=before?materialize(root,before,{ignoreAttempt:true}):null;
   if(before){need(Date.parse(at)>=Date.parse(before.manifest.at),'run_time_reversed');need(same(plan.template,before.manifest.template),'input_definition_changed');need(same(plan.sources.map(s=>[s.id,s.ids]),before.manifest.sources.map(s=>[s.spec.id,s.spec.ids])),'source_membership_changed');}
   const ids=plan.sources.flatMap(s=>s.ids);need(new Set(ids).size===ids.length&&same([...ids].sort(),plan.template.indicators.map(s=>s.id).sort()),'source_coverage_invalid');
   const sources=[],indicators=[],changes=[];
@@ -41,7 +42,7 @@ function commit(root,plan,{analysisMonth,at,synthetic=false,beforeCommit}={}){
   // Reread every original file: TOCTOU changes abort before pointer publication.
   for(const s of plan.sources)if(sources.find(v=>v.spec.id===s.id).status.input_state==='verified_snapshot')for(const f of Object.values(s.files))I.pinned(f);
   if(beforeCommit)beforeCommit();const raw=encode(payload),h=object(root,raw);
-  atomic(path.join(root,'CURRENT.json'),encode({sha256:h}));return {manifest_sha256:h,...materialize(root,{hash:h,manifest:payload})};
- }finally{fs.rmdirSync(lock);}
+  atomic(path.join(root,'CURRENT.json'),encode({sha256:h}));atomic(path.join(root,'LAST_ATTEMPT.json'),encode({at,status:'completed',manifest:h}));return {manifest_sha256:h,...materialize(root,{hash:h,manifest:payload})};
+ }catch(e){try{atomic(path.join(root,'LAST_ATTEMPT.json'),encode({at,status:'failed',manifest:null,error_code:e.safe||'private_update_failed'}));}catch{}throw e;}finally{fs.rmdirSync(lock);}
 }
 module.exports={privateRoot,load,materialize,commit,readObject,encode};
