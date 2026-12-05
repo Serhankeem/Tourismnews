@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-05T18:43:32+09:00",
+  "checked_at": "2026-12-05T19:58:22+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -3927,6 +3927,35 @@
       "decision": "exclude"
     },
     {
+      "id": "92605bed1d86407572",
+      "title": "Paris Hilton Launches Hotel Group Human In Kind, Targeting 12 Properties by 2030",
+      "url": "https://www.hospitalitynet.org/opinion/4135868/paris-hilton-launches-hotel-group-human-in-kind-targeting-12-properties-by-2030",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "english_industry_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "hilton",
+              "launch"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
       "id": "8a8351ebb675449517",
       "title": "I’d try to book my own hotel before paying for more traffic",
       "url": "https://www.hospitalitynet.org/opinion/4135867/id-try-to-book-my-own-hotel-before-paying-for-more-traffic",
@@ -4254,24 +4283,6 @@
       "id": "81e1f72e6e9c1510ac",
       "title": "Hospitality Innovation: The Case for Human-Centric Business",
       "url": "https://www.hospitalitynet.org/opinion/4135838/hospitality-innovation-the-case-for-human-centric-business",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "6eaefe6fb4a584b407",
-      "title": "Owning the Operation",
-      "url": "https://www.hospitalitynet.org/opinion/4135852/owning-the-operation",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
