@@ -9,7 +9,7 @@
     "kind",
     "methodology_version",
     "analysis_month",
-    "published_at",
+    "issued_at",
     "scope",
     "markets",
     "cross_observations",
@@ -28,7 +28,7 @@
     "analysis_month": {
       "$ref": "#/$defs/period"
     },
-    "published_at": {
+    "issued_at": {
       "type": "string",
       "format": "date-time"
     },

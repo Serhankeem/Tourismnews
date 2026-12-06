@@ -31,7 +31,7 @@ def _materialize(runtime,code,at):
 
 def _project(input,code,at):
     script="const fs=require('fs'),q=JSON.parse(fs.readFileSync(0,'utf8')),P=require(q.code+'/src/balanced_weather/public-contract.cjs');process.stdout.write(JSON.stringify(P.project(q.input,q.context)));"
-    q={'code':str(Path(code).resolve()),'input':input,'context':{'mode':'latest','analysis_month':input['data']['analysisMonth'],'published_at':at.isoformat()}}
+    q={'code':str(Path(code).resolve()),'input':input,'context':{'mode':'latest','analysis_month':input['data']['analysisMonth'],'issued_at':at.isoformat()}}
     try:return gate.decode(subprocess.run(['node','-e',script],input=json.dumps(q),text=True,capture_output=True,timeout=30,check=True,cwd=code).stdout.encode())
     except Exception:raise gate.GateError('balanced_projection_failed') from None
 
@@ -41,7 +41,7 @@ def validate_public(payload,code,at):
     script="const q=JSON.parse(require('fs').readFileSync(0,'utf8'));if(!require(q.code+'/site/balanced-weather-contract.js').valid(q.payload))process.exit(1);"
     try:subprocess.run(['node','-e',script],input=json.dumps({'code':str(Path(code).resolve()),'payload':payload}),text=True,capture_output=True,timeout=30,check=True)
     except Exception:raise gate.GateError('balanced_public_contract_invalid') from None
-    gate.require(gate.public_time(payload['published_at'])<=at,'balanced_release_time_invalid')
+    gate.require(gate.public_time(payload['issued_at'])<=at,'balanced_release_time_invalid')
     config=gate.engine.read(Path(code)/'macro_sources.json');policy=gate.engine.read(Path(code)/'operating_policy.json')
     for name,m in payload['markets'].items():
         if m['status'] in ('rights_pending','withheld'):continue

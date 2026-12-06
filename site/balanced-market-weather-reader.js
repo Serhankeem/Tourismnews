@@ -7,7 +7,7 @@ import './balanced-weather-contract.js';
 const {valid,exact,lag}=globalThis.BalancedPublicContract;
 export {valid};
 export function read(envelope,now=new Date()){
- if(!exact(envelope,['index','archive'])||!exact(envelope.index,['schema_version','kind','expires_at','seal'])||envelope.index.schema_version!==1||envelope.index.kind!=='approved_balanced_weather'||!/^[a-f0-9]{64}$/.test(envelope.index.seal)||!exact(envelope.archive,['content'])||!valid(envelope.archive.content)||!Number.isFinite(Date.parse(envelope.index.expires_at))||Date.parse(envelope.index.expires_at)<now.getTime()||Date.parse(envelope.archive.content.published_at)>now.getTime())throw Error('balanced_reader_contract_invalid');
+ if(!exact(envelope,['index','archive'])||!exact(envelope.index,['schema_version','kind','expires_at','seal'])||envelope.index.schema_version!==1||envelope.index.kind!=='approved_balanced_weather'||!/^[a-f0-9]{64}$/.test(envelope.index.seal)||!exact(envelope.archive,['content'])||!valid(envelope.archive.content)||!Number.isFinite(Date.parse(envelope.index.expires_at))||Date.parse(envelope.index.expires_at)<now.getTime()||Date.parse(envelope.archive.content.issued_at)>now.getTime())throw Error('balanced_reader_contract_invalid');
  const p=structuredClone(envelope.archive.content),analysis=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit'}).format(now);
  if(analysis<p.analysis_month)throw Error('balanced_reader_future_input');
  for(const m of Object.values(p.markets))if(m.status==='observed'&&lag(analysis,m.period)>3){m.historical={period:m.period,weather:m.current_weather,relative_strength:m.relative_strength};m.current_weather=null;m.status='historical';}
