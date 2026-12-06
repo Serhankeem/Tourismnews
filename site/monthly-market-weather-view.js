@@ -32,3 +32,6 @@ export function renderArticle(root,p,heading='h3'){
   for(const [index,original] of p.article.sections.entries()){const s=index===0&&cover?{...original,markdown:cover.body}:original;const section=el('section',{},el(sectionHeading,{},s.heading));for(const block of s.markdown.split('\n\n'))section.append(block.startsWith('- ')?el('ul',{},block.split('\n').map(line=>inline(el('li'),line.replace(/^- /,'')))):inline(el('p'),block));root.append(section);}
   root.append(el('p',{class:'tiny'},'자료 마감 '+new Date(p.data_cutoff).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' KST · 현재 빈티지 회고 분석'),el('a',{href:'#macro',class:'text-link'},'Macro Monitor 상세 통계 →'));
 }
+
+// Shared safe DOM primitive; caller enforces its own gated content contract.
+export {el};

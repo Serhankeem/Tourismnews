@@ -171,10 +171,11 @@ def validate_editorial(ctx, trust, now, config, policy):
     return record,article
 
 
-def validate_current_rights(config,policy,period,now):
+def validate_current_rights(config,policy,period,now,*,indicator_ids=engine.CORE):
     """Rights are live even when an already issued edition's numbers are frozen."""
     contracts=engine.read(engine.CONTRACT)
-    for key in engine.CORE:
+    require(tuple(indicator_ids) in (engine.CORE,('kto_outbound','kto_tourism_expenditure')),'statistics_market_scope_invalid')
+    for key in indicator_ids:
         items=[i for i in config['indicators'] if i['id']==key]
         require(len(items)==1 and items[0].get('enabled') and all(items[0].get(k)==v for k,v in contracts[key].items()),'statistics_not_currently_eligible')
         sources=[s for s in config['sources'] if s['id']==items[0]['source_id']]

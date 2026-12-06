@@ -89,7 +89,7 @@ def authorize(api,env,manuscript_hash,candidate_hash,code_sha,at):
     for digest in (manuscript_hash,candidate_hash):
         gate.require(re.fullmatch('[a-f0-9]{64}',digest or '') is not None,'dispatch_hashes_required')
     gate.require(env.get('GITHUB_ACTIONS')=='true' and env.get('GITHUB_EVENT_NAME')=='workflow_dispatch'
-                 and env.get('GITHUB_REF')=='refs/heads/main' and env.get('GITHUB_REPOSITORY')==REPOSITORY,'manual_main_dispatch_required')
+                 and env.get('GITHUB_REF')=='refs/heads/main' and str(env.get('GITHUB_REPOSITORY') or '').casefold()==REPOSITORY.casefold(),'manual_main_dispatch_required')
     run_id=env.get('GITHUB_RUN_ID','')
     gate.require(re.fullmatch('[1-9][0-9]*',run_id) is not None,'dispatch_run_invalid')
     run=api.get('repos/'+REPOSITORY+'/actions/runs/'+run_id)
@@ -98,7 +98,7 @@ def authorize(api,env,manuscript_hash,candidate_hash,code_sha,at):
                  and run.get('path')=='.github/workflows/deploy.yml' and run.get('head_branch')=='main'
                  and run.get('head_sha')==code_sha==env.get('GITHUB_SHA')
                  and run.get('display_title')==title and run.get('run_attempt')==1
-                 and str(run.get('id'))==run_id and run.get('repository',{}).get('full_name')==REPOSITORY
+                 and str(run.get('id'))==run_id and str(run.get('repository',{}).get('full_name') or '').casefold()==REPOSITORY.casefold()
                  and run.get('head_repository',{}).get('id')==run.get('repository',{}).get('id'),
                  'github_dispatch_binding_invalid')
     actor=run.get('actor',{});login=actor.get('login','')

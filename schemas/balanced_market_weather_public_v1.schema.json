@@ -1,0 +1,405 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Balanced Market Weather v2.1 — gated public minimal contract",
+  "description": "Source-limited producer contract. Schema validity is not approval. Existing authenticated dispatch and sealed release are required.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "kind",
+    "methodology_version",
+    "analysis_month",
+    "published_at",
+    "scope",
+    "markets",
+    "cross_observations",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "kind": {
+      "const": "balanced_market_weather_public"
+    },
+    "methodology_version": {
+      "const": "balanced-market-weather-v2.1-calibration.1"
+    },
+    "analysis_month": {
+      "$ref": "#/$defs/period"
+    },
+    "published_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "scope": {
+      "const": "three_separate_market_observations_not_overall_cycle_or_forecast"
+    },
+    "markets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Inbound",
+        "Outbound",
+        "Domestic"
+      ],
+      "properties": {
+        "Inbound": {
+          "$ref": "#/$defs/market"
+        },
+        "Outbound": {
+          "$ref": "#/$defs/market"
+        },
+        "Domestic": {
+          "$ref": "#/$defs/market"
+        }
+      }
+    },
+    "cross_observations": {
+      "type": "array",
+      "maxItems": 0,
+      "items": {
+        "$ref": "#/$defs/axis"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "period": {
+      "type": "string",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "weather": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "label"
+      ],
+      "properties": {
+        "code": {
+          "enum": [
+            "sunny",
+            "partly",
+            "cloudy",
+            "rain"
+          ]
+        },
+        "label": {
+          "enum": [
+            "맑음",
+            "구름 조금",
+            "흐림",
+            "비"
+          ]
+        }
+      }
+    },
+    "axis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "period",
+        "definition",
+        "value",
+        "unit",
+        "yoy",
+        "source",
+        "finality",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "inbound",
+            "receipts",
+            "outbound",
+            "payments"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "definition": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^\\d+(\\.\\d+)?$"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "yoy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^-?\\d+(\\.\\d+)?$"
+        },
+        "smoothed_yoy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^-?\\d+(\\.\\d+)?$"
+        },
+        "relative_strength": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^-?\\d+(\\.\\d+)?$"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "provider",
+            "url"
+          ],
+          "properties": {
+            "provider": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "pattern": "^https://(datalab\\.visitkorea\\.or\\.kr|know\\.tour\\.go\\.kr)/"
+            }
+          }
+        },
+        "finality": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "string"
+        }
+      }
+    },
+    "market": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "period",
+        "current_weather",
+        "historical",
+        "direction",
+        "relative_strength",
+        "axes",
+        "explanation",
+        "freshness"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "observed",
+            "historical",
+            "withheld",
+            "rights_pending"
+          ]
+        },
+        "period": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/period"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "current_weather": {
+          "$ref": "#/$defs/weather"
+        },
+        "historical": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "period",
+            "weather",
+            "relative_strength"
+          ],
+          "properties": {
+            "period": {
+              "$ref": "#/$defs/period"
+            },
+            "weather": {
+              "$ref": "#/$defs/weather"
+            },
+            "relative_strength": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "direction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "relative_strength": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "axes": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/axis"
+          }
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "freshness": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "analysis_month",
+                "observation_month",
+                "lag_months",
+                "max_lag_months",
+                "reason"
+              ],
+              "properties": {
+                "analysis_month": {
+                  "$ref": "#/$defs/period"
+                },
+                "observation_month": {
+                  "$ref": "#/$defs/period"
+                },
+                "lag_months": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "max_lag_months": {
+                  "const": 3
+                },
+                "reason": {
+                  "enum": [
+                    "older_than_three_months",
+                    "within_three_month_limit_not_realtime"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "historical",
+                  "withheld",
+                  "rights_pending"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "current_weather": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "rights_pending",
+                  "withheld"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "axes": {
+                "maxItems": 0
+              },
+              "relative_strength": {
+                "type": "null"
+              },
+              "historical": {
+                "type": "null"
+              },
+              "direction": {
+                "type": "null"
+              },
+              "period": {
+                "type": "null"
+              },
+              "freshness": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "observed",
+                  "historical"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "axes": {
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "period": {
+                "$ref": "#/$defs/period"
+              },
+              "relative_strength": {
+                "type": "string",
+                "pattern": "^\\d+(\\.\\d+)?$"
+              },
+              "freshness": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
