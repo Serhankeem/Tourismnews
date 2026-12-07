@@ -1,14 +1,29 @@
 {
-  "generated_at": "2026-12-07T14:32:52+09:00",
+  "generated_at": "2026-12-07T19:26:09+09:00",
   "mode": "live_rss",
   "decisions": [
+    {
+      "article_id": "1c29190475187f4c00",
+      "decision": "selected",
+      "tier": "korea_direct",
+      "category": "인바운드",
+      "new_category": true,
+      "age_hours": 3.2,
+      "published_at": "2026-12-07T16:14:00+09:00",
+      "basis": [
+        "authorized_newsroom",
+        "verified_timestamp_last24h",
+        "korea_priority_then_category_diversity",
+        "conservative_title_similarity"
+      ]
+    },
     {
       "article_id": "0a33ba4c3b18ef3eb3",
       "decision": "selected",
       "tier": "korea_direct",
       "category": "여행산업",
       "new_category": true,
-      "age_hours": 16.94,
+      "age_hours": 21.82,
       "published_at": "2026-12-06T21:36:46+09:00",
       "basis": [
         "authorized_newsroom",
@@ -16,6 +31,12 @@
         "korea_priority_then_category_diversity",
         "conservative_title_similarity"
       ]
+    },
+    {
+      "article_id": "bc0e112a2166ecebe6",
+      "decision": "editorial_ineligible",
+      "tier": "reference",
+      "published_at": "2026-12-07T14:13:24+09:00"
     },
     {
       "article_id": "c8e30d9110e2076231",
