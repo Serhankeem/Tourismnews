@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T14:18:16+09:00",
+  "checked_at": "2026-12-07T14:32:52+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -556,6 +556,26 @@
       "decision": "exclude"
     },
     {
+      "id": "03d0b24cde00ad218b",
+      "title": "빛초롱축제 보러 갈 때 타볼까? 청계천 자율주행버스 이용팁",
+      "url": "https://mediahub.seoul.go.kr/archives/2020250",
+      "source_id": "seoul_transport",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "8e84945dedae6cae8c",
       "title": "나도 모르게 과태료 10만 원! 전기차 충전구역 올바른 이용법",
       "url": "https://mediahub.seoul.go.kr/archives/2020218",
@@ -883,24 +903,6 @@
       "id": "69fe37b0a07d58be72",
       "title": "청계천 밤길 달리는 자율주행버스! '청계 A01' 출발",
       "url": "https://mediahub.seoul.go.kr/archives/2019790",
-      "source_id": "seoul_transport",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2496385e75e8dff1f9",
-      "title": "출퇴근길 더 빠르게! 9호선 급행 확대·급행버스 도입",
-      "url": "https://mediahub.seoul.go.kr/archives/2019693",
       "source_id": "seoul_transport",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -3871,6 +3873,24 @@
       "decision": "exclude"
     },
     {
+      "id": "11da77b210eb3fbc74",
+      "title": "Pomolabs Welcomes Sashikumar Sreedharan as Advisory Board Member",
+      "url": "https://www.hospitalitynet.org/news/4135870/pomolabs-welcomes-sashikumar-sreedharan-as-advisory-board-member",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "23a48f826f486b8560",
       "title": "Alila Kothaifaru Maldives, A Hyatt Resort, Invites Families to Stay Longer and Discover More Together",
       "url": "https://www.hospitalitynet.org/news/4135869/alila-kothaifaru-maldives-a-hyatt-resort-invites-families-to-stay-longer-and-discover-more-together",
@@ -4209,24 +4229,6 @@
       "id": "9498b8be157ee02038",
       "title": "When AI Says Yes: The Emotional Cost of Saying No in Hospitality",
       "url": "https://www.hospitalitynet.org/opinion/4135854/when-ai-says-yes-the-emotional-cost-of-saying-no-in-hospitality",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "84e8e703f3a29d36e1",
-      "title": "The GM Is Not a Task List",
-      "url": "https://www.hospitalitynet.org/opinion/4135853/the-gm-is-not-a-task-list",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
