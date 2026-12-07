@@ -11,6 +11,7 @@ import shutil
 import tempfile
 from pathlib import Path
 from .layout import ROOT, CONTROL, MANIFEST, configuration, files, hashes, copy_data, read, owner, DataError, optional
+from ..macro.weather_release import PUBLIC_FILES as MONTHLY_PUBLIC_FILES
 from .store import Store, StoreError, Conflict, git
 from .validation import validate, ValidationError
 from .schedule import pending
@@ -163,7 +164,7 @@ def transact(code, remote, work, output, requested='none', force=False, days=90,
         if monthly_request is not None:
             if monthly_authority is not monthly_request.authority:raise DataError('monthly_authority_mismatch')
             pre=hashes(stage,files(cfg));monthly_request.apply(stage,code,projection_clock)
-            if any(hashes(stage,[n])[n]!=h for n,h in pre.items() if owner(n)!='weather'):
+            if any(hashes(stage,[n])[n]!=h for n,h in pre.items() if n not in getattr(monthly_request,'owned_files',MONTHLY_PUBLIC_FILES)):
                 raise ValidationError('monthly_request_wrote_other_dataset')
             cfg=optional(cfg,stage);store.cfg=cfg
         counts=validate(stage,cfg,before=before);verify_public(stage,code,monthly_authority=monthly_authority,at=projection_clock)
@@ -180,7 +181,7 @@ def transact(code, remote, work, output, requested='none', force=False, days=90,
         result['phase']='persist'
         result['storage_status']='pending'
         try:
-            monthly_present=any(n.startswith('site/data/market_weather_') for n in cfg['public_files'])
+            monthly_present=any(owner(n)=='weather' for n in cfg['public_files'])
             recheck=(lambda:verify_public(stage,code,monthly_authority=monthly_authority,at=at or now_kst())) if monthly_present else None
             if recheck is None:data_commit,changed=store.commit(stage,code_commit,before)
             else:data_commit,changed=store.commit(stage,code_commit,before,precommit=recheck)
@@ -271,7 +272,7 @@ def main():
             found={line.split()[1]:line.split()[0] for line in tip.splitlines()}
             if found.get('refs/heads/main')!=proof['code_commit'] or found.get('refs/heads/data/live')!=proof['data_commit']:
                 raise StoreError('newer_snapshot_do_not_deploy_stale_artifact')
-            if any(name in proof['public_files'] for name in weather_release.PUBLIC_FILES):
+            if any(owner(name)=='weather' for name in proof['public_files']):
                 snapshots=list(args.work.glob('attempt-*/snapshot'))
                 if not snapshots:raise StoreError('monthly_guard_snapshot_missing')
                 snapshot=max(snapshots,key=lambda p:int(p.parent.name.split('-')[-1]))

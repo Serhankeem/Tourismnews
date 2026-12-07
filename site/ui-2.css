@@ -81,3 +81,5 @@
 .model-signal-section .model-input-row {padding:1rem 0;}
 .model-preview .weather-footer {justify-content:flex-end;}
 .model-input-rows a:focus-visible,.model-details summary:focus-visible {outline:3px solid #1d5fa6;outline-offset:3px;}
+/* Existing home/detail slots: activate only for a verified, approved Balanced feed. */
+.balanced-feed{padding:20px;color:var(--ink);background:#fff}.balanced-feed h2{font-size:22px;margin:0 0 12px}.balanced-feed-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.balanced-feed-market{min-width:0;border-top:2px solid #173b73;padding:14px 0}.balanced-feed-market p{line-height:1.75;overflow-wrap:anywhere}.balanced-feed-market a{color:#173b73;text-decoration:underline}.balanced-feed-market details{padding:12px 0}.balanced-feed-market summary{min-height:44px;cursor:pointer}.market-home-card .balanced-feed-panels{grid-template-columns:1fr}.balanced-feed[hidden],.market-home-card .weather-panel[hidden],#weather-legacy .model-signal-section[hidden]{display:none!important}@media(max-width:640px){.balanced-feed-panels{grid-template-columns:1fr}.balanced-feed{padding:17px}}

@@ -108,3 +108,7 @@ def verify_public(root,code,macro_config=None,monthly_authority=None,at=None):
     from ..macro.weather_release import verify as verify_monthly
     try:verify_monthly(root,code,monthly_authority,at)
     except (ValueError,KeyError,TypeError,AttributeError,OSError):raise ValidationError('monthly_publication_gate_rejected') from None
+
+    from ..macro.balanced_publication import verify_feed
+    try:verify_feed(root,code,at or timestamp(document['generated_at']))
+    except (ValueError,KeyError,TypeError,AttributeError,OSError):raise ValidationError('balanced_publication_gate_rejected') from None

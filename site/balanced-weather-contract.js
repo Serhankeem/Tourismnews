@@ -10,7 +10,7 @@ const names={sunny:'맑음',partly:'구름 조금',cloudy:'흐림',rain:'비'};
 const weather=w=>w===null||exact(w,['code','label'])&&names[w.code]===w.label;
 const ids={Inbound:['inbound','receipts'],Outbound:['outbound','payments'],Domestic:[]};
 const source=s=>{if(!exact(s,['provider','url'])||!text(s.provider))return false;try{const u=new URL(s.url);return u.protocol==='https:'&&!u.username&&!u.password&&['datalab.visitkorea.or.kr','know.tour.go.kr'].includes(u.hostname)&&![...u.searchParams.keys()].some(k=>!['cbIdx','bcIdx','pageIndex','cateCont'].includes(k))&&!u.hash;}catch{return false;}};
-function valid(p){
+function validV1(p){
  if(!exact(p,['schema_version','kind','methodology_version','analysis_month','issued_at','scope','markets','cross_observations','limitations'])||p.schema_version!==1||p.kind!=='balanced_market_weather_public'||p.methodology_version!=='balanced-market-weather-v2.1-calibration.1'||!month(p.analysis_month)||!Number.isFinite(Date.parse(p.issued_at))||p.scope!=='three_separate_market_observations_not_overall_cycle_or_forecast'||!exact(p.markets,Object.keys(ids))||!Array.isArray(p.cross_observations)||p.cross_observations.length||!Array.isArray(p.limitations)||!p.limitations.length||!p.limitations.every(text))return false;
  for(const [name,m] of Object.entries(p.markets)){
   if(!exact(m,['status','period','current_weather','historical','direction','relative_strength','axes','explanation','freshness'])||!text(m.explanation)||!Array.isArray(m.axes)||!weather(m.current_weather))return false;
@@ -22,6 +22,14 @@ function valid(p){
   for(const [i,a] of m.axes.entries())if(!exact(a,['id','label','period','definition','value','unit','yoy','smoothed_yoy','relative_strength','source','finality','revision'])||a.id!==ids[name][i]||a.period!==m.period||!text(a.label)||!text(a.definition)||!num(a.value)||Number(a.value)<0||a.unit!==(i===0?'명':'US$')||!num(a.yoy)||!num(a.smoothed_yoy)||!num(a.relative_strength)||Number(a.relative_strength)<0||Number(a.relative_strength)>100||!source(a.source)||!text(a.finality)||!text(a.revision))return false;
  }
  return true;
+}
+function valid(p){
+ if(p?.schema_version===1)return validV1(p);
+ if(!exact(p,['schema_version','kind','methodology_version','analysis_month','issued_at','scope','markets','limitations'])||p.schema_version!==2||!p.markets||Array.isArray(p.markets))return false;
+ if(p.scope!=='approved_separate_market_observations_not_overall_cycle_or_forecast')return false;
+ const selected=Object.keys(p.markets);if(!selected.length||selected.some(k=>!['Inbound','Outbound'].includes(k)||!['observed','historical'].includes(p.markets[k]?.status)))return false;
+ const blank={status:'rights_pending',period:null,current_weather:null,historical:null,direction:null,relative_strength:null,axes:[],explanation:'공개 제외',freshness:null};
+ return validV1({...p,schema_version:1,scope:'three_separate_market_observations_not_overall_cycle_or_forecast',markets:{Inbound:blank,Outbound:blank,...p.markets,Domestic:blank},cross_observations:[]});
 }
 return Object.freeze({valid,exact,lag});
 });

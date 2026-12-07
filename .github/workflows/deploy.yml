@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       monthly_manuscript_sha256:
-        description: Leave empty for ordinary deployment. Enter the reviewed manuscript SHA to APPROVE this exact monthly publication.
+        description: Leave empty for ordinary deployment. Enter the reviewed manuscript or Balanced review SHA to APPROVE this exact monthly/Balanced publication.
         type: string
         default: ''
       monthly_candidate_sha256:

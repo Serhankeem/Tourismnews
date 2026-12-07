@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Balanced Market Weather — approved-market-only Feed v2",
+  "description": "승인된 시장만 포함하는 불변 발행 판본. current_weather는 analysis_month 기준이며 현재 화면에서는 Reader의 KST 최신성 필터가 필수다. Schema validation alone is not approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "kind",
+    "methodology_version",
+    "analysis_month",
+    "issued_at",
+    "scope",
+    "markets",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "kind": {
+      "const": "balanced_market_weather_public"
+    },
+    "methodology_version": {
+      "const": "balanced-market-weather-v2.1-calibration.1"
+    },
+    "analysis_month": {
+      "$ref": "#/$defs/period"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "scope": {
+      "const": "approved_separate_market_observations_not_overall_cycle_or_forecast"
+    },
+    "markets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "Inbound": {
+          "$ref": "#/$defs/market"
+        },
+        "Outbound": {
+          "$ref": "#/$defs/market"
+        }
+      },
+      "minProperties": 1,
+      "maxProperties": 2
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "period": {
+      "$ref": "balanced_market_weather_public_v1.schema.json#/$defs/period"
+    },
+    "axis": {
+      "$ref": "balanced_market_weather_public_v1.schema.json#/$defs/axis"
+    },
+    "weather": {
+      "$ref": "balanced_market_weather_public_v1.schema.json#/$defs/weather"
+    },
+    "market": {
+      "allOf": [
+        {
+          "$ref": "balanced_market_weather_public_v1.schema.json#/$defs/market"
+        },
+        {
+          "properties": {
+            "status": {
+              "enum": [
+                "observed",
+                "historical"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

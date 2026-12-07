@@ -30,6 +30,9 @@ def validate(root, cfg, before=None):
     from ..macro.weather_release import catalog
     try:catalog(root,before)
     except (ValueError,KeyError,TypeError,AttributeError):raise ValidationError('monthly_catalog_invalid') from None
+    from ..macro.balanced_publication import check_history
+    try:check_history(root,before)
+    except (ValueError,KeyError,TypeError,OSError):raise ValidationError('balanced_release_history_invalid') from None
     docs = {name:read(root/name) for name in files(cfg)}
     if any(not isinstance(d, dict) for d in docs.values()):
         raise ValidationError('invalid_json_root')
