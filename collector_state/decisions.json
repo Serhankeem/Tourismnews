@@ -1,8 +1,26 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T07:08:22+09:00",
+  "checked_at": "2026-12-07T12:47:02+09:00",
   "scope": "successful_sources_this_run",
   "items": [
+    {
+      "id": "aab6bc3d45dada749b",
+      "title": "한국과 세계가 함께 만드는 문화예술, ‘코리아라운드 컬처’ 2027년도 공모 시작",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22893",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
     {
       "id": "92977151d4a6be6eb8",
       "title": "한-캐나다 시청각 공동제작 협정 발효",
@@ -153,24 +171,6 @@
       "id": "8ef84c82e64dc9b28e",
       "title": "국민이 함께한 자살 예방 캠페인 , ‘2026 대한민국 광고대상’ 동상 수상",
       "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22882",
-      "source_id": "mcst_press",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "661d9b20473459d43d",
-      "title": "‘조선시대 종친 감찰하는 종부시 박무결 이야기’, ‘2026 대한민국 콘텐츠 대상 스토리 부문’ 대상 수상",
-      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22881",
       "source_id": "mcst_press",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -1729,6 +1729,174 @@
       "decision": "publish"
     },
     {
+      "id": "c8e30d9110e2076231",
+      "title": "통합 대한항공 출범 임박…국제선 경쟁 구도에도 변화",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500871",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "named_company_operating_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "대한항공",
+              "국제선"
+            ]
+          }
+        ],
+        "impact_targets": [
+          "관광기업"
+        ],
+        "reason": "관광기업의 이름과 구체적인 운영·매출·노선 변화가 제목에 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "093c25bd6c040b3e38",
+      "title": "지방공항 LCC 여객 증가분 87%가 일본…이대로 괜찮을까",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500825",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ea0cddad181c513169",
+      "title": "가격·스케줄·좌석간격…다음은 스타링크 와이파이?",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500872",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "c95b94be3641ae1b4d",
+      "title": "하나투어, 30년 공평동 시대 마감",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500866",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "8c62aa005fcb8b56d5",
+      "title": "좋은 시설과 좋은 장소는 무엇이 다른가?",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500855",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0f8553fedb0d9f8e64",
+      "title": "[기자수첩] 불공정에 맞설 역량",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500854",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1c5706e482f8a7b5a2",
+      "title": "인천공항 국제선 5편 중 1편 지연…가장 자주 늦은 항공사는?",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500847",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 10,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "국제선",
+              "항공사"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "a63298f5e5e98c2bbd",
+      "title": "2027년 법인 결산과 대책(1)",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500844",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "e788899b8259c048f1",
       "title": "여행업계가 챙겨야 할 2027년 관광예산…새로 생긴 지원, 늘어난 혜택은?",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500869",
@@ -3155,6 +3323,604 @@
       "decision": "publish"
     },
     {
+      "id": "58ab6a53a40568aa6c",
+      "title": "신한투자증권, 자체 개발 AI 기술 3건 특허 등록… ‘신한 슈퍼SOL’ 서비스 적용",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169905",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0fa9ccbcb58ed205f8",
+      "title": "현대해상, 여주시에 ‘마음챌린지’ 기부금 1400만원 전달",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169836",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "51c9bc84cbd08944d7",
+      "title": "LG에너지솔루션, 사이버 공격에 전 글로벌 생산시설 가동 중단",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169954",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "db4c3428a4d6ec67a3",
+      "title": "현대차그룹·구몬학습, ‘수소 스토리’ 공모전 공로로 공공브랜드 대상 수상",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169936",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "c018770373cdf820b0",
+      "title": "청호나이스, 수출액 54% 늘어 ‘5천만불 수출의 탑’ 수상",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169973",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "8c9ea45a5bf76c8cb6",
+      "title": "카드 한 장으로 잇는 전남광주, 어르신 교통이 하나가 됐다",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169978",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "162439107af092a1ca",
+      "title": "마카오정부관광청, ‘관광+스포츠’ 경험 강조…배우 권화운도 마카오 국제마라톤 참가",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169979",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "931eaa6f2c7eaa6e3d",
+      "title": "김수권 전남광주시의원, 전남ㆍ광주 생활체육지도자 처우 \"평준화의 기준은 상향\"",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169977",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "592f792dcbe4c3081a",
+      "title": "두나무, 아세안 10개국 금융·보안 당국에 자금 추적·트래블룰 기술 시연",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169822",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "83aa22cd1d872293b7",
+      "title": "목포시, 주한 중국대사관과 국제교류 협력 논의",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169883",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "785e1e923781226974",
+      "title": "목포시, 노인회관 다목적프로그램실 증축 개관",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169884",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ed18d463b121cab9ac",
+      "title": "트래블포트코리아, 2027년 GDS 호텔 판매… 커미션 최대 20% 지원",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169882",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "34a187d08903e36f69",
+      "title": "진천·음성 경계 허문 평생학습...공유교육 성과 가시화",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169783",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "4bf536debbf87ce44f",
+      "title": "진천군, 학교 주변 CCTV 집중 관제...학생 안전망 강화",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169785",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "4732e5de49433f7aa6",
+      "title": "진천종박물관, 교육기관에 종 문화 콘텐츠 무료 제공...12월 18일까지",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169786",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1b641891f546f1a907",
+      "title": "진천군 청년센터, 10일 청년 연말 모임 ‘연말에 뭐해?’ 개최",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169787",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2bb63b102b0f9d124d",
+      "title": "전남광주, 친환경농업 직불금 321억 지급…친환경농업 지속",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169871",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "aba4b39feda7b8c1a7",
+      "title": "전남광주 장애인복지 우수 지자체…영암ㆍ해남ㆍ영광ㆍ곡성군ㆍ광산구ㆍ나주시",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169872",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "93a47f56b0623248c9",
+      "title": "구미시, 하천·계곡 불법시설 정비 평가 우수기관… 구미천 산책로 6.9㎞도 전 구간 연결",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169874",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9b6b8162b1829467b4",
+      "title": "대한불교조계종 도림사, 대구 동구청에 사랑의 김장 김치 기탁",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169875",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "a7ecfb5e135c457595",
+      "title": "복지부·한의약진흥원, 한의약 육성 지역계획 성과보고회… 전북·청양군 최우수 선정",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169876",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "46cd230fa4a27b0f92",
+      "title": "경산교육지원청, 학교 조리사들과 취약계층 학생에 김장·반찬 나눔",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169878",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "92b191d127b2a944d3",
+      "title": "영천시·코레일 영천역, 대중교통 연계 협약… 환승센터 구축 협력",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169879",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "a0eead26de883baa5a",
+      "title": "[동정] 최재훈 달성군수",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169880",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d243d3734bf155095d",
+      "title": "서울 최초 ‘119마음회복센터’ 개소 ... “시민 지킨 소방관, 이제 우리가 지킨다”",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169881",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "b9f42f5b4fe5548b1d",
+      "title": "서울시의회·국가보훈부, 보훈 정책 ‘맞손’ ... “숭고한 희생에 합당한 예우로”",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169877",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "b6302825e0a33e6490",
+      "title": "서울관광재단, 서울 사랑의열매와 빛초롱축제 연계 ‘서울굿즈 나눔부스’ 맞손",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169873",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ed8c3a24a903608cfa",
+      "title": "서울특별시교육청, ‘서울, 모두를 위한 기본교육’ 온라인 캠페인 운영",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169774",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ae70f899b527cc7e8c",
+      "title": "[결혼] 건화글로벌 표순호 회장 딸 표소희 양 결혼",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169701",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "a302ef203644330479",
+      "title": "장애를 넘어 세상의 빛으로… 담양군 장애인생활체육 어울림대회 열기 후끈",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169656",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f7f9f16ebbfdfd4e3f",
+      "title": "고령 중학생 10년 새 35% 감소… 경북도의회 “특화 교육모델로 돌파”",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169754",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d182a7f8087348f5b9",
+      "title": "금천구, 2027년 상반기 공무원 승진 내정자 발표",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169677",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ebb0552b3e7b50a8fe",
+      "title": "영농폐기물 모아 이웃사랑 30여 년… 장성 문암리 한마음회, 생명의 쌀 500㎏ 기탁",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169654",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "50b544b47b55227048",
       "title": "고양특례시, 국가철도망 계획안에 고양은평선 일산연장 등 주요 사업 반영",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169591",
@@ -3456,606 +4222,6 @@
       "id": "4103b97758587421f3",
       "title": "담양군, ‘제14회 송순문학상 시상식’ 개최…대상에 함기석 시인 영예",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169643",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4154cef8232af199f0",
-      "title": "담양군, 창평 도시재생사업으로 주민 주도 마을카페 운영 기반 다져",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169644",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "ea334c039bc975ca1e",
-      "title": "“요람에서 노년까지 든든하게”…장성군, 전 세대 아우르는 ‘행복도시’ 조성 박차",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169645",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "ebc98cf6d36dba113b",
-      "title": "장성군, 3년 연속 ‘통합건강증진사업’ 우수기관 선정…어르신 맞춤형 건강관리 호평",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169646",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e55968f0e49ebb4f8e",
-      "title": "진도군, 200억 원 규모 ‘다도해해상국립공원 생태탐방원’ 조성 본격 추진",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169649",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "d3fb6e32477ee10c4a",
-      "title": "함평 겨울빛축제, 오는 18일부터 14일간 빛의 향연…“개막의 설렘부터 송년의 감동까지”",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169647",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2d8e7c065306176ebe",
-      "title": "민주평통 함평군협의회, ‘2026년 평화통일 시민교실’ 성료",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169648",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3a2b5016e4e5311c21",
-      "title": "진도군, ‘2028년 국고 건의·공모사업 대응 보고회’ 개최",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169650",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "dcf80ddb7f84f7bd1e",
-      "title": "진도군, ‘호남권 감염병 예방 및 대응 분야’ 질병관리청장 기관 표창 수상",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169651",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "b1ee74769fb408d7b2",
-      "title": "진도 관광두레, ‘2026 관광두레 전국대회’서 여행상품 1위·기념품 우수작 석권",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169652",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "090de9081d6378414c",
-      "title": "“민원 담당자는 진도군의 얼굴”…이재각 군수, 일선 민원 공무원 격려 및 소통 행보",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169653",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c4524d82ae009f7abe",
-      "title": "말레이시아항공, 28년 만에 부산~쿠알라룸푸르 직항 재취항…주 4회 운항",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169572",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2dbc791dce86b9f565",
-      "title": "광산구 시설관리공단 임영일 이사장, 왜곡된 노사 관계 타파…\"공기업 역할 재정립 전환점 필요\"",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169490",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "0ef1639ff3c5837c0b",
-      "title": "대한항공, 美 글로벌 트래블러 ‘2026 올해의 항공사’ 선정… 3개 부문 추가 수상",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169520",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "96db9146eddea0df69",
-      "title": "신안군, 14개 읍·면에서 사랑의 김장 나눔…김치 3만여 포기 전달",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169568",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "172fbe0a8f19d48818",
-      "title": "해남군, 노인일자리 규모 확대 시행",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169567",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "25c4923af6e0725795",
-      "title": "한·태국 기업인·크리에이터 한자리에…'KIB Awards 2026' 서울서 성료",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169565",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "bb75e39c2497602c93",
-      "title": "화성특례시, 국제표준 'ISO 45001' 사후심사 통과…인증 유지",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169488",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "fc4e64c8fd70d20dfc",
-      "title": "전남광주특별시의회 '개발이익 환원' 제도화…개발의 열매 시민의 삶으로",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169497",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "ba0c85071e95867987",
-      "title": "안양시, 공무원 노사문화 우수행정기관 첫 도전서 장관 표창 수상",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169492",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "65759dc9c1d826c434",
-      "title": "화성시의회, 화성소공인 기술혁신협의회 송년행사 및 정기총회 참석",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169494",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "70cad5a195f3f134a4",
-      "title": "독도재단 글로벌 독도 서포터즈로 다시 만난 독도, 가나 출신 유학생 나나의 이야기",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169489",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "bf3b345fca6c7e2576",
-      "title": "고창군, 서해안철도 제5차 국가철도망 구축계획 반영 쾌거",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169476",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "38273da96de92cdf3d",
-      "title": "김제시, 2027년 국가예산 역대 최대 1조 2,315억원 확보",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169477",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "b313a9689e5c7dd02d",
-      "title": "부안군, 2027년 국가예산 6751억원 확보 역대 최대 확보",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169478",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "d70d52b2c0d6a5178a",
-      "title": "유희태 완주군수, 선거법 무혐의 “갈등 넘어 통합과 실력 경쟁의 시대로”",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169479",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "f86b2f21e0a85286ee",
-      "title": "인공지능·반도체로 산업 대전환…익산시, 국비 1.1조 달성",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169480",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c8f091ba108cf45a65",
-      "title": "익산시, 첨단기술 기업 유치로 홀로그램 산업 외연 넓힌다",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169481",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2d971991e80473b52e",
-      "title": "“임실군민 연 180만원 받는다” 농어촌 기본소득 시범사업 최종 선정",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169482",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "7ce6bf6cc9fbdc1ace",
-      "title": "전주시, 2027년도 국가예산 2조 3676억 원 확보",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169484",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a87e51633a3dd43d73",
-      "title": "정읍시, ‘제18회 다산목민대상’수상…시민 중심 혁신행정 빛났다",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169485",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5670f3ac1d4f58f5cc",
-      "title": "고흥의 미래 100년을 열다! 고흥 우주선철도 국가계획 반영 환영",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169486",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "22608cb43c320c8520",
-      "title": "고흥군, 2026년 노후 상수도 정비사업 최우수 지자체 선정",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169487",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "fe810e0ee0fc018418",
-      "title": "문체부, 194개 회원국 대상 공정이용 안내서·학습데이터 거래DB 등 선도적 정책 공유",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169493",
       "source_id": "ttlnews",
       "relevance_evidence": {
         "rule_version": "0.2",

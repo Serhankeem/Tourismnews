@@ -1,12 +1,12 @@
 {
   "version": "0.5",
-  "checked_at": "2026-11-30T08:38:37+09:00",
+  "checked_at": "2026-12-07T12:49:18+09:00",
   "status": "partial",
   "target_sources": 11,
   "source_coverage": 11,
   "connected_sources": 6,
   "publishing_sources": 5,
-  "candidate_reports": 248,
+  "candidate_reports": 249,
   "candidates_this_run": 173,
   "verified_candidates_this_run": 116,
   "verified_this_run": 116,
@@ -15,13 +15,13 @@
   "verified_manual_reports": 0,
   "excluded_this_run": 93,
   "duplicate_reports": 0,
-  "duplicate_observations": 220,
+  "duplicate_observations": 221,
   "published_reports": 148,
   "archived_reports": 148,
-  "new_reports_this_run": 1,
-  "new_automatic_reports_this_run": 1,
+  "new_reports_this_run": 0,
+  "new_automatic_reports_this_run": 0,
   "new_manual_reports_this_run": 0,
-  "new_reports_last30d": 2,
+  "new_reports_last30d": 1,
   "automatic_reports": 148,
   "manual_reports": 0,
   "by_publisher": {
@@ -30,8 +30,8 @@
       "new_last30d": 0,
       "latest_publication": null,
       "latest_registration": null,
-      "last_collection": "2026-11-30T08:38:37+09:00",
-      "last_successful_collection": "2026-11-30T08:38:37+09:00",
+      "last_collection": "2026-12-07T12:49:18+09:00",
+      "last_successful_collection": "2026-12-07T12:49:18+09:00",
       "success_rate": 1.0
     },
     "한국문화관광연구원": {
@@ -39,9 +39,9 @@
       "new_last30d": 0,
       "latest_publication": "2026",
       "latest_registration": null,
-      "last_collection": "2026-11-30T08:38:37+09:00",
-      "last_successful_collection": "2026-11-30T08:38:37+09:00",
-      "success_rate": 0.8888888888888888
+      "last_collection": "2026-12-07T12:49:18+09:00",
+      "last_successful_collection": "2026-12-07T12:49:18+09:00",
+      "success_rate": 0.9
     },
     "한국관광공사 / 관광데이터랩": {
       "published": 0,
@@ -66,9 +66,9 @@
       "new_last30d": 0,
       "latest_publication": "2026-10-28",
       "latest_registration": null,
-      "last_collection": "2026-11-30T08:38:37+09:00",
+      "last_collection": "2026-12-07T12:49:18+09:00",
       "last_successful_collection": null,
-      "success_rate": 0.2857142857142857
+      "success_rate": 0.25
     },
     "UN Tourism": {
       "published": 0,
@@ -90,11 +90,11 @@
     },
     "European Travel Commission (ETC)": {
       "published": 30,
-      "new_last30d": 2,
+      "new_last30d": 1,
       "latest_publication": "2026-11-09",
       "latest_registration": null,
-      "last_collection": "2026-11-30T08:38:37+09:00",
-      "last_successful_collection": "2026-11-30T08:38:37+09:00",
+      "last_collection": "2026-12-07T12:49:18+09:00",
+      "last_successful_collection": "2026-12-07T12:49:18+09:00",
       "success_rate": 1.0
     },
     "WTTC": {
@@ -111,17 +111,17 @@
       "new_last30d": 0,
       "latest_publication": "2026-06-30",
       "latest_registration": null,
-      "last_collection": "2026-11-30T08:38:37+09:00",
+      "last_collection": "2026-12-07T12:49:18+09:00",
       "last_successful_collection": "2026-11-02T13:24:45+09:00",
-      "success_rate": 0.3333333333333333
+      "success_rate": 0.2857142857142857
     },
     "한국교통연구원": {
       "published": 5,
       "new_last30d": 0,
       "latest_publication": "2026-09-15",
       "latest_registration": null,
-      "last_collection": "2026-11-30T08:38:37+09:00",
-      "last_successful_collection": "2026-11-30T08:38:37+09:00",
+      "last_collection": "2026-12-07T12:49:18+09:00",
+      "last_successful_collection": "2026-12-07T12:49:18+09:00",
       "success_rate": 1.0
     }
   },
@@ -153,7 +153,7 @@
       "detail_errors": 0,
       "date_holds": 57,
       "rights_holds": 0,
-      "last_successful_at": "2026-11-30T08:38:37+09:00",
+      "last_successful_at": "2026-12-07T12:49:18+09:00",
       "success_rate": 1.0
     },
     {
@@ -173,8 +173,8 @@
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_successful_at": "2026-11-30T08:38:37+09:00",
-      "success_rate": 0.8888888888888888
+      "last_successful_at": "2026-12-07T12:49:18+09:00",
+      "success_rate": 0.9
     },
     {
       "id": "kto",
@@ -233,7 +233,7 @@
       "rights_holds": 0,
       "error": "robots_unverified:http_403",
       "last_successful_at": null,
-      "success_rate": 0.2857142857142857
+      "success_rate": 0.25
     },
     {
       "id": "untourism",
@@ -290,7 +290,7 @@
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_successful_at": "2026-11-30T08:38:37+09:00",
+      "last_successful_at": "2026-12-07T12:49:18+09:00",
       "success_rate": 1.0
     },
     {
@@ -331,7 +331,7 @@
       "rights_holds": 0,
       "error": "HTTP Error 403: Forbidden",
       "last_successful_at": "2026-11-02T13:24:45+09:00",
-      "success_rate": 0.3333333333333333
+      "success_rate": 0.2857142857142857
     },
     {
       "id": "koti",
@@ -344,13 +344,13 @@
       "verified_candidates": 40,
       "catalog_entries": 40,
       "excluded_reports": 35,
-      "duplicate_observations": 39,
+      "duplicate_observations": 40,
       "duplicate_editions_merged": 0,
-      "new_reports": 1,
+      "new_reports": 0,
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_successful_at": "2026-11-30T08:38:37+09:00",
+      "last_successful_at": "2026-12-07T12:49:18+09:00",
       "success_rate": 1.0
     }
   ],
@@ -552,6 +552,11 @@
     },
     {
       "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/1033?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
       "url": "https://www.yanolja-research.com/insight/view/1018?lang=kr",
       "error": "registration_date_not_verified_as_publication_date"
     },
@@ -618,11 +623,6 @@
     {
       "source_id": "yanolja",
       "url": "https://www.yanolja-research.com/insight/view/684?lang=kr",
-      "error": "registration_date_not_verified_as_publication_date"
-    },
-    {
-      "source_id": "yanolja",
-      "url": "https://www.yanolja-research.com/insight/view/674?lang=kr",
       "error": "registration_date_not_verified_as_publication_date"
     },
     {
@@ -834,6 +834,6 @@
     "access_verified": 173,
     "metadata_verified": 116,
     "rights_reviewed": 116,
-    "newly_published": 1
+    "newly_published": 0
   }
 }
