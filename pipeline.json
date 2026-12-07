@@ -36,7 +36,8 @@
   ],
   "optional_public_files": [
     "site/data/market_weather_index.json",
-    "site/data/market_weather_archive.json"
+    "site/data/market_weather_archive.json",
+    "site/data/balanced_weather_feed.json"
   ],
   "static_public_files": [
     "assets/.gitkeep",
@@ -50,6 +51,7 @@
     "assets/favicon.ico",
     "assets/icon-192.png",
     "assets/icon-512.png",
+    "balanced-market-weather-feed.js",
     "balanced-market-weather-reader.js",
     "balanced-weather-contract.js",
     "briefing.js",
@@ -75,5 +77,8 @@
     "research.css",
     "research.js",
     "ui-2.css"
+  ],
+  "optional_private_files": [
+    "collector_state/balanced_weather_releases.json"
   ]
 }

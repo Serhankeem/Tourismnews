@@ -166,6 +166,9 @@ def from_environment(code,code_sha,manuscript_hash,candidate_hash,at):
         gate.require(len(raw)<=LIMIT and decoder.eof and not decoder.unused_data,'candidate_size_or_encoding_invalid')
     except gate.GateError:raise
     except Exception:raise gate.GateError('candidate_size_or_encoding_invalid') from None
+    if gate.decode(raw).get('kind')=='private_balanced_release_candidate':
+        from .balanced_publication import from_candidate
+        return from_candidate(raw,manuscript_hash,candidate_hash,GitHub(env.get('PIPELINE_GITHUB_TOKEN')),env,code,code_sha,at)
     return Request(raw,manuscript_hash,candidate_hash,GitHub(env.get('PIPELINE_GITHUB_TOKEN')),env,code,code_sha,at)
 
 

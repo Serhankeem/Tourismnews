@@ -27,13 +27,13 @@ def read(path):
 
 def configuration(root=ROOT):
     cfg = read(Path(root)/'pipeline.json')
-    if any(not name.startswith('site/data/') for name in cfg['public_files']+cfg.get('optional_public_files',[])) or any(not name.startswith('collector_state/') for name in cfg['private_files']):
+    if any(not name.startswith('site/data/') for name in cfg['public_files']+cfg.get('optional_public_files',[])) or any(not name.startswith('collector_state/') for name in cfg['private_files']+cfg.get('optional_private_files',[])):
         raise DataError('data_ownership_prefix_invalid')
-    for name in cfg['public_files'] + cfg['private_files'] + cfg.get('optional_public_files',[]):
+    for name in cfg['public_files'] + cfg['private_files'] + cfg.get('optional_public_files',[]) + cfg.get('optional_private_files',[]):
         p = Path(name)
         if p.is_absolute() or '..' in p.parts or p.suffix != '.json' or len(p.parts) != (3 if name.startswith('site/data/') else 2):
             raise DataError('unsafe_data_path')
-    names=cfg['public_files']+cfg['private_files']+cfg.get('optional_public_files',[])
+    names=cfg['public_files']+cfg['private_files']+cfg.get('optional_public_files',[])+cfg.get('optional_private_files',[])
     if len(set(names)) != len(names):
         raise DataError('duplicate_data_path')
     return cfg
@@ -41,13 +41,21 @@ def configuration(root=ROOT):
 
 def optional(cfg,root):
     from ..macro.weather_release import PUBLIC_FILES
+    from ..macro.balanced_publication import PUBLIC_FILE,HISTORY_FILE
     allowed=cfg.get('optional_public_files',[])
-    if allowed and tuple(allowed)!=PUBLIC_FILES:raise DataError('optional_public_allowlist_invalid')
-    present=[(Path(root)/name).exists() for name in allowed]
-    if any(present) and not all(present):raise DataError('monthly_pair_incomplete')
+    private=cfg.get('optional_private_files',[])
+    if tuple(allowed) not in ((),PUBLIC_FILES,(*PUBLIC_FILES,PUBLIC_FILE)) or tuple(private) not in ((),(HISTORY_FILE,)):raise DataError('optional_public_allowlist_invalid')
+    if (PUBLIC_FILE in allowed)!=(HISTORY_FILE in private):raise DataError('balanced_feed_pair_incomplete')
     result=copy.deepcopy(cfg)
-    if present and all(present):
-        result['public_files']+= [name for name in allowed if name not in result['public_files']]
+    groups=[(PUBLIC_FILES,'monthly_pair_incomplete')]
+    if PUBLIC_FILE in allowed:groups.append(((PUBLIC_FILE,HISTORY_FILE),'balanced_feed_pair_incomplete'))
+    for names,error in groups:
+        present=[(Path(root)/n).exists() for n in names]
+        if any(present) and not all(present):raise DataError(error)
+        if all(present):
+            for n in names:
+                bucket='public_files' if n.startswith('site/') else 'private_files'
+                if n not in result[bucket]:result[bucket].append(n)
     return result
 
 
@@ -76,7 +84,7 @@ def copy_data(source, target, cfg):
 
 def owner(name):
     leaf = Path(name).name
-    if leaf.startswith('market_weather_'):return 'weather'
+    if leaf.startswith('market_weather_') or leaf in ('balanced_weather_feed.json','balanced_weather_releases.json'):return 'weather'
     if leaf.startswith('reports_') or leaf == 'reports.json':
         return 'reports'
     if leaf.startswith('macro_') or leaf == 'macro.json':
