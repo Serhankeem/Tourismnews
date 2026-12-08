@@ -967,6 +967,56 @@
         }
       ],
       "notice": "메타데이터 기반 후보 선별 · 본문 요약·실제 발송·구독은 제공하지 않습니다."
+    },
+    {
+      "schema_version": 5,
+      "generated_at": "2026-12-08T14:17:55+09:00",
+      "briefing_date": "2026-12-08",
+      "last_successful_fetch": "2026-12-08T14:17:55+09:00",
+      "status": "candidates_ready",
+      "recent_news_count": 4,
+      "selected_count": 3,
+      "collection": {
+        "status": "partial",
+        "successful_sources": 50,
+        "source_count": 60,
+        "failed_sources": 10
+      },
+      "mode": "live_rss",
+      "title": "관광산업 주요 뉴스 브리핑 후보",
+      "items": [
+        {
+          "title": "트립스토어, 방한 여행 BtoB 진출…국내외 여행사에 한국 여행 상품 공급",
+          "source": "퍼블릭뉴스통신(TTL)",
+          "published_at": "2026-12-08T10:12:14+09:00",
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3170256",
+          "category": "여행산업",
+          "keywords": [
+            "여행사"
+          ]
+        },
+        {
+          "title": "‘세계의 시선이 대한민국으로, 여행의 발길이 지역으로’, 2028년 방한객 3천만 명 시대 연다",
+          "source": "문화체육관광부 보도자료",
+          "published_at": "2026-12-07T16:14:00+09:00",
+          "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22894",
+          "category": "인바운드",
+          "keywords": [
+            "방한객"
+          ]
+        },
+        {
+          "title": "한국여행업협회, 중국 여행박람회서 단체관광객 유치 판촉·상담",
+          "source": "퍼블릭뉴스통신(TTL)",
+          "published_at": "2026-12-07T21:06:18+09:00",
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3170065",
+          "category": "여행산업",
+          "keywords": [
+            "여행업"
+          ]
+        }
+      ],
+      "notice": "메타데이터 기반 후보 선별 · 본문 요약·실제 발송·구독은 제공하지 않습니다."
     }
   ]
 }

@@ -1389,6 +1389,64 @@
           "published_at": "2026-12-06T21:37:05+09:00"
         }
       ]
+    },
+    {
+      "briefing_date": "2026-12-08",
+      "generated_at": "2026-12-08T14:17:55+09:00",
+      "mode": "live_rss",
+      "decisions": [
+        {
+          "article_id": "16d72a21fe12638e8d",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "여행산업",
+          "new_category": true,
+          "age_hours": 4.09,
+          "published_at": "2026-12-08T10:12:14+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "1c29190475187f4c00",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "인바운드",
+          "new_category": true,
+          "age_hours": 22.07,
+          "published_at": "2026-12-07T16:14:00+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "b9e8442ab802ffb6be",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "여행산업",
+          "new_category": false,
+          "age_hours": 17.19,
+          "published_at": "2026-12-07T21:06:18+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "81ea4ad8227ec93795",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-08T00:10:00+09:00"
+        }
+      ]
     }
   ]
 }
