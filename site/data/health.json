@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T21:17:13+09:00",
-  "last_successful_fetch": "2026-12-08T21:17:13+09:00",
+  "checked_at": "2026-12-08T23:43:00+09:00",
+  "last_successful_fetch": "2026-12-08T23:43:00+09:00",
   "status": "partial",
   "sources": [
     {
@@ -37,33 +37,89 @@
       "id": "seoul_culture",
       "name": "서울시 내 손안에 서울 문화",
       "url": "https://mediahub.seoul.go.kr/news/rss/06",
-      "status": "error",
-      "error_kind": "transport_error",
-      "error": "OSError: robots_unverified:transport_error"
+      "status": "ok",
+      "rss_items": 20,
+      "matched": 0,
+      "held": 0,
+      "relevance_counts": {
+        "Direct": 0,
+        "Indirect": 0,
+        "Irrelevant": 20
+      },
+      "category_published": {
+        "관광정책": 0,
+        "인바운드": 0,
+        "여행산업": 0,
+        "항공·숙박": 0,
+        "문화·트렌드": 0,
+        "경제·시장": 0
+      }
     },
     {
       "id": "seoul_economy",
       "name": "서울시 내 손안에 서울 경제",
       "url": "https://mediahub.seoul.go.kr/news/rss/04",
-      "status": "error",
-      "error_kind": "transport_error",
-      "error": "OSError: robots_unverified:transport_error"
+      "status": "ok",
+      "rss_items": 20,
+      "matched": 0,
+      "held": 0,
+      "relevance_counts": {
+        "Direct": 0,
+        "Indirect": 0,
+        "Irrelevant": 20
+      },
+      "category_published": {
+        "관광정책": 0,
+        "인바운드": 0,
+        "여행산업": 0,
+        "항공·숙박": 0,
+        "문화·트렌드": 0,
+        "경제·시장": 0
+      }
     },
     {
       "id": "seoul_transport",
       "name": "서울시 내 손안에 서울 교통",
       "url": "https://mediahub.seoul.go.kr/news/rss/01",
-      "status": "error",
-      "error_kind": "transport_error",
-      "error": "OSError: robots_unverified:transport_error"
+      "status": "ok",
+      "rss_items": 20,
+      "matched": 0,
+      "held": 0,
+      "relevance_counts": {
+        "Direct": 0,
+        "Indirect": 0,
+        "Irrelevant": 20
+      },
+      "category_published": {
+        "관광정책": 0,
+        "인바운드": 0,
+        "여행산업": 0,
+        "항공·숙박": 0,
+        "문화·트렌드": 0,
+        "경제·시장": 0
+      }
     },
     {
       "id": "seoul_environment",
       "name": "서울시 내 손안에 서울 환경",
       "url": "https://mediahub.seoul.go.kr/news/rss/05",
-      "status": "error",
-      "error_kind": "transport_error",
-      "error": "OSError: robots_unverified:transport_error"
+      "status": "ok",
+      "rss_items": 20,
+      "matched": 0,
+      "held": 0,
+      "relevance_counts": {
+        "Direct": 0,
+        "Indirect": 0,
+        "Irrelevant": 20
+      },
+      "category_published": {
+        "관광정책": 0,
+        "인바운드": 0,
+        "여행산업": 0,
+        "항공·숙박": 0,
+        "문화·트렌드": 0,
+        "경제·시장": 0
+      }
     },
     {
       "id": "sec_booking",
@@ -193,20 +249,20 @@
       "url": "https://www.traveldaily.co.kr/rss/allArticle.xml",
       "status": "ok",
       "rss_items": 50,
-      "matched": 4,
+      "matched": 6,
       "held": 0,
       "relevance_counts": {
-        "Direct": 4,
+        "Direct": 6,
         "Indirect": 0,
-        "Irrelevant": 46
+        "Irrelevant": 44
       },
       "category_published": {
-        "관광정책": 1,
-        "인바운드": 0,
+        "관광정책": 0,
+        "인바운드": 1,
         "여행산업": 2,
         "항공·숙박": 0,
-        "문화·트렌드": 1,
-        "경제·시장": 0
+        "문화·트렌드": 2,
+        "경제·시장": 1
       }
     },
     {
@@ -255,34 +311,34 @@
     }
   ],
   "source_count": 19,
-  "successful_sources": 7,
+  "successful_sources": 11,
   "schema_version": 2,
   "rule_version": "0.2",
   "category_counts": {
     "관광정책": 23,
-    "인바운드": 25,
-    "여행산업": 28,
+    "인바운드": 26,
+    "여행산업": 29,
     "항공·숙박": 113,
-    "문화·트렌드": 31,
-    "경제·시장": 4
+    "문화·트렌드": 32,
+    "경제·시장": 5
   },
   "review_queue_count": 2,
   "discovery": {
     "schema_version": 3,
-    "checked_at": "2026-12-08T21:17:13+09:00",
+    "checked_at": "2026-12-08T23:43:00+09:00",
     "publication_result": "partial",
     "discovery_status": "partial",
-    "received": 4251,
-    "new_discoveries": 2331,
-    "duplicate_observations": 1686,
-    "new_auto_published": 2,
-    "total_published": 224,
+    "received": 4100,
+    "new_discoveries": 294,
+    "duplicate_observations": 3571,
+    "new_auto_published": 4,
+    "total_published": 228,
     "total_published_scope": "current_public_views_all_record_types",
-    "total_archived": 229,
-    "newsroom_count": 216,
+    "total_archived": 233,
+    "newsroom_count": 220,
     "filings_count": 5,
     "other_research_count": 3,
-    "new_newsroom_items": 2,
+    "new_newsroom_items": 4,
     "new_filings": 0,
     "newsroom_korea_direct_count": 56,
     "newsroom_korea_direct_last7d": 5,
@@ -301,9 +357,9 @@
       },
       "hospitalitynet": {
         "count": 80,
-        "originally_published_last7d": 18,
+        "originally_published_last7d": 13,
         "korea_direct": 0,
-        "new_this_run": 1
+        "new_this_run": 0
       },
       "mcst_press": {
         "count": 9,
@@ -318,10 +374,10 @@
         "new_this_run": 0
       },
       "traveldaily": {
-        "count": 46,
-        "originally_published_last7d": 7,
+        "count": 50,
+        "originally_published_last7d": 8,
         "korea_direct": 19,
-        "new_this_run": 0
+        "new_this_run": 4
       },
       "traveltimes": {
         "count": 39,
@@ -333,46 +389,46 @@
         "count": 37,
         "originally_published_last7d": 4,
         "korea_direct": 17,
-        "new_this_run": 1
+        "new_this_run": 0
       }
     },
     "newsroom_category_counts": {
       "관광정책": 23,
-      "인바운드": 25,
-      "여행산업": 27,
+      "인바운드": 26,
+      "여행산업": 28,
       "항공·숙박": 106,
-      "문화·트렌드": 31,
-      "경제·시장": 4
+      "문화·트렌드": 32,
+      "경제·시장": 5
     },
     "newsroom_tier_counts": {
       "korea_direct": 56,
       "global_major": 0,
-      "reference": 160
+      "reference": 164
     },
-    "newsroom_originally_published_last24h": 4,
-    "newsroom_originally_published_last7d": 34,
-    "newsroom_newly_added_last24h": 5,
+    "newsroom_originally_published_last24h": 8,
+    "newsroom_originally_published_last7d": 30,
+    "newsroom_newly_added_last24h": 9,
     "new_backfilled": 0,
     "record_type_counts": {
-      "news": 221,
+      "news": 225,
       "regulatory_filing": 5,
       "statistical_release": 3,
       "government_notice": 0
     },
     "category_counts": {
       "관광정책": 23,
-      "인바운드": 25,
-      "여행산업": 28,
+      "인바운드": 26,
+      "여행산업": 29,
       "항공·숙박": 110,
-      "문화·트렌드": 31,
-      "경제·시장": 4
+      "문화·트렌드": 32,
+      "경제·시장": 5
     },
-    "discovered_last24h": 5852,
-    "discovered_last7d": 35745,
-    "auto_published_last24h": 5,
-    "auto_published_last7d": 36,
-    "originally_published_last24h": 4,
-    "originally_published_last7d": 34,
+    "discovered_last24h": 5582,
+    "discovered_last7d": 36039,
+    "auto_published_last24h": 9,
+    "auto_published_last7d": 40,
+    "originally_published_last24h": 8,
+    "originally_published_last7d": 30,
     "sources": [
       {
         "id": "mcst_press",
@@ -412,7 +468,7 @@
           "limitation": "Only items currently returned by the official feed. No article or archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920159680638723,
+        "success_rate": 0.9920318725099602,
         "news_conversion_last7d": {
           "observed_unique": 10,
           "industry_candidates": 1,
@@ -467,7 +523,7 @@
           "limitation": "Only items currently returned by the official feed. No article or archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.7564870259481038,
+        "success_rate": 0.7569721115537849,
         "news_conversion_last7d": {
           "observed_unique": 2,
           "industry_candidates": 0,
@@ -539,11 +595,11 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
-        "received": 0,
-        "new_discoveries": 0,
-        "duplicates": 0,
+        "received": 20,
+        "new_discoveries": 3,
+        "duplicates": 17,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -553,7 +609,7 @@
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
         "publication_policy": {
           "status": "approved",
@@ -567,14 +623,23 @@
           "max_days": 90,
           "limitation": "Only items currently returned by the official feed. No article or archive crawling."
         },
-        "status": "error",
-        "error_kind": "access_policy",
-        "error": "robots_unverified:transport_error",
-        "success_rate": 0.9101796407185628,
-        "news_conversion_last7d": null,
+        "status": "ok",
+        "success_rate": 0.9103585657370518,
+        "news_conversion_last7d": {
+          "observed_unique": 20,
+          "industry_candidates": 0,
+          "approved_candidates": 0,
+          "public_observed_candidates": 0,
+          "new_public_candidates": 0,
+          "irrelevant_unique": 20,
+          "rights_held_unique": 0,
+          "candidate_to_approved": null,
+          "candidate_to_public": null,
+          "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
+        },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "fetch_failed"
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "seoul_economy",
@@ -585,11 +650,11 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
-        "received": 0,
-        "new_discoveries": 0,
-        "duplicates": 0,
+        "received": 20,
+        "new_discoveries": 1,
+        "duplicates": 19,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -599,7 +664,7 @@
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
         "publication_policy": {
           "status": "approved",
@@ -613,14 +678,23 @@
           "max_days": 90,
           "limitation": "Only items currently returned by the official feed. No article or archive crawling."
         },
-        "status": "error",
-        "error_kind": "access_policy",
-        "error": "robots_unverified:transport_error",
-        "success_rate": 0.9461077844311377,
-        "news_conversion_last7d": null,
+        "status": "ok",
+        "success_rate": 0.9462151394422311,
+        "news_conversion_last7d": {
+          "observed_unique": 3,
+          "industry_candidates": 0,
+          "approved_candidates": 0,
+          "public_observed_candidates": 0,
+          "new_public_candidates": 0,
+          "irrelevant_unique": 3,
+          "rights_held_unique": 0,
+          "candidate_to_approved": null,
+          "candidate_to_public": null,
+          "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
+        },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "fetch_failed"
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "seoul_transport",
@@ -631,11 +705,11 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
-        "received": 0,
-        "new_discoveries": 0,
-        "duplicates": 0,
+        "received": 20,
+        "new_discoveries": 2,
+        "duplicates": 18,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -645,7 +719,7 @@
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
         "publication_policy": {
           "status": "approved",
@@ -659,14 +733,23 @@
           "max_days": 90,
           "limitation": "Only items currently returned by the official feed. No article or archive crawling."
         },
-        "status": "error",
-        "error_kind": "access_policy",
-        "error": "robots_unverified:transport_error",
-        "success_rate": 0.7524950099800399,
-        "news_conversion_last7d": null,
+        "status": "ok",
+        "success_rate": 0.7529880478087649,
+        "news_conversion_last7d": {
+          "observed_unique": 4,
+          "industry_candidates": 0,
+          "approved_candidates": 0,
+          "public_observed_candidates": 0,
+          "new_public_candidates": 0,
+          "irrelevant_unique": 4,
+          "rights_held_unique": 0,
+          "candidate_to_approved": null,
+          "candidate_to_public": null,
+          "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
+        },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "fetch_failed"
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "seoul_environment",
@@ -677,11 +760,11 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
-        "received": 0,
-        "new_discoveries": 0,
-        "duplicates": 0,
+        "received": 20,
+        "new_discoveries": 2,
+        "duplicates": 18,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -691,7 +774,7 @@
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 20
         },
         "publication_policy": {
           "status": "approved",
@@ -705,14 +788,23 @@
           "max_days": 90,
           "limitation": "Only items currently returned by the official feed. No article or archive crawling."
         },
-        "status": "error",
-        "error_kind": "access_policy",
-        "error": "robots_unverified:transport_error",
-        "success_rate": 0.5788423153692615,
-        "news_conversion_last7d": null,
+        "status": "ok",
+        "success_rate": 0.5796812749003984,
+        "news_conversion_last7d": {
+          "observed_unique": 3,
+          "industry_candidates": 0,
+          "approved_candidates": 0,
+          "public_observed_candidates": 0,
+          "new_public_candidates": 0,
+          "irrelevant_unique": 3,
+          "rights_held_unique": 0,
+          "candidate_to_approved": null,
+          "candidate_to_public": null,
+          "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
+        },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "fetch_failed"
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "mss_press",
@@ -726,8 +818,8 @@
           "Irrelevant": 20
         },
         "received": 20,
-        "new_discoveries": 1,
-        "duplicates": 19,
+        "new_discoveries": 0,
+        "duplicates": 20,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -767,7 +859,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "msit_press",
@@ -781,8 +873,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 1,
-        "duplicates": 49,
+        "new_discoveries": 0,
+        "duplicates": 50,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -822,7 +914,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "sec_booking",
@@ -869,7 +961,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.003992015968063872,
+        "success_rate": 0.00398406374501992,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -920,7 +1012,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.003992015968063872,
+        "success_rate": 0.00398406374501992,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -971,7 +1063,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.003992015968063872,
+        "success_rate": 0.00398406374501992,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -1022,7 +1114,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.003992015968063872,
+        "success_rate": 0.00398406374501992,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -1073,7 +1165,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.003992015968063872,
+        "success_rate": 0.00398406374501992,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -1124,7 +1216,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.003992015968063872,
+        "success_rate": 0.00398406374501992,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -1175,7 +1267,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.003992015968063872,
+        "success_rate": 0.00398406374501992,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -1221,7 +1313,7 @@
           "limitation": "Last 100 official press releases per query only; local 90-day gate and verified first_published_at. No article-body crawling or unsupported pagination."
         },
         "status": "ok",
-        "success_rate": 0.998003992015968,
+        "success_rate": 0.99800796812749,
         "news_conversion_last7d": {
           "observed_unique": 0,
           "industry_candidates": 0,
@@ -1250,8 +1342,8 @@
           "Irrelevant": 14
         },
         "received": 100,
-        "new_discoveries": 1,
-        "duplicates": 15,
+        "new_discoveries": 0,
+        "duplicates": 16,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -1278,7 +1370,7 @@
           "limitation": "Last 100 official press releases per query only; local 90-day gate and verified first_published_at. No article-body crawling or unsupported pagination."
         },
         "status": "ok",
-        "success_rate": 0.998003992015968,
+        "success_rate": 0.99800796812749,
         "news_conversion_last7d": {
           "observed_unique": 0,
           "industry_candidates": 0,
@@ -1293,7 +1385,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "koreanair",
@@ -1307,8 +1399,8 @@
           "Irrelevant": 10
         },
         "received": 10,
-        "new_discoveries": 0,
-        "duplicates": 10,
+        "new_discoveries": 3,
+        "duplicates": 7,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -1333,14 +1425,14 @@
           "limitation": "No pagination or article fetching without explicit archive/reuse permission."
         },
         "status": "ok",
-        "success_rate": 0.998003992015968,
+        "success_rate": 0.99800796812749,
         "news_conversion_last7d": {
-          "observed_unique": 3,
+          "observed_unique": 6,
           "industry_candidates": 0,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 3,
+          "irrelevant_unique": 6,
           "rights_held_unique": 0,
           "candidate_to_approved": null,
           "candidate_to_public": null,
@@ -1348,7 +1440,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "no_new_candidate"
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "tripcom_news",
@@ -1390,7 +1482,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:http_403",
-        "success_rate": 0.0718562874251497,
+        "success_rate": 0.07171314741035857,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -1436,12 +1528,12 @@
         "status": "ok",
         "success_rate": 1.0,
         "news_conversion_last7d": {
-          "observed_unique": 5,
+          "observed_unique": 4,
           "industry_candidates": 1,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 4,
+          "irrelevant_unique": 3,
           "rights_held_unique": 1,
           "candidate_to_approved": 0.0,
           "candidate_to_public": 0.0,
@@ -1463,8 +1555,8 @@
           "Irrelevant": 9
         },
         "received": 10,
-        "new_discoveries": 0,
-        "duplicates": 10,
+        "new_discoveries": 1,
+        "duplicates": 9,
         "rights_holds": 1,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -1504,7 +1596,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "no_new_candidate"
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "yonhap",
@@ -1518,8 +1610,8 @@
           "Irrelevant": 120
         },
         "received": 120,
-        "new_discoveries": 77,
-        "duplicates": 43,
+        "new_discoveries": 0,
+        "duplicates": 120,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -1544,7 +1636,7 @@
           "limitation": "No pagination or article fetching without explicit archive/reuse permission."
         },
         "status": "ok",
-        "success_rate": 0.998003992015968,
+        "success_rate": 0.99800796812749,
         "news_conversion_last7d": {
           "observed_unique": 120,
           "industry_candidates": 0,
@@ -1559,7 +1651,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "traveltimes",
@@ -1606,7 +1698,7 @@
           "limitation": "Only currently returned RSS metadata; no archive pagination, body retrieval or complete 7-day volume claim."
         },
         "status": "ok",
-        "success_rate": 0.9960079840319361,
+        "success_rate": 0.9960159362549801,
         "news_conversion_last7d": {
           "observed_unique": 30,
           "industry_candidates": 4,
@@ -1630,13 +1722,13 @@
         "group": "media",
         "fetch_attempted": true,
         "news_classifications": {
-          "Direct": 4,
+          "Direct": 6,
           "Indirect": 0,
-          "Irrelevant": 46
+          "Irrelevant": 44
         },
         "received": 50,
-        "new_discoveries": 0,
-        "duplicates": 50,
+        "new_discoveries": 16,
+        "duplicates": 34,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -1644,9 +1736,9 @@
         "future_date_holds": 0,
         "attribution_holds": 0,
         "classifications": {
-          "Direct": 4,
+          "Direct": 6,
           "Indirect": 0,
-          "Irrelevant": 46
+          "Irrelevant": 44
         },
         "publication_policy": {
           "status": "approved",
@@ -1668,22 +1760,22 @@
           "limitation": "Only currently returned RSS metadata; no archive pagination, body retrieval or complete 7-day volume claim."
         },
         "status": "ok",
-        "success_rate": 0.9960079840319361,
+        "success_rate": 0.9960159362549801,
         "news_conversion_last7d": {
           "observed_unique": 50,
-          "industry_candidates": 4,
-          "approved_candidates": 4,
-          "public_observed_candidates": 4,
-          "new_public_candidates": 0,
-          "irrelevant_unique": 46,
+          "industry_candidates": 6,
+          "approved_candidates": 6,
+          "public_observed_candidates": 6,
+          "new_public_candidates": 4,
+          "irrelevant_unique": 44,
           "rights_held_unique": 0,
           "candidate_to_approved": 1.0,
           "candidate_to_public": 1.0,
           "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
         },
-        "new_auto_published": 0,
-        "new_newsroom_items": 0,
-        "outcome": "no_new_candidate"
+        "new_auto_published": 4,
+        "new_newsroom_items": 4,
+        "outcome": "auto_published"
       },
       {
         "id": "ttlnews",
@@ -1697,8 +1789,8 @@
           "Irrelevant": 49
         },
         "received": 50,
-        "new_discoveries": 37,
-        "duplicates": 13,
+        "new_discoveries": 0,
+        "duplicates": 50,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -1730,22 +1822,22 @@
           "limitation": "Only currently returned RSS metadata; no archive pagination, body retrieval or complete 7-day volume claim."
         },
         "status": "ok",
-        "success_rate": 0.9960079840319361,
+        "success_rate": 0.9960159362549801,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 1,
           "approved_candidates": 1,
           "public_observed_candidates": 1,
-          "new_public_candidates": 1,
+          "new_public_candidates": 0,
           "irrelevant_unique": 49,
           "rights_held_unique": 0,
           "candidate_to_approved": 1.0,
           "candidate_to_public": 1.0,
           "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
         },
-        "new_auto_published": 1,
-        "new_newsroom_items": 1,
-        "outcome": "auto_published"
+        "new_auto_published": 0,
+        "new_newsroom_items": 0,
+        "outcome": "no_new_candidate"
       },
       {
         "id": "hospitalitynet",
@@ -1759,8 +1851,8 @@
           "Irrelevant": 19
         },
         "received": 20,
-        "new_discoveries": 20,
-        "duplicates": 0,
+        "new_discoveries": 8,
+        "duplicates": 12,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -1809,16 +1901,16 @@
           "industry_candidates": 1,
           "approved_candidates": 1,
           "public_observed_candidates": 1,
-          "new_public_candidates": 1,
+          "new_public_candidates": 0,
           "irrelevant_unique": 19,
           "rights_held_unique": 0,
           "candidate_to_approved": 1.0,
           "candidate_to_public": 1.0,
           "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
         },
-        "new_auto_published": 1,
-        "new_newsroom_items": 1,
-        "outcome": "auto_published"
+        "new_auto_published": 0,
+        "new_newsroom_items": 0,
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "hotelnewsresource",
@@ -1877,7 +1969,7 @@
           "max_days": 90
         },
         "status": "ok",
-        "success_rate": 0.9146341463414634,
+        "success_rate": 0.9148418491484185,
         "news_conversion_last7d": {
           "observed_unique": 20,
           "industry_candidates": 4,
@@ -1901,23 +1993,23 @@
         "group": "media",
         "fetch_attempted": true,
         "news_classifications": {
-          "Direct": 8,
+          "Direct": 7,
           "Indirect": 0,
-          "Irrelevant": 991
+          "Irrelevant": 993
         },
         "received": 1000,
-        "new_discoveries": 220,
-        "duplicates": 779,
-        "rights_holds": 8,
+        "new_discoveries": 12,
+        "duplicates": 988,
+        "rights_holds": 7,
         "date_holds": 0,
         "invalid_metadata": 0,
-        "outside_window": 1,
-        "future_date_holds": 1,
+        "outside_window": 0,
+        "future_date_holds": 0,
         "attribution_holds": 0,
         "classifications": {
-          "Direct": 8,
+          "Direct": 7,
           "Indirect": 0,
-          "Irrelevant": 991
+          "Irrelevant": 993
         },
         "publication_policy": {
           "status": "review",
@@ -1935,13 +2027,13 @@
         "status": "ok",
         "success_rate": 1.0,
         "news_conversion_last7d": {
-          "observed_unique": 999,
-          "industry_candidates": 8,
+          "observed_unique": 1000,
+          "industry_candidates": 7,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 991,
-          "rights_held_unique": 8,
+          "irrelevant_unique": 993,
+          "rights_held_unique": 7,
           "candidate_to_approved": 0.0,
           "candidate_to_public": 0.0,
           "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
@@ -1957,23 +2049,23 @@
         "group": "media",
         "fetch_attempted": true,
         "news_classifications": {
-          "Direct": 2,
+          "Direct": 1,
           "Indirect": 0,
-          "Irrelevant": 528
+          "Irrelevant": 388
         },
-        "received": 530,
-        "new_discoveries": 316,
-        "duplicates": 214,
-        "rights_holds": 2,
+        "received": 389,
+        "new_discoveries": 14,
+        "duplicates": 375,
+        "rights_holds": 1,
         "date_holds": 0,
         "invalid_metadata": 0,
         "outside_window": 0,
         "future_date_holds": 0,
         "attribution_holds": 0,
         "classifications": {
-          "Direct": 2,
+          "Direct": 1,
           "Indirect": 0,
-          "Irrelevant": 528
+          "Irrelevant": 388
         },
         "publication_policy": {
           "status": "review",
@@ -1991,13 +2083,13 @@
         "status": "ok",
         "success_rate": 1.0,
         "news_conversion_last7d": {
-          "observed_unique": 530,
-          "industry_candidates": 2,
+          "observed_unique": 389,
+          "industry_candidates": 1,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 528,
-          "rights_held_unique": 2,
+          "irrelevant_unique": 388,
+          "rights_held_unique": 1,
           "candidate_to_approved": 0.0,
           "candidate_to_public": 0.0,
           "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
@@ -2018,8 +2110,8 @@
           "Irrelevant": 299
         },
         "received": 300,
-        "new_discoveries": 152,
-        "duplicates": 148,
+        "new_discoveries": 13,
+        "duplicates": 287,
         "rights_holds": 1,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2074,8 +2166,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 12,
+        "duplicates": 38,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2127,21 +2219,21 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 68
+          "Irrelevant": 61
         },
         "received": 100,
-        "new_discoveries": 68,
-        "duplicates": 0,
+        "new_discoveries": 3,
+        "duplicates": 58,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
-        "outside_window": 32,
-        "future_date_holds": 32,
+        "outside_window": 39,
+        "future_date_holds": 39,
         "attribution_holds": 0,
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 68
+          "Irrelevant": 61
         },
         "publication_policy": {
           "status": "review",
@@ -2159,12 +2251,12 @@
         "status": "ok",
         "success_rate": 1.0,
         "news_conversion_last7d": {
-          "observed_unique": 68,
+          "observed_unique": 61,
           "industry_candidates": 0,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 68,
+          "irrelevant_unique": 61,
           "rights_held_unique": 0,
           "candidate_to_approved": null,
           "candidate_to_public": null,
@@ -2186,8 +2278,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 22,
+        "duplicates": 28,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2213,7 +2305,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.8645418326693227,
+        "success_rate": 0.8650793650793651,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -2242,8 +2334,8 @@
           "Irrelevant": 40
         },
         "received": 40,
-        "new_discoveries": 5,
-        "duplicates": 35,
+        "new_discoveries": 2,
+        "duplicates": 38,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2271,12 +2363,12 @@
         "status": "ok",
         "success_rate": 1.0,
         "news_conversion_last7d": {
-          "observed_unique": 34,
+          "observed_unique": 31,
           "industry_candidates": 0,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 34,
+          "irrelevant_unique": 31,
           "rights_held_unique": 0,
           "candidate_to_approved": null,
           "candidate_to_public": null,
@@ -2298,8 +2390,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 22,
-        "duplicates": 28,
+        "new_discoveries": 0,
+        "duplicates": 50,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2325,7 +2417,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9960159362549801,
+        "success_rate": 0.996031746031746,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -2340,7 +2432,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "kr_mk",
@@ -2354,8 +2446,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 13,
+        "duplicates": 37,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2381,7 +2473,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -2410,8 +2502,8 @@
           "Irrelevant": 100
         },
         "received": 100,
-        "new_discoveries": 100,
-        "duplicates": 0,
+        "new_discoveries": 14,
+        "duplicates": 86,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2437,7 +2529,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9601593625498008,
+        "success_rate": 0.9603174603174603,
         "news_conversion_last7d": {
           "observed_unique": 100,
           "industry_candidates": 0,
@@ -2466,8 +2558,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 6,
+        "duplicates": 44,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2522,8 +2614,8 @@
           "Irrelevant": 100
         },
         "received": 100,
-        "new_discoveries": 100,
-        "duplicates": 0,
+        "new_discoveries": 10,
+        "duplicates": 90,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2575,11 +2667,11 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 167
+          "Irrelevant": 50
         },
-        "received": 167,
-        "new_discoveries": 136,
-        "duplicates": 31,
+        "received": 50,
+        "new_discoveries": 2,
+        "duplicates": 48,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2589,7 +2681,7 @@
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 167
+          "Irrelevant": 50
         },
         "publication_policy": {
           "status": "review",
@@ -2605,14 +2697,14 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9960159362549801,
+        "success_rate": 0.996031746031746,
         "news_conversion_last7d": {
-          "observed_unique": 140,
+          "observed_unique": 41,
           "industry_candidates": 0,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 140,
+          "irrelevant_unique": 41,
           "rights_held_unique": 0,
           "candidate_to_approved": null,
           "candidate_to_public": null,
@@ -2634,8 +2726,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 8,
+        "duplicates": 42,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2661,7 +2753,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9362549800796812,
+        "success_rate": 0.9365079365079365,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -2690,8 +2782,8 @@
           "Irrelevant": 100
         },
         "received": 100,
-        "new_discoveries": 81,
-        "duplicates": 19,
+        "new_discoveries": 1,
+        "duplicates": 99,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2746,8 +2838,8 @@
           "Irrelevant": 100
         },
         "received": 100,
-        "new_discoveries": 100,
-        "duplicates": 0,
+        "new_discoveries": 24,
+        "duplicates": 76,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2799,21 +2891,21 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 100
+          "Irrelevant": 101
         },
         "received": 101,
-        "new_discoveries": 100,
-        "duplicates": 0,
+        "new_discoveries": 27,
+        "duplicates": 74,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
-        "outside_window": 1,
-        "future_date_holds": 1,
+        "outside_window": 0,
+        "future_date_holds": 0,
         "attribution_holds": 0,
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 100
+          "Irrelevant": 101
         },
         "publication_policy": {
           "status": "review",
@@ -2831,12 +2923,12 @@
         "status": "ok",
         "success_rate": 1.0,
         "news_conversion_last7d": {
-          "observed_unique": 100,
+          "observed_unique": 101,
           "industry_candidates": 0,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 100,
+          "irrelevant_unique": 101,
           "rights_held_unique": 0,
           "candidate_to_approved": null,
           "candidate_to_public": null,
@@ -2855,21 +2947,21 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 47
+          "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 47,
-        "duplicates": 0,
+        "new_discoveries": 24,
+        "duplicates": 26,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
-        "outside_window": 3,
-        "future_date_holds": 3,
+        "outside_window": 0,
+        "future_date_holds": 0,
         "attribution_holds": 0,
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 47
+          "Irrelevant": 50
         },
         "publication_policy": {
           "status": "review",
@@ -2885,14 +2977,14 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9880478087649402,
+        "success_rate": 0.9880952380952381,
         "news_conversion_last7d": {
-          "observed_unique": 47,
+          "observed_unique": 50,
           "industry_candidates": 0,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 47,
+          "irrelevant_unique": 50,
           "rights_held_unique": 0,
           "candidate_to_approved": null,
           "candidate_to_public": null,
@@ -2914,8 +3006,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 5,
+        "duplicates": 45,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2970,8 +3062,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 44,
-        "duplicates": 6,
+        "new_discoveries": 4,
+        "duplicates": 46,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -2997,7 +3089,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -3026,8 +3118,8 @@
           "Irrelevant": 20
         },
         "received": 20,
-        "new_discoveries": 20,
-        "duplicates": 0,
+        "new_discoveries": 1,
+        "duplicates": 19,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3082,8 +3174,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 5,
+        "duplicates": 45,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3109,7 +3201,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -3135,10 +3227,10 @@
         "news_classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 25
         },
-        "received": 0,
-        "new_discoveries": 0,
+        "received": 25,
+        "new_discoveries": 25,
         "duplicates": 0,
         "rights_holds": 0,
         "date_holds": 0,
@@ -3149,7 +3241,7 @@
         "classifications": {
           "Direct": 0,
           "Indirect": 0,
-          "Irrelevant": 0
+          "Irrelevant": 25
         },
         "publication_policy": {
           "status": "review",
@@ -3164,14 +3256,23 @@
           "max_days": 90,
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
-        "status": "error",
-        "error_kind": "access_policy",
-        "error": "robots_unverified:transport_error",
-        "success_rate": 0.8924302788844621,
-        "news_conversion_last7d": null,
+        "status": "ok",
+        "success_rate": 0.8928571428571429,
+        "news_conversion_last7d": {
+          "observed_unique": 25,
+          "industry_candidates": 0,
+          "approved_candidates": 0,
+          "public_observed_candidates": 0,
+          "new_public_candidates": 0,
+          "irrelevant_unique": 25,
+          "rights_held_unique": 0,
+          "candidate_to_approved": null,
+          "candidate_to_public": null,
+          "definition": "unique_URL_IDs_in_successful_feed_this_run; verified_publication_in_last7d; approval_includes_Indirect_review; public_count_requires_matching_source_id; new_excludes_existing_archive; non_news_excluded"
+        },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "fetch_failed"
+        "outcome": "discovered_not_publishable"
       },
       {
         "id": "kr_kado",
@@ -3185,8 +3286,8 @@
           "Irrelevant": 49
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 0,
+        "duplicates": 50,
         "rights_holds": 1,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3212,7 +3313,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 1,
@@ -3227,7 +3328,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "kr_idomin",
@@ -3270,7 +3371,7 @@
         "status": "error",
         "error_kind": "access_policy",
         "error": "robots_unverified:transport_error",
-        "success_rate": 0.44223107569721115,
+        "success_rate": 0.44047619047619047,
         "news_conversion_last7d": null,
         "new_auto_published": 0,
         "new_newsroom_items": 0,
@@ -3288,8 +3389,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 3,
+        "duplicates": 47,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3315,7 +3416,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -3344,8 +3445,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 0,
+        "duplicates": 50,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3371,7 +3472,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -3386,7 +3487,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "kr_jejunews",
@@ -3400,8 +3501,8 @@
           "Irrelevant": 49
         },
         "received": 50,
-        "new_discoveries": 32,
-        "duplicates": 18,
+        "new_discoveries": 0,
+        "duplicates": 50,
         "rights_holds": 1,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3442,7 +3543,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "kr_cctoday",
@@ -3456,8 +3557,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 50,
-        "duplicates": 0,
+        "new_discoveries": 2,
+        "duplicates": 48,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3483,7 +3584,7 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
           "observed_unique": 50,
           "industry_candidates": 0,
@@ -3509,21 +3610,21 @@
         "news_classifications": {
           "Direct": 1,
           "Indirect": 0,
-          "Irrelevant": 25
+          "Irrelevant": 26
         },
         "received": 30,
-        "new_discoveries": 3,
-        "duplicates": 23,
+        "new_discoveries": 1,
+        "duplicates": 26,
         "rights_holds": 1,
         "date_holds": 0,
         "invalid_metadata": 0,
-        "outside_window": 4,
-        "future_date_holds": 4,
+        "outside_window": 3,
+        "future_date_holds": 3,
         "attribution_holds": 0,
         "classifications": {
           "Direct": 1,
           "Indirect": 0,
-          "Irrelevant": 25
+          "Irrelevant": 26
         },
         "publication_policy": {
           "status": "review",
@@ -3539,14 +3640,14 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9920318725099602,
+        "success_rate": 0.9920634920634921,
         "news_conversion_last7d": {
-          "observed_unique": 26,
+          "observed_unique": 27,
           "industry_candidates": 1,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 25,
+          "irrelevant_unique": 26,
           "rights_held_unique": 1,
           "candidate_to_approved": 0.0,
           "candidate_to_public": 0.0,
@@ -3568,8 +3669,8 @@
           "Irrelevant": 50
         },
         "received": 50,
-        "new_discoveries": 47,
-        "duplicates": 3,
+        "new_discoveries": 0,
+        "duplicates": 50,
         "rights_holds": 0,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3610,7 +3711,7 @@
         },
         "new_auto_published": 0,
         "new_newsroom_items": 0,
-        "outcome": "discovered_not_publishable"
+        "outcome": "no_new_candidate"
       },
       {
         "id": "kr_koreatimes",
@@ -3621,11 +3722,11 @@
         "news_classifications": {
           "Direct": 1,
           "Indirect": 0,
-          "Irrelevant": 122
+          "Irrelevant": 124
         },
-        "received": 123,
-        "new_discoveries": 51,
-        "duplicates": 72,
+        "received": 125,
+        "new_discoveries": 5,
+        "duplicates": 120,
         "rights_holds": 1,
         "date_holds": 0,
         "invalid_metadata": 0,
@@ -3635,7 +3736,7 @@
         "classifications": {
           "Direct": 1,
           "Indirect": 0,
-          "Irrelevant": 122
+          "Irrelevant": 124
         },
         "publication_policy": {
           "status": "review",
@@ -3651,14 +3752,14 @@
           "limitation": "Only the current publisher-returned RSS; no article/archive crawling."
         },
         "status": "ok",
-        "success_rate": 0.9800796812749004,
+        "success_rate": 0.9801587301587301,
         "news_conversion_last7d": {
-          "observed_unique": 123,
+          "observed_unique": 125,
           "industry_candidates": 1,
           "approved_candidates": 0,
           "public_observed_candidates": 0,
           "new_public_candidates": 0,
-          "irrelevant_unique": 122,
+          "irrelevant_unique": 124,
           "rights_held_unique": 1,
           "candidate_to_approved": 0.0,
           "candidate_to_public": 0.0,
@@ -3673,23 +3774,23 @@
       "configured_sources": 60,
       "enabled_sources": 60,
       "attempted_sources": 60,
-      "successful_sources": 45,
+      "successful_sources": 50,
       "publication_approved_sources": 19,
       "publishing_sources": 8,
       "new_publishing_sources": [],
-      "new_news_articles": 2,
-      "published_news_articles": 216,
-      "originally_published_last24h": 4,
-      "originally_published_last7d": 34,
+      "new_news_articles": 4,
+      "published_news_articles": 220,
+      "originally_published_last24h": 8,
+      "originally_published_last7d": 30,
       "evaluated_news_classifications": {
         "Direct": 39,
         "Indirect": 0,
-        "Irrelevant": 3978
+        "Irrelevant": 3826
       },
-      "direct_ratio": 0.009708737864077669,
+      "direct_ratio": 0.010090556274256144,
       "direct_ratio_denominator": "classified_news_feed_observations_within_window_excluding_filings_and_statistics",
-      "top3_source_share": 0.7638888888888888,
-      "duplicate_ratio": 0.4197162061239731,
+      "top3_source_share": 0.7681818181818182,
+      "duplicate_ratio": 0.9239327296248383,
       "duplicate_ratio_denominator": "valid_discovery_observations_new_plus_previously_seen_not_removed_independent_reports",
       "news_by_source": {
         "govuk_aviation": 2,
@@ -3697,12 +3798,12 @@
         "hospitalitynet": 80,
         "mcst_press": 9,
         "seoul_culture": 2,
-        "traveldaily": 46,
+        "traveldaily": 50,
         "traveltimes": 39,
         "ttlnews": 37
       },
       "public_news_relevance_counts": {
-        "Direct": 216,
+        "Direct": 220,
         "Indirect": 0,
         "Irrelevant": 0
       },
@@ -3711,34 +3812,14 @@
       "rights_held_news_by_source": {
         "hotelnewsresource": 3
       },
-      "public_record_count": 224,
-      "public_metrics_as_of": "2026-12-08T21:17:13+09:00",
-      "stored_news_count": 221,
+      "public_record_count": 228,
+      "public_metrics_as_of": "2026-12-08T23:43:00+09:00",
+      "stored_news_count": 225,
       "failed_sources": [
         {
           "id": "kosis_recent",
           "error_kind": "access_policy",
           "error": "https_public_endpoint_required"
-        },
-        {
-          "id": "seoul_culture",
-          "error_kind": "access_policy",
-          "error": "robots_unverified:transport_error"
-        },
-        {
-          "id": "seoul_economy",
-          "error_kind": "access_policy",
-          "error": "robots_unverified:transport_error"
-        },
-        {
-          "id": "seoul_transport",
-          "error_kind": "access_policy",
-          "error": "robots_unverified:transport_error"
-        },
-        {
-          "id": "seoul_environment",
-          "error_kind": "access_policy",
-          "error": "robots_unverified:transport_error"
         },
         {
           "id": "sec_booking",
@@ -3779,11 +3860,6 @@
           "id": "tripcom_news",
           "error_kind": "access_policy",
           "error": "robots_unverified:http_403"
-        },
-        {
-          "id": "kr_pressian",
-          "error_kind": "access_policy",
-          "error": "robots_unverified:transport_error"
         },
         {
           "id": "kr_idomin",
@@ -4157,21 +4233,21 @@
         "definition": "domestic_publisher=explicit_KR_configuration; korean_market=editorial_korea_direct; counts=current_public_news_only",
         "domestic_publishing_sources": 5,
         "new_domestic_publishing_sources": [],
-        "domestic_publisher_news_count": 133,
-        "domestic_publisher_news_last7d": 16,
+        "domestic_publisher_news_count": 137,
+        "domestic_publisher_news_last7d": 17,
         "domestic_korea_direct_news_count": 56,
         "domestic_korea_direct_news_last7d": 5,
         "korea_direct_news_all_publishers": 56,
-        "domestic_top3_source_share": 0.9172932330827067,
+        "domestic_top3_source_share": 0.9197080291970803,
         "domestic_news_by_source": {
           "mcst_press": 9,
           "seoul_culture": 2,
-          "traveldaily": 46,
+          "traveldaily": 50,
           "traveltimes": 39,
           "ttlnews": 37
         },
         "domestic_news_by_media_type": {
-          "tourism_specialist": 122,
+          "tourism_specialist": 126,
           "general_economy": 0,
           "general_news": 0,
           "corporate": 0,
@@ -4180,11 +4256,11 @@
         },
         "domestic_news_by_category": {
           "관광정책": 18,
-          "인바운드": 25,
-          "여행산업": 27,
+          "인바운드": 26,
+          "여행산업": 28,
           "항공·숙박": 28,
-          "문화·트렌드": 31,
-          "경제·시장": 4
+          "문화·트렌드": 32,
+          "경제·시장": 5
         },
         "domestic_supply_routes": 5,
         "domestic_identified_publishers": 5,
@@ -4194,24 +4270,24 @@
           "news_by_publisher": {
             "mcst": 9,
             "seoul_metropolitan_government": 2,
-            "traveldaily": 46,
+            "traveldaily": 50,
             "traveltimes": 39,
             "ttlnews": 37
           },
-          "domestic_top3_publisher_share": 0.9172932330827067,
-          "domestic_news_last7d": 16,
+          "domestic_top3_publisher_share": 0.9197080291970803,
+          "domestic_news_last7d": 17,
           "korea_direct_news_last7d": 5,
           "article_domains": {
             "mediahub.seoul.go.kr": 2,
             "www.mcst.go.kr": 9,
-            "www.traveldaily.co.kr": 46,
+            "www.traveldaily.co.kr": 50,
             "www.traveltimes.co.kr": 39,
             "www.ttlnews.com": 37
           },
           "provenance": {
             "declared_distribution_news": 0,
             "possible_shared_headline_pairs": [],
-            "unknown_origin_news": 133,
+            "unknown_origin_news": 137,
             "independent_reporting_verified": 0,
             "definition": "title_metadata_signals_only; identical titles are not proof of syndication; distinct titles are not proof of independent reporting; articles are not removed"
           },
@@ -4224,12 +4300,12 @@
       "rights_held_news_count": 3,
       "hidden_this_run": 0,
       "restored_this_run": 0,
-      "public_news_count": 216,
+      "public_news_count": 220,
       "policy_reprojection": false
     },
     "briefing": {
       "status": "ok",
-      "checked_at": "2026-12-08T21:17:13+09:00",
+      "checked_at": "2026-12-08T23:43:00+09:00",
       "selection_status": "candidates_ready"
     },
     "outcome": "new_newsroom_news"
@@ -4239,12 +4315,12 @@
     "rights_held_news_count": 3,
     "hidden_this_run": 0,
     "restored_this_run": 0,
-    "public_news_count": 216,
+    "public_news_count": 220,
     "policy_reprojection": false
   },
   "briefing": {
     "status": "ok",
-    "checked_at": "2026-12-08T21:17:13+09:00",
+    "checked_at": "2026-12-08T23:43:00+09:00",
     "selection_status": "candidates_ready"
   }
 }

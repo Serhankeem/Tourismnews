@@ -2,451 +2,451 @@
   "schema_version": 3,
   "sources": {
     "mcst_press": {
-      "attempts": 501,
-      "successes": 497,
+      "attempts": 502,
+      "successes": 498,
       "errors": {
         "access_policy": 4
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "korea_net_travel": {
-      "attempts": 501,
-      "successes": 379,
+      "attempts": 502,
+      "successes": 380,
       "errors": {
         "access_policy": 122
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kosis_recent": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 0,
       "errors": {
-        "access_policy": 499,
+        "access_policy": 500,
         "transport_error": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "seoul_culture": {
-      "attempts": 501,
-      "successes": 456,
+      "attempts": 502,
+      "successes": 457,
       "errors": {
         "access_policy": 12,
         "transport_error": 33
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "seoul_economy": {
-      "attempts": 501,
-      "successes": 474,
+      "attempts": 502,
+      "successes": 475,
       "errors": {
         "access_policy": 12,
         "transport_error": 15
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "seoul_transport": {
-      "attempts": 501,
-      "successes": 377,
+      "attempts": 502,
+      "successes": 378,
       "errors": {
         "access_policy": 12,
         "transport_error": 112
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "seoul_environment": {
-      "attempts": 501,
-      "successes": 290,
+      "attempts": 502,
+      "successes": 291,
       "errors": {
         "access_policy": 12,
         "transport_error": 199
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "sec_booking": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 2,
       "errors": {
-        "access_policy": 499
+        "access_policy": 500
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "sec_expedia": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 2,
       "errors": {
-        "access_policy": 499
+        "access_policy": 500
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "sec_marriott": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 2,
       "errors": {
-        "access_policy": 499
+        "access_policy": 500
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "sec_hilton": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 2,
       "errors": {
-        "access_policy": 499
+        "access_policy": 500
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "sec_delta": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 2,
       "errors": {
-        "access_policy": 499
+        "access_policy": 500
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "sec_united": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 2,
       "errors": {
-        "access_policy": 499
+        "access_policy": 500
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "sec_tripcom": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 2,
       "errors": {
-        "access_policy": 499
+        "access_policy": 500
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "govuk_tourism": {
-      "attempts": 501,
-      "successes": 500,
+      "attempts": 502,
+      "successes": 501,
       "errors": {
         "http_error": 1
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "govuk_aviation": {
-      "attempts": 501,
-      "successes": 500,
+      "attempts": 502,
+      "successes": 501,
       "errors": {
         "http_error": 1
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "koreanair": {
-      "attempts": 501,
-      "successes": 500,
+      "attempts": 502,
+      "successes": 501,
       "errors": {
         "access_policy": 1
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "tripcom_news": {
-      "attempts": 501,
+      "attempts": 502,
       "successes": 36,
       "errors": {
-        "access_policy": 465
+        "access_policy": 466
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "hilton_news": {
-      "attempts": 501,
-      "successes": 501,
+      "attempts": 502,
+      "successes": 502,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "skift": {
-      "attempts": 501,
-      "successes": 501,
+      "attempts": 502,
+      "successes": 502,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "yonhap": {
-      "attempts": 501,
-      "successes": 500,
+      "attempts": 502,
+      "successes": 501,
       "errors": {
         "access_policy": 1
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "traveltimes": {
-      "attempts": 501,
-      "successes": 499,
+      "attempts": 502,
+      "successes": 500,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "traveldaily": {
-      "attempts": 501,
-      "successes": 499,
+      "attempts": 502,
+      "successes": 500,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "ttlnews": {
-      "attempts": 501,
-      "successes": 499,
+      "attempts": 502,
+      "successes": 500,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "hospitalitynet": {
-      "attempts": 410,
-      "successes": 410,
+      "attempts": 411,
+      "successes": 411,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "hotelnewsresource": {
-      "attempts": 410,
-      "successes": 375,
+      "attempts": 411,
+      "successes": 376,
       "errors": {
         "access_policy": 34,
         "transport_error": 1
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "mss_press": {
-      "attempts": 348,
-      "successes": 348,
+      "attempts": 349,
+      "successes": 349,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "msit_press": {
-      "attempts": 348,
-      "successes": 348,
+      "attempts": 349,
+      "successes": 349,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_ajunews": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_fnnews": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_herald_economy": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_khan": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_kmib": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_donga": {
-      "attempts": 251,
-      "successes": 217,
+      "attempts": 252,
+      "successes": 218,
       "errors": {
         "access_policy": 15,
         "transport_error": 19
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_seoul": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_ebn": {
-      "attempts": 251,
-      "successes": 250,
+      "attempts": 252,
+      "successes": 251,
       "errors": {
         "access_policy": 1
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_mk": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_mt": {
-      "attempts": 251,
-      "successes": 241,
+      "attempts": 252,
+      "successes": 242,
       "errors": {
         "access_policy": 10
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_viva100": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_asiae": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_etoday": {
-      "attempts": 251,
-      "successes": 250,
+      "attempts": 252,
+      "successes": 251,
       "errors": {
         "access_policy": 1
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_hankyung": {
-      "attempts": 251,
-      "successes": 235,
+      "attempts": 252,
+      "successes": 236,
       "errors": {
         "access_policy": 16
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_inews24": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_newsis": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_sbs": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_tvchosun": {
-      "attempts": 251,
-      "successes": 248,
+      "attempts": 252,
+      "successes": 249,
       "errors": {
         "invalid_feed": 3
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_nocutnews": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_sisajournal": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_ohmynews": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_polinews": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_pressian": {
-      "attempts": 251,
-      "successes": 224,
+      "attempts": 252,
+      "successes": 225,
       "errors": {
         "access_policy": 27
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_kado": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_idomin": {
-      "attempts": 251,
+      "attempts": 252,
       "successes": 111,
       "errors": {
-        "access_policy": 140
+        "access_policy": 141
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_daejonilbo": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_incheonilbo": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_jejunews": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_cctoday": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "access_policy": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_ihalla": {
-      "attempts": 251,
-      "successes": 249,
+      "attempts": 252,
+      "successes": 250,
       "errors": {
         "transport_error": 2
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_koreaherald": {
-      "attempts": 251,
-      "successes": 251,
+      "attempts": 252,
+      "successes": 252,
       "errors": {},
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     },
     "kr_koreatimes": {
-      "attempts": 251,
-      "successes": 246,
+      "attempts": 252,
+      "successes": 247,
       "errors": {
         "invalid_feed": 5
       },
-      "last_checked_at": "2026-12-08T21:17:13+09:00"
+      "last_checked_at": "2026-12-08T23:43:00+09:00"
     }
   }
 }
