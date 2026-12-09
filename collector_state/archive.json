@@ -1,11 +1,265 @@
 {
   "schema_version": 3,
   "rule_version": "0.2",
-  "generated_at": "2026-12-09T22:23:55+09:00",
-  "last_successful_fetch": "2026-12-09T22:23:55+09:00",
-  "count": 237,
+  "generated_at": "2026-12-10T02:01:42+09:00",
+  "last_successful_fetch": "2026-12-10T02:01:42+09:00",
+  "count": 240,
   "mode": "live_rss",
   "articles": [
+    {
+      "id": "3024392e2a5b44b451",
+      "published_at": "2026-12-10T00:05:00+09:00",
+      "date": "2026.12.10",
+      "category": "인바운드",
+      "source": "여행신문",
+      "source_id": "traveltimes",
+      "title": "전 세계 관광객 수 1.3% 증가할 때 한국은 22% 증가",
+      "desc": "원문 링크에서 보도자료 또는 기사 내용을 확인하세요. (본문 자동 분석 전)",
+      "insight": "원문을 확인한 후 산업적 시사점을 판단해 주세요.",
+      "summary_type": "metadata_only",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500888",
+      "relevance": 6,
+      "relevance_label": "Direct",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "인바운드",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "관광객수"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "related_sources": [
+        "여행신문"
+      ],
+      "first_discovered_at": "2026-12-10T02:01:42+09:00",
+      "publication_date_basis": "feed_publication_date",
+      "date_precision": "timestamp",
+      "record_type": "news",
+      "korea_priority": false,
+      "is_backfill": false,
+      "publication_policy": {
+        "status": "approved",
+        "scope": "metadata_only",
+        "noncommercial_only": true,
+        "terms_url": "https://www.traveltimes.co.kr/rssIndex.html",
+        "additional_terms": [
+          "https://www.traveltimes.co.kr/com/service.html",
+          "https://www.traveltimes.co.kr/com/copyright.html"
+        ],
+        "basis": "Publisher RSS guide explicitly describes external websites collecting and displaying feed titles/links. Limited to owner-confirmed free, ad-free noncommercial link curation of supplied metadata; not article reuse. General copyright/terms reviewed separately; no full text, images, excerpts, framing or AI summaries. No article-list/archive crawling or RSS mirrors combined. Disable before commercial use.",
+        "checked_at": "2026-10-28",
+        "body_reuse": "not_authorized",
+        "database_scope": "Only provider-returned current feed; relevant incremental links; no full database/archive reproduction."
+      },
+      "first_published_by_engine_at": "2026-12-10T02:01:42+09:00",
+      "editorial": {
+        "version": "0.3-editorial-1",
+        "tier": "global_major",
+        "rank": 1,
+        "label": "글로벌 관광산업 주요 변화",
+        "korea_connection": "not_established",
+        "evidence": [
+          {
+            "field": "title",
+            "value": "전 세계 관광객",
+            "rule": "quantified_worldwide_industry_change"
+          },
+          {
+            "field": "title",
+            "value": "관광",
+            "rule": "quantified_worldwide_industry_change"
+          },
+          {
+            "field": "title",
+            "value": "1.3%",
+            "rule": "quantified_worldwide_industry_change"
+          },
+          {
+            "field": "title",
+            "value": "증가",
+            "rule": "quantified_worldwide_industry_change"
+          }
+        ],
+        "reason": "세계 산업 전체의 범위와 정량적 변화가 제목에 명시되어 있습니다. 한국 시장 영향은 별도로 입증되지 않았습니다."
+      }
+    },
+    {
+      "id": "cc4b5c851a7a3fb03b",
+      "published_at": "2026-12-09T23:42:09+09:00",
+      "date": "2026.12.09",
+      "category": "항공·숙박",
+      "source": "Hospitality Net",
+      "source_id": "hospitalitynet",
+      "title": "New Year, New Destinations: Marriott International´s Luxury Openings Across the Caribbean & Latin America in 2027",
+      "desc": "원문 링크에서 보도자료 또는 기사 내용을 확인하세요. (본문 자동 분석 전)",
+      "insight": "원문을 확인한 후 산업적 시사점을 판단해 주세요.",
+      "summary_type": "metadata_only",
+      "url": "https://www.hospitalitynet.org/news/4135946/new-year-new-destinations-marriott-internationals-luxury-openings-across-the-caribbean-latin-america-in-2027",
+      "relevance": 8,
+      "relevance_label": "Direct",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "english_industry_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "marriott",
+              "opening"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "related_sources": [
+        "Hospitality Net"
+      ],
+      "first_discovered_at": "2026-12-10T02:01:42+09:00",
+      "publication_date_basis": "feed_publication_date",
+      "date_precision": "timestamp",
+      "record_type": "news",
+      "korea_priority": false,
+      "is_backfill": false,
+      "publication_policy": {
+        "status": "approved",
+        "scope": "metadata_only",
+        "noncommercial_only": true,
+        "terms_url": "https://www.hospitalitynet.org/rss",
+        "additional_terms": [
+          "https://www.hospitalitynet.org/terms-conditions"
+        ],
+        "basis": "Official designated RSS guide expressly describes integration on external websites. Local review permits selective six-field feed metadata indexing only, interpreted as permission for this designated RSS interface. General Terms sections 5.2 and 6.2 still prohibit unauthorized automation and reproduction/bulk reuse; the guide does not explicitly discuss its priority over those clauses. No separate written licence or blanket website/body reuse approval has been obtained.",
+        "checked_at": "2026-11-03",
+        "body_reuse": "not_authorized",
+        "database_scope": "Selective returned-feed headline/link index only; no article/archive crawling",
+        "approval_authority": "repository_scope_review_not_publisher_certificate",
+        "publisher_written_permission_obtained": false,
+        "rights_review": {
+          "result": "limited_designated_feed_interpretation",
+          "guide_url": "https://www.hospitalitynet.org/rss",
+          "general_terms_url": "https://www.hospitalitynet.org/terms-conditions",
+          "general_terms_sections": [
+            "5.2",
+            "6.2"
+          ],
+          "remaining_uncertainty": "No explicit RSS carve-out/precedence clause or publisher written confirmation. Limited interface guidance only; no broad content licence.",
+          "checked_on": "2026-11-03"
+        }
+      },
+      "first_published_by_engine_at": "2026-12-10T02:01:42+09:00",
+      "editorial": {
+        "version": "0.3-editorial-1",
+        "tier": "reference",
+        "rank": 2,
+        "label": "산업 참고 자료",
+        "korea_connection": "not_established",
+        "evidence": [],
+        "reason": "한국 관광시장 직접 연계 또는 세계 산업 전체의 주요 변화가 충분히 입증되지 않은 산업 참고 자료입니다. 국내·해외 자료 모두 포함할 수 있습니다."
+      }
+    },
+    {
+      "id": "d13a4d05154ed341c1",
+      "published_at": "2026-12-09T23:00:00+09:00",
+      "date": "2026.12.09",
+      "category": "항공·숙박",
+      "source": "Hospitality Net",
+      "source_id": "hospitalitynet",
+      "title": "Palladium Hotel Group to Open Five Hotels in 2027, Led by Only YOU Hotels in U.S. Debut",
+      "desc": "원문 링크에서 보도자료 또는 기사 내용을 확인하세요. (본문 자동 분석 전)",
+      "insight": "원문을 확인한 후 산업적 시사점을 판단해 주세요.",
+      "summary_type": "metadata_only",
+      "url": "https://www.hospitalitynet.org/news/4135911/palladium-hotel-group-to-open-five-hotels-in-2027-led-by-only-you-hotels-in-us-debut",
+      "relevance": 8,
+      "relevance_label": "Direct",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "english_industry_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "hotel",
+              "open"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "related_sources": [
+        "Hospitality Net"
+      ],
+      "first_discovered_at": "2026-12-10T02:01:42+09:00",
+      "publication_date_basis": "feed_publication_date",
+      "date_precision": "timestamp",
+      "record_type": "news",
+      "korea_priority": false,
+      "is_backfill": false,
+      "publication_policy": {
+        "status": "approved",
+        "scope": "metadata_only",
+        "noncommercial_only": true,
+        "terms_url": "https://www.hospitalitynet.org/rss",
+        "additional_terms": [
+          "https://www.hospitalitynet.org/terms-conditions"
+        ],
+        "basis": "Official designated RSS guide expressly describes integration on external websites. Local review permits selective six-field feed metadata indexing only, interpreted as permission for this designated RSS interface. General Terms sections 5.2 and 6.2 still prohibit unauthorized automation and reproduction/bulk reuse; the guide does not explicitly discuss its priority over those clauses. No separate written licence or blanket website/body reuse approval has been obtained.",
+        "checked_at": "2026-11-03",
+        "body_reuse": "not_authorized",
+        "database_scope": "Selective returned-feed headline/link index only; no article/archive crawling",
+        "approval_authority": "repository_scope_review_not_publisher_certificate",
+        "publisher_written_permission_obtained": false,
+        "rights_review": {
+          "result": "limited_designated_feed_interpretation",
+          "guide_url": "https://www.hospitalitynet.org/rss",
+          "general_terms_url": "https://www.hospitalitynet.org/terms-conditions",
+          "general_terms_sections": [
+            "5.2",
+            "6.2"
+          ],
+          "remaining_uncertainty": "No explicit RSS carve-out/precedence clause or publisher written confirmation. Limited interface guidance only; no broad content licence.",
+          "checked_on": "2026-11-03"
+        }
+      },
+      "first_published_by_engine_at": "2026-12-10T02:01:42+09:00",
+      "editorial": {
+        "version": "0.3-editorial-1",
+        "tier": "reference",
+        "rank": 2,
+        "label": "산업 참고 자료",
+        "korea_connection": "not_established",
+        "evidence": [],
+        "reason": "한국 관광시장 직접 연계 또는 세계 산업 전체의 주요 변화가 충분히 입증되지 않은 산업 참고 자료입니다. 국내·해외 자료 모두 포함할 수 있습니다."
+      }
+    },
     {
       "id": "75d05a85d12c3234fe",
       "published_at": "2026-12-09T01:21:34+09:00",
