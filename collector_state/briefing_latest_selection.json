@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:02:55+09:00",
+  "generated_at": "2026-12-09T22:23:55+09:00",
   "mode": "live_rss",
   "decisions": [
     {
@@ -8,38 +8,8 @@
       "tier": "korea_direct",
       "category": "인바운드",
       "new_category": true,
-      "age_hours": 13.8,
+      "age_hours": 22.15,
       "published_at": "2026-12-09T00:15:00+09:00",
-      "basis": [
-        "authorized_newsroom",
-        "verified_timestamp_last24h",
-        "korea_priority_then_category_diversity",
-        "conservative_title_similarity"
-      ]
-    },
-    {
-      "article_id": "c320d069d4bc105e8f",
-      "decision": "selected",
-      "tier": "korea_direct",
-      "category": "문화·트렌드",
-      "new_category": true,
-      "age_hours": 20.89,
-      "published_at": "2026-12-08T17:09:44+09:00",
-      "basis": [
-        "authorized_newsroom",
-        "verified_timestamp_last24h",
-        "korea_priority_then_category_diversity",
-        "conservative_title_similarity"
-      ]
-    },
-    {
-      "article_id": "1c0b31241a9171246a",
-      "decision": "selected",
-      "tier": "korea_direct",
-      "category": "인바운드",
-      "new_category": false,
-      "age_hours": 16.23,
-      "published_at": "2026-12-08T21:49:14+09:00",
       "basis": [
         "authorized_newsroom",
         "verified_timestamp_last24h",
@@ -58,36 +28,6 @@
       "decision": "editorial_ineligible",
       "tier": "reference",
       "published_at": "2026-12-09T00:10:00+09:00"
-    },
-    {
-      "article_id": "65e27f15e4ddde6ef1",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-08T22:16:14+09:00"
-    },
-    {
-      "article_id": "79b1f74e5ee7478680",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-08T22:16:07+09:00"
-    },
-    {
-      "article_id": "7359c2ed57bfee6611",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-08T22:16:04+09:00"
-    },
-    {
-      "article_id": "5ce2e2b70dbd01694d",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-08T22:15:21+09:00"
-    },
-    {
-      "article_id": "756ca377b8b8a7e529",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-08T18:13:43+09:00"
     }
   ]
 }
