@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-13T23:58:24+09:00",
+  "checked_at": "2026-12-14T03:02:27+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -1743,6 +1743,274 @@
       "decision": "publish"
     },
     {
+      "id": "0c8fd7b701302a2e2a",
+      "title": "미국 국립공원 입장료 또 악재…미서부 상품 최대 50만 원 인상 불가피",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500919",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "62e0366084da2346fe",
+      "title": "하늘길 막히고 유가·환율 치솟고…‘준 코로나’로 뒤집힌 봄",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500899",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "94e397fb863778d947",
+      "title": "‘K-관광 암행어사’가 꼽은 최우수 여행지는? 334곳 점검 끝에 찾은 두 지역",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500914",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "81c6222e9ef3ea4595",
+      "title": "객실 승무원 비행시간 단축, 정치권 압박 재점화",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500920",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "bce22e0d0bee3d21c3",
+      "title": "부산·청주·양양발 국제선 줄줄이 뜬다 [주간 여행산업 동향]",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500910",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "국제선"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "9e2dc1610c2a0acb73",
+      "title": "'완만한 성장' 기대 안고 출발했지만…전쟁이 멈춰 세운 여행시장",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500898",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d265ef97fa0f7b780b",
+      "title": "[기자수첩] 상하이 다음의 중국",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500895",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "4ebc968930238896fc",
+      "title": "아웃바운드 넘어 새로운 성장축으로…사업 경계 허무는 국내 트래블테크",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500892",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d3137501219029fc4e",
+      "title": "대회 넘어 여행으로, 런트립 시장 넓힌다",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500889",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2aa768089cbacdb03b",
+      "title": "경기 넘어 기업 행사로, 판 커지는 ‘스포츠 MICE’",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500885",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "cdc4793ca713f3f47f",
+      "title": "여행은 소득이 아니라 취향을 닮는다",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500881",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "277a519039afd0d170",
+      "title": "[인천공항 탑승률 통계] 가고시마, 운항 2.7배 늘고 탑승률도 84%대",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500915",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "b39fed2930bfee11d7",
+      "title": "인사 담당자가 알아둬야 하는 직원 연차 부여 방법",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500870",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "abcc21ad50edffea66",
+      "title": "한류와 ‘케데헌’이 쏘아 올린 K-기념품의 품격과 내일",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500867",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "2bc5d81d74e6489549",
       "title": "중국 패키지여행에 쇼핑센터 싹 빠진다…과감한 결정 내린 여행사는?",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500913",
@@ -2051,192 +2319,6 @@
       "id": "dc1cf177c18e4300c8",
       "title": "오픈AI 닷츠 강화에 여행상품 유통 채널도 넓어진다",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500878",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c8e30d9110e2076231",
-      "title": "통합 대한항공 출범 임박…국제선 경쟁 구도에도 변화",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500871",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 8,
-        "rules": [
-          "named_company_operating_change"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "대한항공",
-              "국제선"
-            ]
-          }
-        ],
-        "impact_targets": [
-          "관광기업"
-        ],
-        "reason": "관광기업의 이름과 구체적인 운영·매출·노선 변화가 제목에 함께 명시되어 있습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "093c25bd6c040b3e38",
-      "title": "지방공항 LCC 여객 증가분 87%가 일본…이대로 괜찮을까",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500825",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "34e0218199aa78725c",
-      "title": "관광호텔 가업상속공제 제외…업계 호소 끝내 불발",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500906",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "ea0cddad181c513169",
-      "title": "가격·스케줄·좌석간격…다음은 스타링크 와이파이?",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500872",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c95b94be3641ae1b4d",
-      "title": "하나투어, 30년 공평동 시대 마감",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500866",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "8c62aa005fcb8b56d5",
-      "title": "좋은 시설과 좋은 장소는 무엇이 다른가?",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500855",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "0f8553fedb0d9f8e64",
-      "title": "[기자수첩] 불공정에 맞설 역량",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500854",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1c5706e482f8a7b5a2",
-      "title": "인천공항 국제선 5편 중 1편 지연…가장 자주 늦은 항공사는?",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500847",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 10,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "국제선",
-              "항공사"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "a63298f5e5e98c2bbd",
-      "title": "2027년 법인 결산과 대책(1)",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500844",
       "source_id": "traveltimes",
       "relevance_evidence": {
         "rule_version": "0.2",
