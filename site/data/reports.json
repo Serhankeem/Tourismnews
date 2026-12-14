@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "mode": "verified_official_metadata",
-  "generated_at": "2026-12-07T12:49:18+09:00",
-  "count": 148,
+  "generated_at": "2026-12-14T09:08:07+09:00",
+  "count": 150,
   "reports": [
+    {
+      "title": "Climate Change Impacts on European Tourism Supply & Demand",
+      "publisher": "European Travel Commission (ETC)",
+      "published_at": "2026-12-07",
+      "report_type": "종합 연구보고서",
+      "category": "관광시장 전망·트렌드",
+      "keywords": [
+        "tourism"
+      ],
+      "url": "https://etc-corporate.org/reports/climate-change-impact-on-european-tourism-supply-demand/",
+      "access_type": "미확인"
+    },
     {
       "title": "Monitoring Sentiment for Intra-European Travel Autumn & Winter 2026/2027",
       "publisher": "European Travel Commission (ETC)",
@@ -1059,6 +1071,20 @@
       "access_type": "무료 공개"
     },
     {
+      "title": "관광숙박업 외국인력 고용여건 개선 방안",
+      "publisher": "한국문화관광연구원",
+      "published_at": "2026",
+      "report_type": "정책연구",
+      "category": "숙박·호텔산업",
+      "keywords": [
+        "숙박",
+        "고용",
+        "관광"
+      ],
+      "url": "https://www.kcti.re.kr/web/board/boardContentsView.do?board_id=2&contents_id=ea8ff311857f423b87fcbf7930310dc8",
+      "access_type": "무료 공개"
+    },
+    {
       "title": "Phocuswright Research Roundup 2H25",
       "publisher": "Phocuswright",
       "published_at": "2025-12-23",
@@ -1892,6 +1918,10 @@
     }
   },
   "date_basis": {
+    "https://etc-corporate.org/reports/climate-change-impact-on-european-tourism-supply-demand/": {
+      "kind": "official_page_first_publication",
+      "precision": "day"
+    },
     "https://etc-corporate.org/reports/monitoring-sentiment-for-intra-european-travel-autumn-winter-2026-2027/": {
       "kind": "official_page_first_publication",
       "precision": "day"
@@ -2232,6 +2262,10 @@
       "kind": "publication_year",
       "precision": "year"
     },
+    "https://www.kcti.re.kr/web/board/boardContentsView.do?board_id=2&contents_id=ea8ff311857f423b87fcbf7930310dc8": {
+      "kind": "publication_year",
+      "precision": "year"
+    },
     "https://www.phocuswright.com/Travel-Research/Research-Updates/2025/Phocuswright-Research-Roundup-2H25": {
       "kind": "official_page_first_publication",
       "precision": "day"
@@ -2524,6 +2558,10 @@
     },
     "https://www.kcti.re.kr/web/board/boardContentsView.do?board_id=2&contents_id=b69de0133c3d4776805f366c67edf3f3": {
       "authors": "윤주,강현수",
+      "kogl_type": 4
+    },
+    "https://www.kcti.re.kr/web/board/boardContentsView.do?board_id=2&contents_id=ea8ff311857f423b87fcbf7930310dc8": {
+      "authors": "오훈성",
       "kogl_type": 4
     },
     "https://www.koti.re.kr/user/bbs/anytmRsrchReprtView.do?bbs_no=72143": {
