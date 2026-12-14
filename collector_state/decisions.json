@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-14T23:26:09+09:00",
+  "checked_at": "2026-12-15T01:14:59+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -1741,9 +1741,9 @@
       "decision": "publish"
     },
     {
-      "id": "8f086fe1769813041b",
-      "title": "문관부 장관에 강유정 임명, “방한 3,000만 명” 과제로",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500924",
+      "id": "2f6c14dbb1f6ecea81",
+      "title": "항공편 부족한 사이판…올겨울 부산발 전세기로 수요 발굴",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500923",
       "source_id": "traveltimes",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -1759,9 +1759,27 @@
       "decision": "exclude"
     },
     {
-      "id": "0c8fd7b701302a2e2a",
-      "title": "미국 국립공원 입장료 또 악재…미서부 상품 최대 50만 원 인상 불가피",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500919",
+      "id": "438af0592a565b001a",
+      "title": "다낭·나트랑 너머 문화·자연 알리는 베트남",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500893",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "8f086fe1769813041b",
+      "title": "문관부 장관에 강유정 임명, “방한 3,000만 명” 과제로",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500924",
       "source_id": "traveltimes",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -1793,6 +1811,24 @@
         "signals": [],
         "impact_targets": [],
         "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0c8fd7b701302a2e2a",
+      "title": "미국 국립공원 입장료 또 악재…미서부 상품 최대 50만 원 인상 불가피",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500919",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     },
@@ -2289,52 +2325,6 @@
       "id": "4a7cdccb1b4c4edc25",
       "title": "우먼클럽 회원 300명 돌파…교류의 폭도 넓혔다",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500886",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "81ea4ad8227ec93795",
-      "title": "미국 항공운임 담합 의혹 소송 확산 ‘일파만파’",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500880",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "항공운임"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "dc1cf177c18e4300c8",
-      "title": "오픈AI 닷츠 강화에 여행상품 유통 채널도 넓어진다",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500878",
       "source_id": "traveltimes",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4245,6 +4235,114 @@
       "decision": "exclude"
     },
     {
+      "id": "5a6b9883429dff76f3",
+      "title": "Scammers Quote Real Booking Numbers, Africa’s Franchise Pipeline Triples, and a Hotelier Explains Hospitality to the Aliens",
+      "url": "https://www.hospitalitynet.org/editorial/4136055/scammers-quote-real-booking-numbers-africas-franchise-pipeline-triples-and-a-hotelier-explains-hospitality-to-the-aliens",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1e8c0c68abd36531d6",
+      "title": "\"We Sell Bedrooms, but People Buy Something Else\": Marco Truffelli Explains the Psychology of Hospitality to the Aliens",
+      "url": "https://www.hospitalitynet.org/podcast/4136017/we-sell-bedrooms-but-people-buy-something-else-marco-truffelli-explains-the-psychology-of-hospitality-to-the-aliens",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "215f7b9aa56da0e033",
+      "title": "Making Hospitality Leaders Smarter On... AI Agents Now Book The Room And Do The Work. Here's Who Gets Paid.",
+      "url": "https://www.hospitalitynet.org/opinion/4136054/making-hospitality-leaders-smarter-on-ai-agents-now-book-the-room-and-do-the-work-heres-who-gets-paid",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9c52114d879f2a922a",
+      "title": "Five Things That Will Shape African Travel in 2027",
+      "url": "https://www.hospitalitynet.org/opinion/4136051/five-things-that-will-shape-african-travel-in-2027",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "e054f18f35aa04ff37",
+      "title": "Capture More Catering and Event Sales Revenue with a Personalized Approach vs. Automated Replies",
+      "url": "https://www.hospitalitynet.org/opinion/4136050/capture-more-catering-and-event-sales-revenue-with-a-personalized-approach-vs-automated-replies",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ec40696675941562c4",
+      "title": "5 key steps to optimize your hotel website for AI search",
+      "url": "https://www.hospitalitynet.org/explainer/4136049/5-key-steps-to-optimize-your-hotel-website-for-ai-search",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "efc6224ee6f907e3df",
       "title": "WTTC Hails Japan as a Travel & Tourism Model for the World with Global Champion Award",
       "url": "https://www.hospitalitynet.org/news/4136048/wttc-hails-japan-as-a-travel-tourism-model-for-the-world-with-global-champion-award",
@@ -4493,114 +4591,6 @@
       "id": "9bf804189f39a84da8",
       "title": "Why Innovation In Hospitality Moves Slowly - and What Could Speed It Up",
       "url": "https://www.hospitalitynet.org/editorial/4136032/why-innovation-in-hospitality-moves-slowly-and-what-could-speed-it-up",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "6dcc7a3d5d00377ff3",
-      "title": "Les Treize Assiettes unifies operations on Mews operating system",
-      "url": "https://www.hospitalitynet.org/news/4136031/les-treize-assiettes-unifies-operations-on-mews-operating-system",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "eee7e0a3224d42565e",
-      "title": "Automate Around Your PMS, Not Instead of It: Six Rules From a Small Accommodation Operator",
-      "url": "https://www.hospitalitynet.org/opinion/4136030/automate-around-your-pms-not-instead-of-it-six-rules-from-a-small-accommodation-operator",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "82f637d0c5c7a57594",
-      "title": "Everyone wants a slice of hospitality. Should they?",
-      "url": "https://www.hospitalitynet.org/opinion/4136025/everyone-wants-a-slice-of-hospitality-should-they",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a462dbc1eb0b74b68d",
-      "title": "HVS Asia Pacific Hospitality Newsletter - Week Ending 11 December 2026",
-      "url": "https://www.hospitalitynet.org/news/4136024/hvs-asia-pacific-hospitality-newsletter-week-ending-11-december-2026",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "0ec6d6a939c19e1e62",
-      "title": "The Scammer Has Your Booking Number",
-      "url": "https://www.hospitalitynet.org/opinion/4136023/the-scammer-has-your-booking-number",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1e8c0c68abd36531d6",
-      "title": "\"We Sell Bedrooms, but People Buy Something Else\": Marco Truffelli Explains the Psychology of Hospitality to the Aliens",
-      "url": "https://www.hospitalitynet.org/podcast/4136017/we-sell-bedrooms-but-people-buy-something-else-marco-truffelli-explains-the-psychology-of-hospitality-to-the-aliens",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
