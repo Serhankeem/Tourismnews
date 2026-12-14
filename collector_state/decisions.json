@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-14T19:25:18+09:00",
+  "checked_at": "2026-12-14T23:26:09+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -2350,6 +2350,312 @@
       "decision": "exclude"
     },
     {
+      "id": "44f0f7a51b3cfed26b",
+      "title": "[창간 11주년 특집] ‘ITB Asia 2026’ 현장의 목소리-②",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73025",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "eada15b42483b308c9",
+      "title": "노랑풍선, ‘2027년 사업계획 발표’",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73024",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "00f33778dfd9db7d6c",
+      "title": "중국, ‘미식’으로 여행 수요 확대 나선다",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73023",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "e5bf08e1136e31667e",
+      "title": "호주관광청, 여행사 대상 이벤트 실시",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73021",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "faf6702146a3744004",
+      "title": "인천공항, 통합 대한항공 출범 운영체계 개편",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73022",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f8e15c98d3d5ea0ab2",
+      "title": "클룩, ‘뮤즈’와 여행 상품 연동",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73020",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "85793c669b613e4648",
+      "title": "제주항공, 11월 누적 수송 작년 연간 실적 넘어",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73019",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "named_company_operating_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "제주항공",
+              "실적"
+            ]
+          }
+        ],
+        "impact_targets": [
+          "관광기업"
+        ],
+        "reason": "관광기업의 이름과 구체적인 운영·매출·노선 변화가 제목에 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "b25da7e496c18a96d7",
+      "title": "지방공항, 지역관광의 미래 열다",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73018",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "문화·트렌드",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "지역관광"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "a9a96776dce28ff882",
+      "title": "롯데관광, 크루즈산업 활성화 위한 업무 협약",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73017",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "06b214610b9b2e9194",
+      "title": "한국관광공사, AI로 관광취약계층 관람 길 넓혀",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73016",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "3af07e546ea9117b83",
+      "title": "모두투어, 자유여행 상품 강화",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73015",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f1b72b4dff7f829fba",
+      "title": "한국관광공사, 방한 의료·웰니스관광 활성화",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73014",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "문화·트렌드",
+        "score": 10,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "관광활성화",
+              "웰니스관광"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "bc535302f91b1bf227",
+      "title": "서울빛초롱축제·광화문 마켓 개막",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73013",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "93ced0fbf7946dfa7c",
+      "title": "5월에도 일본 스키 여행",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73012",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "e9af0e22d2611c617f",
+      "title": "제주…프랑스서 남미까지 매력 조명",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73011",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "5122808520c0064a70",
       "title": "[창간 11주년 특집] ‘ITB Asia 2026’ 현장의 목소리①",
       "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73009",
@@ -2997,316 +3303,6 @@
       "id": "fb843a0a24041a384e",
       "title": "이스타항공, 경찰청과 기내 안전 MOU",
       "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72971",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "7f7c2984ec03608ffe",
-      "title": "에미레이트항공, APEX 어워즈 3관왕",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72970",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a247a184c6629c7dfb",
-      "title": "리가 로얄 호텔즈, 일본 나라 신규 호텔 개관",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72968",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "0663079257b2737b4b",
-      "title": "[여행단신] 노랑풍선·트리니티·대한항공·남이섬",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72967",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "65e27f15e4ddde6ef1",
-      "title": "여행업계 AI 격차…정부 지원 확대 필요",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72966",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "여행산업",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "여행업"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "0248a4600dbcab66a8",
-      "title": "'한국관광협회중앙회' 할 말 했다",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72964",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "591fac0b048b8992de",
-      "title": "에어캐나다 “한국 시장 지속 투자 이어갈 것”",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72963",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5a924cec45355917ac",
-      "title": "호텔패스, B2B 연말 프로모션 진행",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72962",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "26cbb6a1eb53759762",
-      "title": "에어프레미아, 인천~닝보 신규 취항",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72961",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "79b1f74e5ee7478680",
-      "title": "캘리포니아, 2027년 신규 관광 콘텐츠 공개",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72960",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "문화·트렌드",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "관광콘텐츠"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "c298f586a29890da4d",
-      "title": "서울시관광협회 회원사 7곳 수출의 탑 수상",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72959",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "7359c2ed57bfee6611",
-      "title": "트립스토어, 인바운드 시장 진출",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72958",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "인바운드",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "인바운드"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "8e012fbff6b55b960b",
-      "title": "여유롭게 만나는 자이언의 겨울, 유타 ‘이스트 자이언’",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72933",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5ce2e2b70dbd01694d",
-      "title": "한국문화관광연구원 개원 24주년 맞이해",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72957",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "경제·시장",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "관광연구"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "d06c91cdeb0b3eb57a",
-      "title": "힐튼 ‘가조엔 도쿄’ 공식 개관",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72956",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1641b2750385e56ade",
-      "title": "태국 전통 의상 ‘춧타이’ 유네스코 등재",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72955",
       "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4249,6 +4245,287 @@
       "decision": "exclude"
     },
     {
+      "id": "efc6224ee6f907e3df",
+      "title": "WTTC Hails Japan as a Travel & Tourism Model for the World with Global Champion Award",
+      "url": "https://www.hospitalitynet.org/news/4136048/wttc-hails-japan-as-a-travel-tourism-model-for-the-world-with-global-champion-award",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d73464f32dbe4c812a",
+      "title": "U.S. hotel performance for October 2026",
+      "url": "https://www.hospitalitynet.org/news/4136047/us-hotel-performance-for-october-2026",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f32aa44d7306f89c62",
+      "title": "U.S. hotel results for week ending 5 December",
+      "url": "https://www.hospitalitynet.org/news/4136046/us-hotel-results-for-week-ending-5-december",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "29472929f58d39732c",
+      "title": "Four Aruba Resorts Sign On as Altoreva Launches Its Hotel Operations Platform",
+      "url": "https://www.hospitalitynet.org/news/4136022/four-aruba-resorts-sign-on-as-altoreva-launches-its-hotel-operations-platform",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "english_industry_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "hotel",
+              "launch"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "3c5833f1d55c614621",
+      "title": "“Quiet Questing”: Your Guests Don't Want to Escape Their Lives. They Want to Lean Into Living.",
+      "url": "https://www.hospitalitynet.org/opinion/4136043/quiet-questing-your-guests-dont-want-to-escape-their-lives-they-want-to-lean-into-living",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "bb4993f82ecd2726cd",
+      "title": "Why technology flexibility is becoming hospitality's competitive advantage",
+      "url": "https://www.hospitalitynet.org/opinion/4136020/why-technology-flexibility-is-becoming-hospitalitys-competitive-advantage",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9cb219b706f4c2de65",
+      "title": "The World’s Best New Luxury Hotels 2026",
+      "url": "https://www.hospitalitynet.org/news/4136042/the-worlds-best-new-luxury-hotels-2026",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "476a954ec900562dc9",
+      "title": "Beverage Profitability: What the Monthly P&L Doesn't Tell Us",
+      "url": "https://www.hospitalitynet.org/opinion/4136040/beverage-profitability-what-the-monthly-p-l-doesnt-tell-us",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "217926deb61b862cc1",
+      "title": "Agilysys To Acquire Kappture POS UK To Broaden Global Market Opportunity In Sports and Entertainment",
+      "url": "https://www.hospitalitynet.org/news/4136039/agilysys-to-acquire-kappture-pos-uk-to-broaden-global-market-opportunity-in-sports-and-entertainment",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1139bf77dae7bed6b9",
+      "title": "Can AI Fix Hotel Booking Abandonment? It Depends on What Made the Guest Leave",
+      "url": "https://www.hospitalitynet.org/opinion/4136037/can-ai-fix-hotel-booking-abandonment-it-depends-on-what-made-the-guest-leave",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "cde5432a1e3588d771",
+      "title": "Charlestowne Hotels Assumes Management of Jackson Hole’s Wyoming Inn",
+      "url": "https://www.hospitalitynet.org/news/4136036/charlestowne-hotels-assumes-management-of-jackson-holes-wyoming-inn",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "74fee3394ed756adfa",
+      "title": "GBTA Applauds Bipartisan Budget Funding Agreement That Averts U.S. Government Shutdown",
+      "url": "https://www.hospitalitynet.org/news/4136035/gbta-applauds-bipartisan-budget-funding-agreement-that-averts-us-government-shutdown",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "78a6132982c0c9abee",
+      "title": "Pipeline franchise hotel deals in Africa have more than tripled since 2020, first dedicated study finds",
+      "url": "https://www.hospitalitynet.org/news/4136034/pipeline-franchise-hotel-deals-in-africa-have-more-than-tripled-since-2020-first-dedicated-study-finds",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9bf804189f39a84da8",
+      "title": "Why Innovation In Hospitality Moves Slowly - and What Could Speed It Up",
+      "url": "https://www.hospitalitynet.org/editorial/4136032/why-innovation-in-hospitality-moves-slowly-and-what-could-speed-it-up",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "6dcc7a3d5d00377ff3",
+      "title": "Les Treize Assiettes unifies operations on Mews operating system",
+      "url": "https://www.hospitalitynet.org/news/4136031/les-treize-assiettes-unifies-operations-on-mews-operating-system",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "eee7e0a3224d42565e",
       "title": "Automate Around Your PMS, Not Instead of It: Six Rules From a Small Accommodation Operator",
       "url": "https://www.hospitalitynet.org/opinion/4136030/automate-around-your-pms-not-instead-of-it-six-rules-from-a-small-accommodation-operator",
@@ -4324,276 +4601,6 @@
       "id": "1e8c0c68abd36531d6",
       "title": "\"We Sell Bedrooms, but People Buy Something Else\": Marco Truffelli Explains the Psychology of Hospitality to the Aliens",
       "url": "https://www.hospitalitynet.org/podcast/4136017/we-sell-bedrooms-but-people-buy-something-else-marco-truffelli-explains-the-psychology-of-hospitality-to-the-aliens",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c2881761ecd2f3a861",
-      "title": "Why Service Standards Break Down Across Shifts",
-      "url": "https://www.hospitalitynet.org/opinion/4135971/why-service-standards-break-down-across-shifts",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2118e55fffb603b51d",
-      "title": "Built to Last: Lessons From McKibbon Hospitality Following 100 Years in Business",
-      "url": "https://www.hospitalitynet.org/opinion/4135884/built-to-last-lessons-from-mckibbon-hospitality-following-100-years-in-business",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "054526e9fb9119b146",
-      "title": "Connecting the Dots Across All Departments with Bridgeton’s Center of Excellence",
-      "url": "https://www.hospitalitynet.org/opinion/4135417/connecting-the-dots-across-all-departments-with-bridgetons-center-of-excellence",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5a5d72ec791d6be314",
-      "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
-      "url": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4eb55195fa568527c2",
-      "title": "The Grand, York drives £446K with unified guest data",
-      "url": "https://www.hospitalitynet.org/casestudy/4136019/the-grand-york-drives-446k-with-unified-guest-data",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "412abe24dc84caaf24",
-      "title": "How The Point Hotel drove over AUD 460K through data activation with SevenRooms & Revinate",
-      "url": "https://www.hospitalitynet.org/casestudy/4136018/how-the-point-hotel-drove-over-aud-460k-through-data-activation-with-sevenrooms-revinate",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "358c741a391a74eff4",
-      "title": "Ultra-Luxury Values Hit Records as Funds Turn to Building, Hotel Service Skills Draw Other Industries, and a Shutdown Threatens Holiday Travel",
-      "url": "https://www.hospitalitynet.org/editorial/4136016/ultra-luxury-values-hit-records-as-funds-turn-to-building-hotel-service-skills-draw-other-industries-and-a-shutdown-threatens-holiday-travel",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "37a14c759500395296",
-      "title": "2027 Opportunity Report for Luxury Hotels & Lodges",
-      "url": "https://www.hospitalitynet.org/opinion/4136014/2027-opportunity-report-for-luxury-hotels-lodges",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "06163c51828cdfd730",
-      "title": "Majority of Americans with Holiday Travel Plans Would Change or Cancel Them if Government Shuts Down",
-      "url": "https://www.hospitalitynet.org/news/4136015/majority-of-americans-with-holiday-travel-plans-would-change-or-cancel-them-if-government-shuts-down",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "74865c81f974286e68",
-      "title": "Cold Glass, Not Cold Air: What Guests Feel Near a Winter Window",
-      "url": "https://www.hospitalitynet.org/opinion/4135987/cold-glass-not-cold-air-what-guests-feel-near-a-winter-window",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1d55b168b05507a2d2",
-      "title": "UN Tourism Announces Best Tourism Villages 2026: 49 Communities Advancing Tourism for Rural Development",
-      "url": "https://www.hospitalitynet.org/news/4136013/un-tourism-announces-best-tourism-villages-2026-49-communities-advancing-tourism-for-rural-development",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1e77bfb829789aa0f5",
-      "title": "2026: US hotels led on rate and guests spent more once they arrived",
-      "url": "https://www.hospitalitynet.org/news/4136012/2026-us-hotels-led-on-rate-and-guests-spent-more-once-they-arrived",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9a12979d4be687497b",
-      "title": "Sandals® and Beaches® Resorts Bring the Caribbean to ChatGPT, Making It Easier Than Ever to Find a Perfect Island Escape",
-      "url": "https://www.hospitalitynet.org/news/4136011/sandals-and-beaches-resorts-bring-the-caribbean-to-chatgpt-making-it-easier-than-ever-to-find-a-perfect-island-escape",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "6fefd9327542d53201",
-      "title": "Valor Hospitality Secures Further 10-Year Management Agreement with ProsperCap for 17 UK Hotels",
-      "url": "https://www.hospitalitynet.org/news/4136010/valor-hospitality-secures-further-10-year-management-agreement-with-prospercap-for-17-uk-hotels",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "f95aa4b33c51619e46",
-      "title": "Nominations Open for the 2027 Rising Star Award CALA to be presented at ALIS CALA",
-      "url": "https://www.hospitalitynet.org/news/4136009/nominations-open-for-the-2027-rising-star-award-cala-to-be-presented-at-alis-cala",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
