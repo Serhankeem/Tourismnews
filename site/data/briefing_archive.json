@@ -1179,6 +1179,48 @@
         }
       ],
       "notice": "메타데이터 기반 후보 선별 · 본문 요약·실제 발송·구독은 제공하지 않습니다."
+    },
+    {
+      "schema_version": 5,
+      "generated_at": "2026-12-15T20:43:10+09:00",
+      "briefing_date": "2026-12-15",
+      "last_successful_fetch": "2026-12-15T20:43:10+09:00",
+      "status": "candidates_ready",
+      "recent_news_count": 6,
+      "selected_count": 2,
+      "collection": {
+        "status": "partial",
+        "successful_sources": 50,
+        "source_count": 60,
+        "failed_sources": 10
+      },
+      "mode": "live_rss",
+      "title": "관광산업 주요 뉴스 브리핑 후보",
+      "items": [
+        {
+          "title": "제주항공, 11월 누적 수송 작년 연간 실적 넘어",
+          "source": "트래블데일리",
+          "published_at": "2026-12-14T21:53:38+09:00",
+          "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73019",
+          "category": "항공·숙박",
+          "keywords": [
+            "제주항공"
+          ]
+        },
+        {
+          "title": "한국관광공사, 방한 의료·웰니스관광 활성화",
+          "source": "트래블데일리",
+          "published_at": "2026-12-14T21:53:31+09:00",
+          "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73014",
+          "category": "문화·트렌드",
+          "keywords": [
+            "관광활성화",
+            "웰니스관광",
+            "관광공사"
+          ]
+        }
+      ],
+      "notice": "메타데이터 기반 후보 선별 · 본문 요약·실제 발송·구독은 제공하지 않습니다."
     }
   ]
 }

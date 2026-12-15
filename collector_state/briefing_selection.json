@@ -1673,6 +1673,67 @@
           "published_at": "2026-12-13T21:03:38+09:00"
         }
       ]
+    },
+    {
+      "briefing_date": "2026-12-15",
+      "generated_at": "2026-12-15T20:43:10+09:00",
+      "mode": "live_rss",
+      "decisions": [
+        {
+          "article_id": "85793c669b613e4648",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "항공·숙박",
+          "new_category": true,
+          "age_hours": 22.83,
+          "published_at": "2026-12-14T21:53:38+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "f1b72b4dff7f829fba",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "문화·트렌드",
+          "new_category": true,
+          "age_hours": 22.83,
+          "published_at": "2026-12-14T21:53:31+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "b53684f81352113d3f",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-15T18:00:00+09:00"
+        },
+        {
+          "article_id": "fbd0db8402ad7cbce8",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-15T17:23:26+09:00"
+        },
+        {
+          "article_id": "29472929f58d39732c",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-14T22:00:00+09:00"
+        },
+        {
+          "article_id": "b25da7e496c18a96d7",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-14T21:53:37+09:00"
+        }
+      ]
     }
   ]
 }

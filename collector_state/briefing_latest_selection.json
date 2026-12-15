@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:33:41+09:00",
+  "generated_at": "2026-12-15T20:43:10+09:00",
   "mode": "live_rss",
   "decisions": [
     {
@@ -8,7 +8,7 @@
       "tier": "korea_direct",
       "category": "항공·숙박",
       "new_category": true,
-      "age_hours": 6.67,
+      "age_hours": 22.83,
       "published_at": "2026-12-14T21:53:38+09:00",
       "basis": [
         "authorized_newsroom",
@@ -23,7 +23,7 @@
       "tier": "korea_direct",
       "category": "문화·트렌드",
       "new_category": true,
-      "age_hours": 6.67,
+      "age_hours": 22.83,
       "published_at": "2026-12-14T21:53:31+09:00",
       "basis": [
         "authorized_newsroom",
@@ -33,19 +33,16 @@
       ]
     },
     {
-      "article_id": "ab229b36705f29cbc8",
-      "decision": "selected",
-      "tier": "korea_direct",
-      "category": "문화·트렌드",
-      "new_category": false,
-      "age_hours": 18.7,
-      "published_at": "2026-12-14T09:51:27+09:00",
-      "basis": [
-        "authorized_newsroom",
-        "verified_timestamp_last24h",
-        "korea_priority_then_category_diversity",
-        "conservative_title_similarity"
-      ]
+      "article_id": "b53684f81352113d3f",
+      "decision": "editorial_ineligible",
+      "tier": "reference",
+      "published_at": "2026-12-15T18:00:00+09:00"
+    },
+    {
+      "article_id": "fbd0db8402ad7cbce8",
+      "decision": "editorial_ineligible",
+      "tier": "reference",
+      "published_at": "2026-12-15T17:23:26+09:00"
     },
     {
       "article_id": "29472929f58d39732c",
@@ -58,18 +55,6 @@
       "decision": "editorial_ineligible",
       "tier": "reference",
       "published_at": "2026-12-14T21:53:37+09:00"
-    },
-    {
-      "article_id": "75a22c20f2b6d266a9",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-14T11:25:38+09:00"
-    },
-    {
-      "article_id": "5dca02ba1289a7ab29",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-14T10:12:53+09:00"
     }
   ]
 }
