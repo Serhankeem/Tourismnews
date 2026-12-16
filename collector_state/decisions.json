@@ -1,8 +1,26 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-16T08:26:10+09:00",
+  "checked_at": "2026-12-16T15:13:16+09:00",
   "scope": "successful_sources_this_run",
   "items": [
+    {
+      "id": "c2d684a4acd87acc65",
+      "title": "한국의 매력을 밝힌 ‘2026년 한국관광의 별’ 선정",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22911",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
     {
       "id": "dce719d5ae6d00eac2",
       "title": "2026년도 문화체육관광형 예비사회적기업 28개 신규 지정",
@@ -178,10 +196,10 @@
       "decision": "exclude"
     },
     {
-      "id": "19d67a109f396cbe80",
-      "title": "국민과 정부 잇는 소통 창구, ‘2026 대한민국 정책기자단’ 활동 마무리",
-      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22901",
-      "source_id": "mcst_press",
+      "id": "f9ff62fcf47805918e",
+      "title": "서울갤러리에 산타마을 떴다! 미션 투어하고 한정판 굿즈까지",
+      "url": "https://mediahub.seoul.go.kr/archives/2020379",
+      "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -192,6 +210,26 @@
         "signals": [],
         "impact_targets": [],
         "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "3c28eaa92e8b957aa8",
+      "title": "프사 바꾸러 청계천 갈까? 돌아온 대표 겨울 축제 '서울빛초롱축제'",
+      "url": "https://mediahub.seoul.go.kr/archives/2020342",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
       },
       "decision": "exclude"
     },
@@ -234,9 +272,9 @@
       "decision": "exclude"
     },
     {
-      "id": "a018ea63a7be241087",
-      "title": "추울 땐 서울시청으로! 지하부터 하늘전망대까지 무료로 즐기는 실내 나들이",
-      "url": "https://mediahub.seoul.go.kr/archives/2020343",
+      "id": "45ab9ba05c9dede016",
+      "title": "광화문이 특별해지는 순간, '서울라이트' 그리고 '광화문 마켓' 즐기기",
+      "url": "https://mediahub.seoul.go.kr/archives/2020338",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -252,9 +290,9 @@
       "decision": "exclude"
     },
     {
-      "id": "45ab9ba05c9dede016",
-      "title": "광화문이 특별해지는 순간, '서울라이트' 그리고 '광화문 마켓' 즐기기",
-      "url": "https://mediahub.seoul.go.kr/archives/2020338",
+      "id": "a018ea63a7be241087",
+      "title": "추울 땐 서울시청으로! 지하부터 하늘전망대까지 무료로 즐기는 실내 나들이",
+      "url": "https://mediahub.seoul.go.kr/archives/2020343",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -528,42 +566,6 @@
         "signals": [],
         "impact_targets": [],
         "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "511772e2b6b0c1cbab",
-      "title": "낮엔 싱그러운 숲길, 밤엔 빛의 산책! 남산둘레길 명소 '한국숲정원'",
-      "url": "https://mediahub.seoul.go.kr/archives/2020263",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "538804f2a124259f3e",
-      "title": "내년 가을에 등산화 신고 남산에서 만나요! 2027년 서울비엔날레 맛보기",
-      "url": "https://mediahub.seoul.go.kr/archives/2020302",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     },
@@ -928,6 +930,42 @@
       "decision": "exclude"
     },
     {
+      "id": "96d1e2e30fb172012d",
+      "title": "서울 심야버스의 새 얼굴 '반딧불이버스'…올빼미버스와 다른 점은?",
+      "url": "https://mediahub.seoul.go.kr/archives/2020326",
+      "source_id": "seoul_transport",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f92895026a8db399da",
+      "title": "언덕길에 내려서 끌 필요 없어요! 새로 나온 '7단 기어 따릉이' 타보니",
+      "url": "https://mediahub.seoul.go.kr/archives/2020377",
+      "source_id": "seoul_transport",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "89283f5e661254ea7e",
       "title": "서울의 밤, 미래를 타다! 청계천 달리는 자율주행버스 '청계 A01'",
       "url": "https://mediahub.seoul.go.kr/archives/2020249",
@@ -1241,42 +1279,6 @@
       "id": "aecefb8706e423c0de",
       "title": "따릉이 타고 떠나는 한강 나들이! 앱 이용부터 반납까지",
       "url": "https://mediahub.seoul.go.kr/archives/2020100",
-      "source_id": "seoul_transport",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5668f793cde55e58c9",
-      "title": "수험생 여러분 응원합니다! 19일 수능 전방위 교통지원",
-      "url": "https://mediahub.seoul.go.kr/archives/2020085",
-      "source_id": "seoul_transport",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a57681c4e6f69dff0b",
-      "title": "간선급행버스 운행·9호선 증편…노선·시간표 확인하세요",
-      "url": "https://mediahub.seoul.go.kr/archives/2020070",
       "source_id": "seoul_transport",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4243,6 +4245,24 @@
       "decision": "exclude"
     },
     {
+      "id": "e89ea48782cc2062b3",
+      "title": "GCSTIMES Announces Verification of Carbon Footprint for Three Hotel Key Card Collections",
+      "url": "https://www.hospitalitynet.org/news/4136100/gcstimes-announces-verification-of-carbon-footprint-for-three-hotel-key-card-collections",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "2ad47066de9c9db33d",
       "title": "How The Royal Garden Kowloon East Scaled Guest Service With Canary",
       "url": "https://www.hospitalitynet.org/casestudy/4135995/how-the-royal-garden-kowloon-east-scaled-guest-service-with-canary",
@@ -4581,24 +4601,6 @@
       "id": "c1b65292a2c4dd21b4",
       "title": "BIG4 holiday park grows revenue 37% and saves 80 staff hours a month with RMS",
       "url": "https://www.hospitalitynet.org/news/4136068/big4-holiday-park-grows-revenue-37-and-saves-80-staff-hours-a-month-with-rms",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5fa4d9a0c60531118b",
-      "title": "What does a hospitality career mean today?",
-      "url": "https://www.hospitalitynet.org/editorial/4136045/what-does-a-hospitality-career-mean-today",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
