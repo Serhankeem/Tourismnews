@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-16T15:13:16+09:00",
+  "checked_at": "2026-12-16T21:56:21+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -196,6 +196,42 @@
       "decision": "exclude"
     },
     {
+      "id": "298131d4120ede7001",
+      "title": "개장일 무료! 서울광장 스케이트장, 행사부터 꿀팁까지",
+      "url": "https://mediahub.seoul.go.kr/archives/2020384",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "63a3217422f7a3b4b9",
+      "title": "광화문에서 힘찬 새해 시작! 서울윈터페스티벌 특별 프로그램",
+      "url": "https://mediahub.seoul.go.kr/archives/2020385",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "f9ff62fcf47805918e",
       "title": "서울갤러리에 산타마을 떴다! 미션 투어하고 한정판 굿즈까지",
       "url": "https://mediahub.seoul.go.kr/archives/2020379",
@@ -230,6 +266,120 @@
         "signals": [],
         "impact_targets": [],
         "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "aa4249985a05e32b14",
+      "title": "산타마을부터 광화문의 미디어파사드까지…빛으로 물든 광화문의 겨울밤",
+      "url": "https://mediahub.seoul.go.kr/archives/2020341",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "986ed837b6729ac032",
+      "title": "빛과 낭만의 겨울 동화가 펼쳐진다! '서울윈터페스티벌' 200% 즐기기",
+      "url": "https://mediahub.seoul.go.kr/archives/2020365",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "91d1685b15d9ba0321",
+      "title": "시계는 멈추고 빛은 노래한다…광화문 마켓에서 청계천 빛초롱축제까지",
+      "url": "https://mediahub.seoul.go.kr/archives/2020373",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "6c5f8de8e2931fd8ee",
+      "title": "서울의 겨울밤이 빛난다! 서울시청 하늘전망대부터 서울빛초롱축제까지",
+      "url": "https://mediahub.seoul.go.kr/archives/2020335",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d003d0428ade036b87",
+      "title": "마켓·미디어아트·빛축제, 다 모았다! 서울윈터페스티벌 현장",
+      "url": "https://mediahub.seoul.go.kr/archives/2020333",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0f3b46a6e815f3998e",
+      "title": "한강 바라보며 무료 헬스! 방화대교 아래 운동 명소 생겼다",
+      "url": "https://mediahub.seoul.go.kr/archives/2020334",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     },
@@ -272,9 +422,9 @@
       "decision": "exclude"
     },
     {
-      "id": "45ab9ba05c9dede016",
-      "title": "광화문이 특별해지는 순간, '서울라이트' 그리고 '광화문 마켓' 즐기기",
-      "url": "https://mediahub.seoul.go.kr/archives/2020338",
+      "id": "a018ea63a7be241087",
+      "title": "추울 땐 서울시청으로! 지하부터 하늘전망대까지 무료로 즐기는 실내 나들이",
+      "url": "https://mediahub.seoul.go.kr/archives/2020343",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -290,9 +440,9 @@
       "decision": "exclude"
     },
     {
-      "id": "a018ea63a7be241087",
-      "title": "추울 땐 서울시청으로! 지하부터 하늘전망대까지 무료로 즐기는 실내 나들이",
-      "url": "https://mediahub.seoul.go.kr/archives/2020343",
+      "id": "45ab9ba05c9dede016",
+      "title": "광화문이 특별해지는 순간, '서울라이트' 그리고 '광화문 마켓' 즐기기",
+      "url": "https://mediahub.seoul.go.kr/archives/2020338",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -416,156 +566,6 @@
         "signals": [],
         "impact_targets": [],
         "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e549240503be6366f9",
-      "title": "빛으로 깨어난 서울의 밤 ‘2026 서울윈터페스티벌’ 현장 한 바퀴",
-      "url": "https://mediahub.seoul.go.kr/archives/2020346",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "69240ddb3d6e8ad298",
-      "title": "책 읽는 즐거움으로 한 해를 마무리해 보세요! 송파책박물관·힙독클럽 추천",
-      "url": "https://mediahub.seoul.go.kr/archives/2020327",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2d1223fe2020e41ae4",
-      "title": "겨울이 비수기? 서울에선 쭉 재밌기! 겨울축제 코스 짜 드림",
-      "url": "https://mediahub.seoul.go.kr/archives/2020310",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e2459bf80efb5673f7",
-      "title": "단청 돔·루돌프 요트 뜬다! 연말엔 역시 '한강페스티벌'",
-      "url": "https://mediahub.seoul.go.kr/archives/2020324",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "550c762e304b8c0fa0",
-      "title": "책 읽고 목도리 만들고 공연까지! 올겨울에도 '도서관은 핫하다'",
-      "url": "https://mediahub.seoul.go.kr/archives/2020281",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "34afb596286266988b",
-      "title": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술",
-      "url": "https://mediahub.seoul.go.kr/archives/2020319",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4c3299153e6873da1f",
-      "title": "첫 홈런부터 마지막 아웃까지…잠실야구장, 44년의 명장면들",
-      "url": "https://mediahub.seoul.go.kr/archives/2020312",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4b960600f2588fb3c1",
-      "title": "겨울비 내리는 12월, 예술로 기분 전환해 볼까? 서울시립 북서울미술관",
-      "url": "https://mediahub.seoul.go.kr/archives/2020316",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
       },
       "decision": "exclude"
     },
@@ -1743,6 +1743,24 @@
       "decision": "publish"
     },
     {
+      "id": "98c64ba8ad1468859d",
+      "title": "“역사상 처음” 일본 관광 새 역사 쓴 한국인 1,000만 명",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500951",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "90fc3d91ce4d12b807",
       "title": "“굿바이 아시아나!” 38년 양강 체제 막 내린다",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500941",
@@ -2358,6 +2376,242 @@
       "decision": "publish"
     },
     {
+      "id": "1f912801fb1998baba",
+      "title": "[창간 11주년 특집] 글로벌 트래블테크 기업들의 전략",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73055",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "e202b3b7be78821d54",
+      "title": "대한항공, 통합 항공사 AOC 승인 받아",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73056",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "5840d3f3627661fbd2",
+      "title": "델타항공, 통합 대한항공 출범 \"축하\"",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73054",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "6af912919e1869cbee",
+      "title": "실버 세대 한국행 항공 예약 47% 증가",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73053",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "12674fa27f714aaf0f",
+      "title": "인천공항공사, 구글과 AI 공동마케팅 협약",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73052",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "6198e435091f051ea2",
+      "title": "2027 대만 등불 축제 2월 개막",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73051",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "75af7afec78e2eba70",
+      "title": "하나투어, 상하이 한글학교 3년 연속 후원",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73050",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "fcc3e23e870b2180a2",
+      "title": "태국 방콕 ‘2027 카운트다운’ 개최",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73049",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "19eb664f774b1cd855",
+      "title": "모두투어, 국내 웰니스 테마여행 강화",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73047",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "4e11729f49f84c643f",
+      "title": "PIC 괌, 썸쓰와 공동 마케팅 전개",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73046",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "96cc746a5d1e624502",
+      "title": "J-스타트업 누적 매출 1406억 원",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73045",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9def53aa66f421cf8c",
+      "title": "아웃리거 피피 아일랜드 리조트 첫 겨울 시즌",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73044",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1e2bb153867ba5fc8c",
+      "title": "서울관광 AI 경진대회 461개 팀 지원",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73043",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "9a27554756f6ffed71",
       "title": "[창간 11주년 특집] 여행산업의 AI, 열풍을 넘어 진정한 가치는?",
       "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73041",
@@ -2947,6 +3201,24 @@
       "decision": "exclude"
     },
     {
+      "id": "65c56dc8ff1249109d",
+      "title": "‘2030 부산 관광 비전 선포식’ 개최",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73010",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "5122808520c0064a70",
       "title": "[창간 11주년 특집] 여행의 미래를 바꾸는 기술",
       "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73009",
@@ -3040,290 +3312,6 @@
       "id": "38f5eb3bcca184ebdc",
       "title": "만다린 오리엔탈 마닐라 공식 개관",
       "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73005",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "558e5152c0fd516a9a",
-      "title": "LA관광청, 할리우드 촬영지 여행 캠페인",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73004",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2a34cefe14c815bc9a",
-      "title": "마리아나관광청, 사이판 영어 프로그램 2종 소개",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73003",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e5082a10c703c1db30",
-      "title": "폴란드, 크리스마스 마켓 4선 공개",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73002",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9d3fff36e9b7b56fd8",
-      "title": "서울달, 누적 탑승객 13만 명 돌파",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73001",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "d01fc2088605588280",
-      "title": "아프리카 첫 월드 투어리즘 필름 어워즈 개최",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73000",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "515cf09b423bd362ff",
-      "title": "제주, 치유관광 활성화 포럼 개최",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72999",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "문화·트렌드",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "관광활성화"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "cbc0daf1078208f347",
-      "title": "에어프레미아, 항공안전문화 개선 워크숍 개최",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72998",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "db2d3e7f2c368e7db1",
-      "title": "[여행단신] 남이섬·부산관공·트리니티·제주",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72997",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "089d8d62042d0974bc",
-      "title": "[주말판] 겨울 비엔나를 거니는 완벽한 동선",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72995",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "bad594bc17d94b7be8",
-      "title": "KATA, 2027년 여행사 직접 지원 파격 확대",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72991",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "여행산업",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "여행사"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "990749f372ad1d6a70",
-      "title": "모두투어, 중국 패키지 전 상품 ‘노쇼핑’ 선언",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72994",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "515f5902a1bbfa603f",
-      "title": "한국관광공사, 11일 15일 ‘2027 사업 공모 설명회’ 개최",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72990",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "문화·트렌드",
-        "score": 6,
-        "rules": [
-          "tourism_organization_market_action"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "관광공사",
-              "설명회",
-              "개최"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "관광 전담기관의 구체적인 시장 유치·홍보 사업과 실행이 제목에 함께 명시되어 있습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "9dda1cf7b755d8d676",
-      "title": "라쿠텐 트래블, 일본 인기 글램핑 숙소 TOP 3 공개",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72989",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3b984627ab79f25eef",
-      "title": "제주, 마을 관광 중심의 지역경제 선순환 이끈다",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72988",
       "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4245,6 +4233,143 @@
       "decision": "exclude"
     },
     {
+      "id": "188214110d11765aba",
+      "title": "The Lofton Hotel Introduces Artist in Residence Program",
+      "url": "https://www.hospitalitynet.org/news/4136105/the-lofton-hotel-introduces-artist-in-residence-program",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "english_industry_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "hotel",
+              "introduc"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "9817f8ae65eaebb916",
+      "title": "Who Governs the Destination's AI?",
+      "url": "https://www.hospitalitynet.org/opinion/4136104/who-governs-the-destinations-ai",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "a7d61d4d9e09750524",
+      "title": "Behind Every Great Hotel Tech Experience Is a Boring Structured Cabling Upgrade",
+      "url": "https://www.hospitalitynet.org/opinion/4136099/behind-every-great-hotel-tech-experience-is-a-boring-structured-cabling-upgrade",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "911b15d42e75a000bf",
+      "title": "Accessible hospitality starts before check-in",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136102/accessible-hospitality-starts-before-check-in",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "011194976df34ff969",
+      "title": "Why hotels should embrace AI agent bookings",
+      "url": "https://www.hospitalitynet.org/opinion/4136101/why-hotels-should-embrace-ai-agent-bookings",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "7d8d16353f30a6390b",
+      "title": "After Vibe Coding comes Vibe Management",
+      "url": "https://www.hospitalitynet.org/opinion/4136079/after-vibe-coding-comes-vibe-management",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "b2e4c7d8a81a650fe7",
+      "title": "“Don’t be afraid to hire people that do what they do far better than you would”: Gerald Lawless, Jumeirah Group Founding CEO and former WTTC Chair, on building a culture of empowerment",
+      "url": "https://www.hospitalitynet.org/podcast/4135847/dont-be-afraid-to-hire-people-that-do-what-they-do-far-better-than-you-would-gerald-lawless-jumeirah-group-founding-ceo-and-former-wttc-chair-on-building-a-culture-of-empowerment",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "e89ea48782cc2062b3",
       "title": "GCSTIMES Announces Verification of Carbon Footprint for Three Hotel Key Card Collections",
       "url": "https://www.hospitalitynet.org/news/4136100/gcstimes-announces-verification-of-carbon-footprint-for-three-hotel-key-card-collections",
@@ -4475,132 +4600,6 @@
       "id": "ed6c3826b709fb242d",
       "title": "The Option You Gave Away for Free",
       "url": "https://www.hospitalitynet.org/opinion/4136074/the-option-you-gave-away-for-free",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "df3b4ff7c947019980",
-      "title": "Out Now: The 2027 Hospitality Playbook by Pertlink",
-      "url": "https://www.hospitalitynet.org/news/4136073/out-now-the-2027-hospitality-playbook-by-pertlink",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e845abbebe002cf1b1",
-      "title": "The Guest Journey Shouldn't End at Checkout: Hospitality's Opportunity to Design for Recovery",
-      "url": "https://www.hospitalitynet.org/opinion/4136044/the-guest-journey-shouldnt-end-at-checkout-hospitalitys-opportunity-to-design-for-recovery",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a98af6c3bb43bac58b",
-      "title": "From Spa Department to Wellness Platform: Why Hotels Need to Rethink the Operating Model of Wellness",
-      "url": "https://www.hospitalitynet.org/opinion/4136072/from-spa-department-to-wellness-platform-why-hotels-need-to-rethink-the-operating-model-of-wellness",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "7078d58550b1d33964",
-      "title": "Hotel Equities Adds Five Hotels Across the U.S. and Canada, Accelerating Growth Into 2027",
-      "url": "https://www.hospitalitynet.org/news/4136071/hotel-equities-adds-five-hotels-across-the-us-and-canada-accelerating-growth-into-2027",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5f498160201c2462f4",
-      "title": "How a Boutique Hotel Booked $3,225 in Its First 5 Days With Dextr AI",
-      "url": "https://www.hospitalitynet.org/casestudy/4136070/how-a-boutique-hotel-booked-3225-in-its-first-5-days-with-dextr-ai",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1ba9eeee8430ee50fb",
-      "title": "HVS Europe Hotel Transactions Bulletin - Week Ending 11 December 2026",
-      "url": "https://www.hospitalitynet.org/news/4136069/hvs-europe-hotel-transactions-bulletin-week-ending-11-december-2026",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c1b65292a2c4dd21b4",
-      "title": "BIG4 holiday park grows revenue 37% and saves 80 staff hours a month with RMS",
-      "url": "https://www.hospitalitynet.org/news/4136068/big4-holiday-park-grows-revenue-37-and-saves-80-staff-hours-a-month-with-rms",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
