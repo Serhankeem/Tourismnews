@@ -1,8 +1,80 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-17T02:30:41+09:00",
+  "checked_at": "2026-12-17T09:20:56+09:00",
   "scope": "successful_sources_this_run",
   "items": [
+    {
+      "id": "b1b6cf295a646e58e4",
+      "title": "예술경영지원센터와 국립문화공간재단 통합 절차 완료",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22915",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "a426685fe2b27ba9ef",
+      "title": "제3기 공공디자인위원회, ‘제2차 공공디자인 진흥 종합계획’ 심의",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22914",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "fb340f9c47ed87358d",
+      "title": "‘2026 공예트렌드페어’, ‘수집의 감각’ 일깨우다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22913",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "80fd372287350ab8aa",
+      "title": "관광벤처의 혁신 성과를 한자리에, ‘2026 관광벤처의 날’ 개최",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22912",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
     {
       "id": "c2d684a4acd87acc65",
       "title": "한국의 매력을 밝힌 ‘2026년 한국관광의 별’ 선정",
@@ -97,90 +169,6 @@
       "id": "f8be08887435ee07f0",
       "title": "‘2027 인스브루크 동계데플림픽’ 대한민국 선수단, 선전 결의 다져",
       "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22906",
-      "source_id": "mcst_press",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "362581f63ae8a4a7c8",
-      "title": "외신이 보도한 ‘케이-컬처’, 보는 한류에서 먹고, 사고, 여행하고, 공부하는 한류로 변모",
-      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22905",
-      "source_id": "mcst_press",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5dca02ba1289a7ab29",
-      "title": "지방공항, 지역관광의 새 미래 열다",
-      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22904",
-      "source_id": "mcst_press",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "문화·트렌드",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "지역관광"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "b8add974461efdc7db",
-      "title": "대한민국, 유엔관광기구 공식 회의 15년 만에 유치·개최",
-      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22903",
-      "source_id": "mcst_press",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "67fceb537700bb566a",
-      "title": "인공지능 시대에 달라질 2027년 문화와 경제, 미래 전망한다",
-      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22902",
       "source_id": "mcst_press",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -1741,6 +1729,24 @@
         "evidence_status": "industry_subject_in_feed"
       },
       "decision": "publish"
+    },
+    {
+      "id": "327480f8063e60d4a6",
+      "title": "6년 만에 통합 대한항공 출범…항공시장 재편 본격화",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500952",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
     },
     {
       "id": "da5827d6d55c67db60",
@@ -3333,6 +3339,116 @@
       "decision": "exclude"
     },
     {
+      "id": "684c3a421ce9a72289",
+      "title": "메자닌삼성 엠 라운지, 연말 웰니스 클래스 개최…에이븐 등 7개 브랜드 참여",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173161",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f800917ebe96226c7f",
+      "title": "대한항공·아시아나항공 6년 1개월 만에 통합 완료… 12월 17일 '통합 대한항공' 공식 출범",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173041",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "033d02009b377eb5f4",
+      "title": "격동의 세 시대를 품은 베이징의 작은 찻집, 역사의 소용돌이 속 민초들의 삶을 묻다",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172889",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "fda5de438369469fbb",
+      "title": "“균사체처럼 연결된 인간과 감정의 망 그려” 필리핀 작가 자이온 게임즈, 서울 국제미술전서 작품 2점 공개",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171966",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "24166323f6e1189715",
+      "title": "삼성전자, 미 주택 건설사 메리티지 홈즈와 2029년까지 가전 독점 공급 계약",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172795",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "de9dbba8aee8d5b4fa",
+      "title": "KM몰타항공, 2027년 하계 이집트 카이로·스페인 빌바오 직항 신규 취항",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173130",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "fe0eece361f001cf76",
       "title": "연구원 퇴근 뒤 로봇이 밤새 신물질 합성한다…JW홀딩스, '피지컬 AI' 자율실험실 시장 출사표",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172881",
@@ -4139,10 +4255,10 @@
       "decision": "exclude"
     },
     {
-      "id": "e3b3cf70b1c6100206",
-      "title": "투어비스, 태국정부관광청과 여행지 7곳으로 확대한 연말 기획전 진행",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172906",
-      "source_id": "ttlnews",
+      "id": "aced217b0887cafc4a",
+      "title": "Canary Powers a Luxury Experience at Hotel le Pashmina",
+      "url": "https://www.hospitalitynet.org/casestudy/4135996/canary-powers-a-luxury-experience-at-hotel-le-pashmina",
+      "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -4157,82 +4273,10 @@
       "decision": "exclude"
     },
     {
-      "id": "2697d54558e354a609",
-      "title": "삼성전자 DX부문 전 임원 내년 연봉 동결… 개인 고과 무관 전원 동참",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173007",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "f53bb2b27a294f74f9",
-      "title": "전남광주 광산구, 유휴공간 재설계·기관 협업으로 적극행정 우수사례 6건 성과",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172850",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9ce36dff5c3c8a82a6",
-      "title": "화성특례시, 행안부 사회연대금융 우수사례 기초지자체 최우수상… 특교세 2억원 확보",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172987",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "35adc0fdc5a932abea",
-      "title": "의왕시, 2026년 공공기관 종합청렴도 평가 '2등급' 달성",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172991",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "99b81153f0d803cabe",
-      "title": "경산시, DB손해보험과 딥테크 스타트업 육성 협약",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172993",
-      "source_id": "ttlnews",
+      "id": "c0c268f9178107200c",
+      "title": "The Best Hotel Concierge Software in 2027: AI Concierges, Guest Apps and Desk Tools Compared",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136123/the-best-hotel-concierge-software-in-2027-ai-concierges-guest-apps-and-desk-tools-compared",
+      "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -4355,9 +4399,9 @@
       "decision": "exclude"
     },
     {
-      "id": "9ac00f8b955e711b6e",
-      "title": "Hoteliers to Capture a Greater Share of Traveler Spending with Eric Bibeau Now Serving as VP of Business Development for HCN",
-      "url": "https://www.hospitalitynet.org/news/4136098/hoteliers-to-capture-a-greater-share-of-traveler-spending-with-eric-bibeau-now-serving-as-vp-of-business-development-for-hcn",
+      "id": "e404684f491a4f25d5",
+      "title": "Is it Time to Rethink Hotel Labor Efficiency?",
+      "url": "https://www.hospitalitynet.org/opinion/4135975/is-it-time-to-rethink-hotel-labor-efficiency",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4391,9 +4435,9 @@
       "decision": "exclude"
     },
     {
-      "id": "e404684f491a4f25d5",
-      "title": "Is it Time to Rethink Hotel Labor Efficiency?",
-      "url": "https://www.hospitalitynet.org/opinion/4135975/is-it-time-to-rethink-hotel-labor-efficiency",
+      "id": "9ac00f8b955e711b6e",
+      "title": "Hoteliers to Capture a Greater Share of Traveler Spending with Eric Bibeau Now Serving as VP of Business Development for HCN",
+      "url": "https://www.hospitalitynet.org/news/4136098/hoteliers-to-capture-a-greater-share-of-traveler-spending-with-eric-bibeau-now-serving-as-vp-of-business-development-for-hcn",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4613,42 +4657,6 @@
         "evidence_status": "industry_subject_in_feed"
       },
       "decision": "publish"
-    },
-    {
-      "id": "9817f8ae65eaebb916",
-      "title": "Who Governs the Destination's AI?",
-      "url": "https://www.hospitalitynet.org/opinion/4136104/who-governs-the-destinations-ai",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a7d61d4d9e09750524",
-      "title": "Behind Every Great Hotel Tech Experience Is a Boring Structured Cabling Upgrade",
-      "url": "https://www.hospitalitynet.org/opinion/4136099/behind-every-great-hotel-tech-experience-is-a-boring-structured-cabling-upgrade",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
     }
   ]
 }
