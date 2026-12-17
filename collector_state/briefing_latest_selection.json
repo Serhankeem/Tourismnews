@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:24:06+09:00",
+  "generated_at": "2026-12-18T04:16:54+09:00",
   "mode": "live_rss",
   "decisions": [
     {
@@ -8,7 +8,7 @@
       "tier": "korea_direct",
       "category": "인바운드",
       "new_category": true,
-      "age_hours": 0.47,
+      "age_hours": 6.35,
       "published_at": "2026-12-17T21:55:44+09:00",
       "basis": [
         "authorized_newsroom",
@@ -16,6 +16,12 @@
         "korea_priority_then_category_diversity",
         "conservative_title_similarity"
       ]
+    },
+    {
+      "article_id": "d6e4cafd918f3322bc",
+      "decision": "editorial_ineligible",
+      "tier": "reference",
+      "published_at": "2026-12-17T22:55:39+09:00"
     },
     {
       "article_id": "5c4a1433cb85a96219",
@@ -40,24 +46,6 @@
       "decision": "editorial_ineligible",
       "tier": "reference",
       "published_at": "2026-12-17T19:04:03+09:00"
-    },
-    {
-      "article_id": "0e601556dafbbca35e",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-16T22:46:25+09:00"
-    },
-    {
-      "article_id": "59c5fe8198db2441c8",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-16T22:39:17+09:00"
-    },
-    {
-      "article_id": "1cbb39f3c6f7585da2",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-16T22:36:14+09:00"
     }
   ]
 }
