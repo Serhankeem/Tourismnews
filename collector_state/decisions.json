@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-17T15:09:31+09:00",
+  "checked_at": "2026-12-17T16:45:40+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -184,9 +184,9 @@
       "decision": "exclude"
     },
     {
-      "id": "b1d4d57bdc8ca58594",
-      "title": "웨이팅 없이 즐기는 빛의 예술작품! '미디어아트 서울'이 전하는 위로",
-      "url": "https://mediahub.seoul.go.kr/archives/2020269",
+      "id": "6b6f133520fd958f47",
+      "title": "추위는 잠시 잊어요! 반짝반짝 빛나는 주말 나들이 명소",
+      "url": "https://mediahub.seoul.go.kr/archives/2020394",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -203,8 +203,46 @@
     },
     {
       "id": "a699dcf9f15536275c",
-      "title": "쉿! 세종대왕이 숨겨둔 단서를 찾아라…광화문 역사탐험대",
+      "title": "특명! 광화문에 숨은 비밀을 파헤쳐라…어린이 역사탐험대 모집",
       "url": "https://mediahub.seoul.go.kr/archives/2020395",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0eeeaf7f33fe73875f",
+      "title": "한강이 달콤해~ '크리스마스 캔디케인' 뚝섬 자벌레서 체험·공연",
+      "url": "https://mediahub.seoul.go.kr/archives/2020398",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "b1d4d57bdc8ca58594",
+      "title": "웨이팅 없이 즐기는 빛의 예술작품! '미디어아트 서울'이 전하는 위로",
+      "url": "https://mediahub.seoul.go.kr/archives/2020269",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -464,24 +502,6 @@
       "decision": "exclude"
     },
     {
-      "id": "83bc25a32f1b1b5ca5",
-      "title": "이런 뷰, 실화? 무료로 즐기는 겨울밤 야경 명소, 서울시청 '하늘전망대'",
-      "url": "https://mediahub.seoul.go.kr/archives/2020350",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
       "id": "45ab9ba05c9dede016",
       "title": "광화문이 특별해지는 순간, '서울라이트' 그리고 '광화문 마켓' 즐기기",
       "url": "https://mediahub.seoul.go.kr/archives/2020338",
@@ -500,29 +520,9 @@
       "decision": "exclude"
     },
     {
-      "id": "df9caf46540387cdc8",
-      "title": "연말 분위기 물씬! '서울갤러리 산타마을' 공연·이벤트 이어진다",
-      "url": "https://mediahub.seoul.go.kr/archives/2020353",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e008535f0943ca4841",
-      "title": "두둥~ 해치가 넷플릭스에 뜬다! 15일 전 세계 공개",
-      "url": "https://mediahub.seoul.go.kr/archives/2020352",
+      "id": "83bc25a32f1b1b5ca5",
+      "title": "이런 뷰, 실화? 무료로 즐기는 겨울밤 야경 명소, 서울시청 '하늘전망대'",
+      "url": "https://mediahub.seoul.go.kr/archives/2020350",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -538,9 +538,9 @@
       "decision": "exclude"
     },
     {
-      "id": "2946cf2b2f68337e65",
-      "title": "'역대 최장' 52일간의 겨울 축제…'서울윈터페스티벌' 성대히 개막",
-      "url": "https://mediahub.seoul.go.kr/archives/2020339",
+      "id": "df9caf46540387cdc8",
+      "title": "연말 분위기 물씬! '서울갤러리 산타마을' 공연·이벤트 이어진다",
+      "url": "https://mediahub.seoul.go.kr/archives/2020353",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -1282,6 +1282,24 @@
       "decision": "exclude"
     },
     {
+      "id": "6221822c9d77dbfc0b",
+      "title": "올겨울 서울의 도서관은 핫하다! 에너지 줄이고 지식은 채우고",
+      "url": "https://mediahub.seoul.go.kr/archives/2020299",
+      "source_id": "seoul_environment",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "e8c2c4d63e4dc508f7",
       "title": "교과서 속 배추흰나비, 직접 기른다…‘찾아가는 곤충교실’ 학급 모집",
       "url": "https://mediahub.seoul.go.kr/archives/2020371",
@@ -1611,24 +1629,6 @@
       "id": "e7355976ce93d76828",
       "title": "북한산까지 한눈에! 실패 없는 불광천 물멍 명소 '서울물빛나루' 2곳",
       "url": "https://mediahub.seoul.go.kr/archives/2020062",
-      "source_id": "seoul_environment",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "cb4e497f8d2a921c2d",
-      "title": "물 줘도 시들시들? '반려식물병원' 가보세요…무료 진료",
-      "url": "https://mediahub.seoul.go.kr/archives/2020030",
       "source_id": "seoul_environment",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -3339,6 +3339,278 @@
       "decision": "exclude"
     },
     {
+      "id": "96738a235697396f70",
+      "title": "고창군, 반값 기차여행으로 관광객 유치 나섰다",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173380",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "5269dfc87f21c6f6f7",
+      "title": "김제시, 2027년 김제형 새로운 노인일자리 공모 2개 사업 선정",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173381",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "638a9e2783022dc491",
+      "title": "완주군, 귀농·귀촌 통합 정보 제공 평가 전국 2위",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173382",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "62c2d903e04a7aab40",
+      "title": "익산 농업 경쟁력 빛났다…농촌지도사업 종합평가 '대상'",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173384",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1a87fc55430ceee23f",
+      "title": "임실산타축제, 눈썰매 씽씽에 겨울먹거리 풍성…춥지만 따뜻한 방한공간 완비",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173385",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0f9e39913d0e85dc17",
+      "title": "해남군, 공유재산 관리 우수 지자체 ‘최우수’ 특별교부세 4천만원 확보",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173386",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "19da2c3bfaa7bf0d3e",
+      "title": "정읍시, 내년부터 임신축하금 50만원 신설…첫째 출산 300만원·둘째 400만원",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173387",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "e8014875797949f77c",
+      "title": "행정 경계 허무는 무등산 무돌길…전남광주 생태·문화관광 자원으로 육성",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173390",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "7255d88c04c5852434",
+      "title": "고흥의 미래 100년을 이끌 ‘고흥~광주 간 고속도로’ 국가계획 반영",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173389",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ae4f5bd74e3cb676e4",
+      "title": "고흥군, 2027년도 예산 1조 445억 원 확정",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173388",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "3ac0a02b62a4f25171",
+      "title": "광산구, 민원실 문턱 낮추고 현장 소통 강화…대통령상",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173466",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "b284f3d2d06f717db3",
+      "title": "[현장] 케이블카는 재조사, 모노레일·관광열차는 다시 달린다… 김학홍 문경시장, 3대 현안 해법",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173465",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "cf2565d96948aeeb8d",
+      "title": "이영훈 전남광주시의원, 교육격차 해소 의정활동…우수의정대상",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173469",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "894b12f64facc3971c",
+      "title": "코레일관광네트웍스, 제1회 한국안전위기관리 대상 공공기관 ‘우수상’ 수상 ... “AI·현장 결합한 ‘무재해 경영’ 빛났다”",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173472",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "8bd0091e44d5729b5b",
+      "title": "제8회 서울관광인의 날 성료 ... “외래객 3천만 시대, 양적 팽창 넘어 ‘질적 도약’으로”",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173383",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "4be6bb12ce508504d3",
       "title": "켄델라 코리아, 피부 노화·리프팅 주제 소비자 뷰티 클래스 개최",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173377",
@@ -3973,262 +4245,10 @@
       "decision": "exclude"
     },
     {
-      "id": "de9dbba8aee8d5b4fa",
-      "title": "KM몰타항공, 2027년 하계 이집트 카이로·스페인 빌바오 직항 신규 취항",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173130",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "fe0eece361f001cf76",
-      "title": "연구원 퇴근 뒤 로봇이 밤새 신물질 합성한다…JW홀딩스, '피지컬 AI' 자율실험실 시장 출사표",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172881",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "025fd29d57ec27ac3c",
-      "title": "발달지연 아동부터 청년 미래 역량까지 품었다…현대해상, '지역사회공헌 인정제' 최고 S등급",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172985",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "b91f04374b69213b18",
-      "title": "BBQ, 식음시설 11곳 운영하는 설악 워터피아 속초 첫 ‘식품안심구역’ 지정",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172815",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "29e3a822485e9d51b8",
-      "title": "현대자동차, 차세대 하이브리드 적용한 ‘더 뉴 싼타페’ 공개",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172826",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3b49a483cf0e22100a",
-      "title": "롯데·KAIST, 대전 본원에 지상 3층 규모 '디자인센터' 준공…산학협력 확대",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172831",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "0217303e63915d0c71",
-      "title": "휴젤, 美 LRM과 재생 에스테틱 제품 상업화 파트너십 체결",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172780",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "61e10253c8cf74f6a1",
-      "title": "코웨이, 제주신화월드·힐러비와 3자 업무협약…체험 객실 확대",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172863",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "133db59e57a9957213",
-      "title": "P!NK·U2·이글스가 2027년 라스베이거스 달군다…'세계 엔터테인먼트 수도'의 초대형 라인업",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172937",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "050ab072519c856132",
-      "title": "63빌딩 퐁피두센터가 아이들의 아틀리에로…한화생명, 지역 아동에 예술 크리스마스 선물",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172878",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4915b120603a06ee68",
-      "title": "모두투어, 제천 한방·강원 숲길 활용한 국내 웰니스 테마여행 강화",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172806",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "ce84c36460f1670cf8",
-      "title": "한화리조트 설악 쏘라노·설악 워터피아, 속초시 제1호 식품안심구역 지정",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172892",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2c96ceda37dd241dc4",
-      "title": "롯데장학재단, 순직·공상 소방관 자녀 50명에 장학금 2억원 전달",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172791",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3bcc43c6cdc1417c5d",
-      "title": "하나투어, 상하이 다누리 한글학교에 발전운영기금 10만 위안 기부",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172867",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "f2d69cb4ffc742220f",
-      "title": "신한투자증권, 원리금보장상품 수익률 성과 증권업권 최상위 선정",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3172879",
-      "source_id": "ttlnews",
+      "id": "156ae6bf1319723f72",
+      "title": "Beyond IHG’s French Expansion: How Covivio Is Becoming a Hotel Operator in Its Own Right",
+      "url": "https://www.hospitalitynet.org/opinion/4136121/beyond-ihgs-french-expansion-how-covivio-is-becoming-a-hotel-operator-in-its-own-right",
+      "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -4405,9 +4425,9 @@
       "decision": "exclude"
     },
     {
-      "id": "1b189ae43217624548",
-      "title": "GuestCentric’s AI Sales Assistant for Hotels Drives 26% Higher Room Rates Than Booking",
-      "url": "https://www.hospitalitynet.org/news/4136097/guestcentrics-ai-sales-assistant-for-hotels-drives-26-higher-room-rates-than-booking",
+      "id": "9ac00f8b955e711b6e",
+      "title": "Hoteliers to Capture a Greater Share of Traveler Spending with Eric Bibeau Now Serving as VP of Business Development for HCN",
+      "url": "https://www.hospitalitynet.org/news/4136098/hoteliers-to-capture-a-greater-share-of-traveler-spending-with-eric-bibeau-now-serving-as-vp-of-business-development-for-hcn",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4441,9 +4461,9 @@
       "decision": "exclude"
     },
     {
-      "id": "9ac00f8b955e711b6e",
-      "title": "Hoteliers to Capture a Greater Share of Traveler Spending with Eric Bibeau Now Serving as VP of Business Development for HCN",
-      "url": "https://www.hospitalitynet.org/news/4136098/hoteliers-to-capture-a-greater-share-of-traveler-spending-with-eric-bibeau-now-serving-as-vp-of-business-development-for-hcn",
+      "id": "1b189ae43217624548",
+      "title": "GuestCentric’s AI Sales Assistant for Hotels Drives 26% Higher Room Rates Than Booking",
+      "url": "https://www.hospitalitynet.org/news/4136097/guestcentrics-ai-sales-assistant-for-hotels-drives-26-higher-room-rates-than-booking",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4603,24 +4623,6 @@
       "id": "f1b14e2ae0352a296c",
       "title": "Hozpitality Group Announces Winners of the 12th Middle East Hospitality Excellence Awards in Dubai",
       "url": "https://www.hospitalitynet.org/news/4136107/hozpitality-group-announces-winners-of-the-12th-middle-east-hospitality-excellence-awards-in-dubai",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "be99a54f4e268538d3",
-      "title": "The next competitive advantage in tourism may be digital trust",
-      "url": "https://www.hospitalitynet.org/opinion/4136106/the-next-competitive-advantage-in-tourism-may-be-digital-trust",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
