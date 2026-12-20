@@ -1,21 +1,21 @@
 {
   "version": "0.5",
-  "checked_at": "2026-12-14T19:27:48+09:00",
-  "status": "no_due_sources",
+  "checked_at": "2026-12-21T08:53:13+09:00",
+  "status": "partial",
   "target_sources": 11,
   "source_coverage": 11,
   "connected_sources": 6,
   "publishing_sources": 5,
   "candidate_reports": 251,
-  "candidates_this_run": 0,
-  "verified_candidates_this_run": 0,
-  "verified_this_run": 0,
+  "candidates_this_run": 134,
+  "verified_candidates_this_run": 77,
+  "verified_this_run": 77,
   "verified_reports": 190,
   "verified_automatic_reports": 190,
   "verified_manual_reports": 0,
-  "excluded_this_run": 0,
+  "excluded_this_run": 57,
   "duplicate_reports": 0,
-  "duplicate_observations": 0,
+  "duplicate_observations": 183,
   "published_reports": 150,
   "archived_reports": 150,
   "new_reports_this_run": 0,
@@ -30,8 +30,8 @@
       "new_last30d": 0,
       "latest_publication": null,
       "latest_registration": null,
-      "last_collection": "2026-12-14T09:08:07+09:00",
-      "last_successful_collection": "2026-12-14T09:08:07+09:00",
+      "last_collection": "2026-12-21T08:53:13+09:00",
+      "last_successful_collection": "2026-12-21T08:53:13+09:00",
       "success_rate": 1.0
     },
     "한국문화관광연구원": {
@@ -39,9 +39,9 @@
       "new_last30d": 0,
       "latest_publication": "2026",
       "latest_registration": null,
-      "last_collection": "2026-12-14T09:08:07+09:00",
-      "last_successful_collection": "2026-12-14T09:08:07+09:00",
-      "success_rate": 0.9090909090909091
+      "last_collection": "2026-12-21T08:53:13+09:00",
+      "last_successful_collection": "2026-12-21T08:53:13+09:00",
+      "success_rate": 0.9166666666666666
     },
     "한국관광공사 / 관광데이터랩": {
       "published": 0,
@@ -66,9 +66,9 @@
       "new_last30d": 0,
       "latest_publication": "2026-10-28",
       "latest_registration": null,
-      "last_collection": "2026-12-14T09:08:07+09:00",
+      "last_collection": "2026-12-21T08:53:13+09:00",
       "last_successful_collection": null,
-      "success_rate": 0.2222222222222222
+      "success_rate": 0.2
     },
     "UN Tourism": {
       "published": 0,
@@ -93,8 +93,8 @@
       "new_last30d": 1,
       "latest_publication": "2026-12-07",
       "latest_registration": null,
-      "last_collection": "2026-12-14T09:08:07+09:00",
-      "last_successful_collection": "2026-12-14T09:08:07+09:00",
+      "last_collection": "2026-12-21T08:53:13+09:00",
+      "last_successful_collection": "2026-12-21T08:53:13+09:00",
       "success_rate": 1.0
     },
     "WTTC": {
@@ -111,18 +111,18 @@
       "new_last30d": 0,
       "latest_publication": "2026-06-30",
       "latest_registration": null,
-      "last_collection": "2026-12-14T09:08:07+09:00",
+      "last_collection": "2026-12-21T08:53:13+09:00",
       "last_successful_collection": "2026-11-02T13:24:45+09:00",
-      "success_rate": 0.25
+      "success_rate": 0.2222222222222222
     },
     "한국교통연구원": {
       "published": 5,
       "new_last30d": 0,
       "latest_publication": "2026-09-15",
       "latest_registration": null,
-      "last_collection": "2026-12-14T09:08:07+09:00",
+      "last_collection": "2026-12-21T08:53:13+09:00",
       "last_successful_collection": "2026-12-14T09:08:07+09:00",
-      "success_rate": 1.0
+      "success_rate": 0.8888888888888888
     }
   },
   "category_counts": {
@@ -139,40 +139,42 @@
     {
       "id": "yanolja",
       "publisher": "야놀자리서치",
-      "status": "not_due",
-      "candidate_reports": 0,
-      "access_verified_candidates": 0,
+      "status": "ok",
+      "candidate_reports": 57,
+      "access_verified_candidates": 57,
       "rights_reviewed_candidates": 0,
       "verified_reports": 0,
       "verified_candidates": 0,
-      "catalog_entries": 0,
-      "excluded_reports": 0,
-      "duplicate_observations": 0,
+      "catalog_entries": 96,
+      "excluded_reports": 57,
+      "duplicate_observations": 96,
       "duplicate_editions_merged": 0,
       "new_reports": 0,
       "detail_errors": 0,
-      "date_holds": 0,
+      "date_holds": 57,
       "rights_holds": 0,
-      "last_attempt_at": "2026-12-14T09:08:07+09:00"
+      "last_successful_at": "2026-12-21T08:53:13+09:00",
+      "success_rate": 1.0
     },
     {
       "id": "kcti",
       "publisher": "한국문화관광연구원",
-      "status": "not_due",
-      "candidate_reports": 0,
-      "access_verified_candidates": 0,
-      "rights_reviewed_candidates": 0,
-      "verified_reports": 0,
-      "verified_candidates": 0,
-      "catalog_entries": 0,
+      "status": "ok",
+      "candidate_reports": 47,
+      "access_verified_candidates": 47,
+      "rights_reviewed_candidates": 47,
+      "verified_reports": 47,
+      "verified_candidates": 47,
+      "catalog_entries": 47,
       "excluded_reports": 0,
-      "duplicate_observations": 0,
+      "duplicate_observations": 47,
       "duplicate_editions_merged": 0,
       "new_reports": 0,
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_attempt_at": "2026-12-14T09:08:07+09:00"
+      "last_successful_at": "2026-12-21T08:53:13+09:00",
+      "success_rate": 0.9166666666666666
     },
     {
       "id": "kto",
@@ -215,7 +217,7 @@
     {
       "id": "phocuswright",
       "publisher": "Phocuswright",
-      "status": "not_due",
+      "status": "error",
       "candidate_reports": 0,
       "access_verified_candidates": 0,
       "rights_reviewed_candidates": 0,
@@ -229,7 +231,9 @@
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_attempt_at": "2026-12-14T09:08:07+09:00"
+      "error": "robots_unverified:http_403",
+      "last_successful_at": null,
+      "success_rate": 0.2
     },
     {
       "id": "untourism",
@@ -272,21 +276,22 @@
     {
       "id": "etc",
       "publisher": "European Travel Commission (ETC)",
-      "status": "not_due",
-      "candidate_reports": 0,
-      "access_verified_candidates": 0,
-      "rights_reviewed_candidates": 0,
-      "verified_reports": 0,
-      "verified_candidates": 0,
-      "catalog_entries": 0,
+      "status": "ok",
+      "candidate_reports": 30,
+      "access_verified_candidates": 30,
+      "rights_reviewed_candidates": 30,
+      "verified_reports": 30,
+      "verified_candidates": 30,
+      "catalog_entries": 40,
       "excluded_reports": 0,
-      "duplicate_observations": 0,
+      "duplicate_observations": 40,
       "duplicate_editions_merged": 0,
       "new_reports": 0,
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_attempt_at": "2026-12-14T09:08:07+09:00"
+      "last_successful_at": "2026-12-21T08:53:13+09:00",
+      "success_rate": 1.0
     },
     {
       "id": "wttc",
@@ -310,7 +315,7 @@
     {
       "id": "oecd",
       "publisher": "OECD",
-      "status": "not_due",
+      "status": "error",
       "candidate_reports": 0,
       "access_verified_candidates": 0,
       "rights_reviewed_candidates": 0,
@@ -324,12 +329,14 @@
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_attempt_at": "2026-12-14T09:08:07+09:00"
+      "error": "HTTP Error 403: Forbidden",
+      "last_successful_at": "2026-11-02T13:24:45+09:00",
+      "success_rate": 0.2222222222222222
     },
     {
       "id": "koti",
       "publisher": "한국교통연구원",
-      "status": "not_due",
+      "status": "error",
       "candidate_reports": 0,
       "access_verified_candidates": 0,
       "rights_reviewed_candidates": 0,
@@ -343,15 +350,315 @@
       "detail_errors": 0,
       "date_holds": 0,
       "rights_holds": 0,
-      "last_attempt_at": "2026-12-14T09:08:07+09:00"
+      "error": "robots_unverified:http_503",
+      "last_successful_at": "2026-12-14T09:08:07+09:00",
+      "success_rate": 0.8888888888888888
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/1015?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/736?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/162?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/153?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/42?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/40?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/36?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/9?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/report/view/8?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/998?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/858?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/758?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/680?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/588?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/513?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/171?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/160?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/138?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/121?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/44?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/37?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/32?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/21?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/trend/view/16?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/1005?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/963?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/945?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/894?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/867?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/772?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/705?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/695?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/624?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/558?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/174?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/173?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/169?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/166?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/161?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/1033?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/1018?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/973?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/972?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/943?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/857?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/843?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/815?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/782?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/752?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/740?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/738?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/724?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/718?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/insight/view/684?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/145?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/132?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "yanolja",
+      "url": "https://www.yanolja-research.com/brief/view/49?lang=kr",
+      "error": "registration_date_not_verified_as_publication_date"
+    },
+    {
+      "source_id": "phocuswright",
+      "error": "robots_unverified:http_403"
+    },
+    {
+      "source_id": "oecd",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source_id": "koti",
+      "error": "robots_unverified:http_503"
+    }
+  ],
   "stage_counts_this_run": {
-    "candidate": 0,
-    "access_verified": 0,
-    "metadata_verified": 0,
-    "rights_reviewed": 0,
+    "candidate": 134,
+    "access_verified": 134,
+    "metadata_verified": 77,
+    "rights_reviewed": 77,
     "newly_published": 0
   }
 }
