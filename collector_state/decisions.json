@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-21T16:49:26+09:00",
+  "checked_at": "2026-12-21T19:53:55+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -207,6 +207,80 @@
       "id": "2e3754559c9ccd4166",
       "title": "꿈꾸던 겨울이 되었나요? 한강에서 즐기는 봄ON한강·한강플플",
       "url": "https://mediahub.seoul.go.kr/archives/2020419",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0833f51d697f3a12a5",
+      "title": "'서울빛초롱축제' 가기 전 관람 팁 체크! 지하철역·입구 개방 여부까지",
+      "url": "https://mediahub.seoul.go.kr/archives/2020382",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "dd0fd53cfcb3fd3314",
+      "title": "서울시청 지하에서 만나는 크리스마스! 서울갤러리 산타마을 방문기",
+      "url": "https://mediahub.seoul.go.kr/archives/2020359",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1acec0da2d84e6e2d5",
+      "title": "스케이트는 기본! 딸기랑 간식, 해치 굿즈까지…더 풍성해진 서울광장",
+      "url": "https://mediahub.seoul.go.kr/archives/2020413",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "4cdb921b167e183640",
+      "title": "지역 농가와 따뜻한 연말을! 온기마켓·서로장터 겨울 나들이",
+      "url": "https://mediahub.seoul.go.kr/archives/2020390",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -474,82 +548,6 @@
         "signals": [],
         "impact_targets": [],
         "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "b1d4d57bdc8ca58594",
-      "title": "웨이팅 없이 즐기는 빛의 예술작품! '미디어아트 서울'이 전하는 위로",
-      "url": "https://mediahub.seoul.go.kr/archives/2020269",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "591d662cfdff3eb420",
-      "title": "거대한 빛의 교향곡이 펼쳐진다! 서울빛초롱축제 구석구석",
-      "url": "https://mediahub.seoul.go.kr/archives/2020345",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a832d42f4e5eae418a",
-      "title": "12월이 기다려지는 이유! 광화문광장 수놓은 빛의 축제 개막",
-      "url": "https://mediahub.seoul.go.kr/archives/2020351",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "cbe12a2a1c5217b80b",
-      "title": "'오늘밤 서울은?' 참여하고 노들섬·창동 밤마실 다녀왔어요!",
-      "url": "https://mediahub.seoul.go.kr/archives/2020340",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     },
@@ -4154,6 +4152,114 @@
       "decision": "exclude"
     },
     {
+      "id": "307216c852acd26f1b",
+      "title": "Colorado Mountain Hotel Market Outlook: Weathering 2026, Rebounding to Record RevPAR in 2027",
+      "url": "https://www.hospitalitynet.org/report/4136171/colorado-mountain-hotel-market-outlook-weathering-2026-rebounding-to-record-revpar-in-2027",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9af60aaf665251e3cc",
+      "title": "Staff shortages in the Italian hospitality sector and why talented professionals choose to leave",
+      "url": "https://www.hospitalitynet.org/opinion/4136090/staff-shortages-in-the-italian-hospitality-sector-and-why-talented-professionals-choose-to-leave",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "84fd370280e73449b4",
+      "title": "When a hotel avatar nods, has the hotel said yes?",
+      "url": "https://www.hospitalitynet.org/opinion/4136166/when-a-hotel-avatar-nods-has-the-hotel-said-yes",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0d13c8a84b6f3172df",
+      "title": "The Lost Art of Being a Guest",
+      "url": "https://www.hospitalitynet.org/opinion/4136170/the-lost-art-of-being-a-guest",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2af3e4762200fc0b6b",
+      "title": "HVS Asia Pacific Hospitality Newsletter - Week Ending 18 December 2026",
+      "url": "https://www.hospitalitynet.org/news/4136169/hvs-asia-pacific-hospitality-newsletter-week-ending-18-december-2026",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "50fca1bd1d6a12ae49",
+      "title": "Fairmont Vier Jahreszeiten Embodies the Best of Urban Luxury to Raise a Whole City",
+      "url": "https://www.hospitalitynet.org/opinion/4135486/fairmont-vier-jahreszeiten-embodies-the-best-of-urban-luxury-to-raise-a-whole-city",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "6b86b2c78e13b9bc88",
       "title": "United by Football, Divided by Its Direction: Is the FIFA World Cup Selling Its Soul?",
       "url": "https://www.hospitalitynet.org/opinion/4136168/united-by-football-divided-by-its-direction-is-the-fifa-world-cup-selling-its-soul",
@@ -4391,136 +4497,6 @@
       "id": "5dcce7a3e0996bfabb",
       "title": "It’s Time For Hotel Brands and Ratings Services to Update Formulaic Front Office Welcome Scripting",
       "url": "https://www.hospitalitynet.org/opinion/4136147/its-time-for-hotel-brands-and-ratings-services-to-update-formulaic-front-office-welcome-scripting",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "09c8166a5cbeafaf84",
-      "title": "TOP INTERNATIONAL GmbH becomes a shareholder in VCH-Hotels Deutschland GmbH",
-      "url": "https://www.hospitalitynet.org/news/4136155/top-international-gmbh-becomes-a-shareholder-in-vch-hotels-deutschland-gmbh",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e2c0943a75e771dcad",
-      "title": "Dazzler Select by Wyndham Expands into Canada, Targets 20+ Hotels Across North America by Year-End",
-      "url": "https://www.hospitalitynet.org/news/4136154/dazzler-select-by-wyndham-expands-into-canada-targets-20-hotels-across-north-america-by-year-end",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 8,
-        "rules": [
-          "english_industry_change"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "hotels",
-              "expand"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "e7903728ada9d0e28c",
-      "title": "HSMAI Foundation Research Offers Insight Into the Future of Hospitality Talent as Industry Looks Ahead to 2027",
-      "url": "https://www.hospitalitynet.org/news/4136152/hsmai-foundation-research-offers-insight-into-the-future-of-hospitality-talent-as-industry-looks-ahead-to-2027",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4bb238ae22e3dd9892",
-      "title": "White Lodging & Host Hotels & Resorts Announce Joint Venture Investments in Two Charlotte Hotels",
-      "url": "https://www.hospitalitynet.org/news/4136151/white-lodging-host-hotels-resorts-announce-joint-venture-investments-in-two-charlotte-hotels",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 8,
-        "rules": [
-          "english_industry_change"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "hotels",
-              "investment"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "2ca65a290c17535cd8",
-      "title": "Automation doesn't kill hospitality, it kills mediocrity",
-      "url": "https://www.hospitalitynet.org/opinion/4136087/automation-doesnt-kill-hospitality-it-kills-mediocrity",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5d5bebda2efd747e1d",
-      "title": "Sarovar Hotels Commits to 40% Plant-Based Protein Mix",
-      "url": "https://www.hospitalitynet.org/news/4136150/sarovar-hotels-commits-to-40-plant-based-protein-mix",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
