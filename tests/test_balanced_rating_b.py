@@ -9,7 +9,7 @@ from src.macro import balanced_publication as publication
 class RatingBTest(unittest.TestCase):
     def test_node_research_regressions(self):
         root = Path(__file__).resolve().parents[1]
-        r = subprocess.run(['node', '--test', 'tests/balanced-rating-b.test.cjs'], cwd=root, capture_output=True, text=True, timeout=90)
+        r = subprocess.run(['node', '--test', 'tests/balanced-rating-b.test.cjs', 'tests/balanced-rating-b-continuous.test.cjs'], cwd=root, capture_output=True, text=True, timeout=90)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
     def test_existing_gate_rejects_research_dto(self):
