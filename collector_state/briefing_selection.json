@@ -1965,6 +1965,52 @@
           "published_at": "2026-12-21T21:54:14+09:00"
         }
       ]
+    },
+    {
+      "briefing_date": "2026-12-23",
+      "generated_at": "2026-12-23T11:38:57+09:00",
+      "mode": "live_rss",
+      "decisions": [
+        {
+          "article_id": "1953c22fc56188d88e",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "여행산업",
+          "new_category": true,
+          "age_hours": 14.0,
+          "published_at": "2026-12-22T21:38:59+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "2e048b633a37cd91c9",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-23T00:10:00+09:00"
+        },
+        {
+          "article_id": "d1510365fa1010ed58",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-23T00:05:00+09:00"
+        },
+        {
+          "article_id": "4da40ca05cf4061c11",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-22T20:57:46+09:00"
+        },
+        {
+          "article_id": "82932ea1c5569c0f85",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-22T18:25:00+09:00"
+        }
+      ]
     }
   ]
 }
