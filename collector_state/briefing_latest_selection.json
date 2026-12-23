@@ -1,21 +1,48 @@
 {
-  "generated_at": "2026-12-23T20:47:30+09:00",
+  "generated_at": "2026-12-24T04:15:57+09:00",
   "mode": "live_rss",
   "decisions": [
     {
-      "article_id": "1953c22fc56188d88e",
+      "article_id": "f9ef8bf82681e597d4",
       "decision": "selected",
       "tier": "korea_direct",
-      "category": "여행산업",
+      "category": "인바운드",
       "new_category": true,
-      "age_hours": 23.14,
-      "published_at": "2026-12-22T21:38:59+09:00",
+      "age_hours": 4.02,
+      "published_at": "2026-12-24T00:15:00+09:00",
       "basis": [
         "authorized_newsroom",
         "verified_timestamp_last24h",
         "korea_priority_then_category_diversity",
         "conservative_title_similarity"
       ]
+    },
+    {
+      "article_id": "adb084add1479dc605",
+      "decision": "selected",
+      "tier": "korea_direct",
+      "category": "항공·숙박",
+      "new_category": true,
+      "age_hours": 10.17,
+      "published_at": "2026-12-23T18:05:53+09:00",
+      "basis": [
+        "authorized_newsroom",
+        "verified_timestamp_last24h",
+        "korea_priority_then_category_diversity",
+        "conservative_title_similarity"
+      ]
+    },
+    {
+      "article_id": "322f26613a2c30bd4a",
+      "decision": "editorial_ineligible",
+      "tier": "reference",
+      "published_at": "2026-12-24T00:10:00+09:00"
+    },
+    {
+      "article_id": "1fae682a2bb74a4691",
+      "decision": "editorial_ineligible",
+      "tier": "reference",
+      "published_at": "2026-12-24T00:10:00+09:00"
     },
     {
       "article_id": "6c7e43c59a4c54347b",
@@ -28,24 +55,6 @@
       "decision": "editorial_ineligible",
       "tier": "reference",
       "published_at": "2026-12-23T15:50:43+09:00"
-    },
-    {
-      "article_id": "2e048b633a37cd91c9",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-23T00:10:00+09:00"
-    },
-    {
-      "article_id": "d1510365fa1010ed58",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-23T00:05:00+09:00"
-    },
-    {
-      "article_id": "4da40ca05cf4061c11",
-      "decision": "editorial_ineligible",
-      "tier": "reference",
-      "published_at": "2026-12-22T20:57:46+09:00"
     }
   ]
 }
