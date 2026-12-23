@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-23T19:19:37+09:00",
+  "checked_at": "2026-12-23T20:47:30+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -240,6 +240,42 @@
       "decision": "exclude"
     },
     {
+      "id": "c1454c681ab2a91d64",
+      "title": "카페 말고 여기! 예술과 함께 쉬어가는 '서울문화예술교육센터 용산'",
+      "url": "https://mediahub.seoul.go.kr/archives/2020412",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "5156cc0685d5d5815e",
+      "title": "세운상가에 이런 곳이? 전자박물관·부품도서관·북라운지 들러보세요",
+      "url": "https://mediahub.seoul.go.kr/archives/2020427",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "017c8e9f6560e0b14d",
       "title": "지하철 타고 연말 나들이! '한강플플'부터 '석촌호수 루미나리에'까지",
       "url": "https://mediahub.seoul.go.kr/archives/2020426",
@@ -272,6 +308,26 @@
         "signals": [],
         "impact_targets": [],
         "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f7eb74004a7c88b28f",
+      "title": "한파에도 걱정 없이! 시청 근처 도보 10분 '3색 실내 전시' 산책",
+      "url": "https://mediahub.seoul.go.kr/archives/2020410",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
       },
       "decision": "exclude"
     },
@@ -476,65 +532,9 @@
       "decision": "exclude"
     },
     {
-      "id": "0833f51d697f3a12a5",
-      "title": "'서울빛초롱축제' 가기 전 관람 팁 체크! 지하철역·입구 개방 여부까지",
-      "url": "https://mediahub.seoul.go.kr/archives/2020382",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
       "id": "dd0fd53cfcb3fd3314",
       "title": "서울시청 지하에서 만나는 크리스마스! 서울갤러리 산타마을 방문기",
       "url": "https://mediahub.seoul.go.kr/archives/2020359",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1acec0da2d84e6e2d5",
-      "title": "스케이트는 기본! 딸기랑 간식, 해치 굿즈까지…더 풍성해진 서울광장",
-      "url": "https://mediahub.seoul.go.kr/archives/2020413",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3093a760c8e25ccd96",
-      "title": "북한산 병풍 삼은 기와 물결! 은평한옥마을·박물관·둘레길 한 번에",
-      "url": "https://mediahub.seoul.go.kr/archives/2020418",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4132,6 +4132,107 @@
       "decision": "exclude"
     },
     {
+      "id": "68437165e687e39354",
+      "title": "Your Hotel is Unique - Just like Everyone Else's",
+      "url": "https://www.hospitalitynet.org/opinion/4136232/your-hotel-is-unique-just-like-everyone-elses",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f0f770a2a1f87df536",
+      "title": "Guests Often Arrive Already Upset. Most Front Desks Misread Why.",
+      "url": "https://www.hospitalitynet.org/opinion/4136229/guests-often-arrive-already-upset-most-front-desks-misread-why",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1648b3de12b735cc68",
+      "title": "The RM Couch Expert: Putting on speedos doesn't make you Michael Phelps",
+      "url": "https://www.hospitalitynet.org/opinion/4136228/the-rm-couch-expert-putting-on-speedos-doesnt-make-you-michael-phelps",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "edeada4b7e8217251c",
+      "title": "“Spiritless”: A New Chapter in the Art of Alcohol-Free Mixology",
+      "url": "https://www.hospitalitynet.org/news/4136227/spiritless-a-new-chapter-in-the-art-of-alcohol-free-mixology",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "6c7e43c59a4c54347b",
+      "title": "How hotel teams can build a winning direct booking strategy",
+      "url": "https://www.hospitalitynet.org/explainer/4136225/how-hotel-teams-can-build-a-winning-direct-booking-strategy",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "english_industry_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "hotel",
+              "strategy"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
       "id": "398f6d5c716e4c1373",
       "title": "Canary Technologies and Clock Announce Two-Way PMS Integration for Independent Hotels Across Europe",
       "url": "https://www.hospitalitynet.org/news/4136224/canary-technologies-and-clock-announce-two-way-pms-integration-for-independent-hotels-across-europe",
@@ -4258,45 +4359,9 @@
       "decision": "exclude"
     },
     {
-      "id": "56ae6390f72d58065c",
-      "title": "Leaving Well (And Why We're Terrible At It)",
-      "url": "https://www.hospitalitynet.org/opinion/4136203/leaving-well-and-why-were-terrible-at-it",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4cd2aa38b047c53ae1",
-      "title": "Colorado Springs Hotel Market Outlook: Per Diem Increase Sets the Stage for Rate Recovery in 2027",
-      "url": "https://www.hospitalitynet.org/report/4136201/colorado-springs-hotel-market-outlook-per-diem-increase-sets-the-stage-for-rate-recovery-in-2027",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "711d91371f5dff7c85",
-      "title": "\"I Hate To Lose.\" - Starwood Hotels CEO Raul Leal Returns To Not Done",
-      "url": "https://www.hospitalitynet.org/podcast/4136207/i-hate-to-lose-starwood-hotels-ceo-raul-leal-returns-to-not-done",
+      "id": "01630c43907623e895",
+      "title": "Influencers can fill your rooms. They can also break the promise your guests paid for.",
+      "url": "https://www.hospitalitynet.org/opinion/4136215/influencers-can-fill-your-rooms-they-can-also-break-the-promise-your-guests-paid-for",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4330,9 +4395,45 @@
       "decision": "exclude"
     },
     {
-      "id": "01630c43907623e895",
-      "title": "Influencers can fill your rooms. They can also break the promise your guests paid for.",
-      "url": "https://www.hospitalitynet.org/opinion/4136215/influencers-can-fill-your-rooms-they-can-also-break-the-promise-your-guests-paid-for",
+      "id": "711d91371f5dff7c85",
+      "title": "\"I Hate To Lose.\" - Starwood Hotels CEO Raul Leal Returns To Not Done",
+      "url": "https://www.hospitalitynet.org/podcast/4136207/i-hate-to-lose-starwood-hotels-ceo-raul-leal-returns-to-not-done",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "56ae6390f72d58065c",
+      "title": "Leaving Well (And Why We're Terrible At It)",
+      "url": "https://www.hospitalitynet.org/opinion/4136203/leaving-well-and-why-were-terrible-at-it",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "4cd2aa38b047c53ae1",
+      "title": "Colorado Springs Hotel Market Outlook: Per Diem Increase Sets the Stage for Rate Recovery in 2027",
+      "url": "https://www.hospitalitynet.org/report/4136201/colorado-springs-hotel-market-outlook-per-diem-increase-sets-the-stage-for-rate-recovery-in-2027",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4387,96 +4488,6 @@
       "id": "c6e98bed78e8a82042",
       "title": "Crafting a Five-Star Digital Guest Experience at Hotel Camiral",
       "url": "https://www.hospitalitynet.org/casestudy/4136000/crafting-a-five-star-digital-guest-experience-at-hotel-camiral",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "dcba4439c3c66ecef3",
-      "title": "Where 99% of Direct Bookings Would Come From, Chicago Leads US RevPAR in November, and the Hidden Cost of a Successful Year",
-      "url": "https://www.hospitalitynet.org/editorial/4136213/where-99-of-direct-bookings-would-come-from-chicago-leads-us-revpar-in-november-and-the-hidden-cost-of-a-successful-year",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3a5f05f5b9aa7d5dc2",
-      "title": "Gencom Acquires Sheraton Grand Chicago Riverwalk",
-      "url": "https://www.hospitalitynet.org/news/4136212/gencom-acquires-sheraton-grand-chicago-riverwalk",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3e3d4455e20408e8ca",
-      "title": "The arrival is a lens before it is a memory",
-      "url": "https://www.hospitalitynet.org/opinion/4136211/the-arrival-is-a-lens-before-it-is-a-memory",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "4e2a64fd05255cb81e",
-      "title": "Quore's Webinar Series Draws More Than 3,100 Registrations From Hoteliers in 23 Countries",
-      "url": "https://www.hospitalitynet.org/news/4136190/quores-webinar-series-draws-more-than-3100-registrations-from-hoteliers-in-23-countries",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "fd193ed7b13fbec420",
-      "title": "Will 2027 Be the Year Restaurants Let AI Take Action?",
-      "url": "https://www.hospitalitynet.org/opinion/4136188/will-2027-be-the-year-restaurants-let-ai-take-action",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
