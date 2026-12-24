@@ -2011,6 +2011,103 @@
           "published_at": "2026-12-22T18:25:00+09:00"
         }
       ]
+    },
+    {
+      "briefing_date": "2026-12-24",
+      "generated_at": "2026-12-24T15:45:48+09:00",
+      "mode": "live_rss",
+      "decisions": [
+        {
+          "article_id": "5ecaf4058a514b4210",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "문화·트렌드",
+          "new_category": true,
+          "age_hours": 2.0,
+          "published_at": "2026-12-24T13:45:35+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "f1af254061b21723e1",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "인바운드",
+          "new_category": true,
+          "age_hours": 4.33,
+          "published_at": "2026-12-24T11:26:01+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "adb084add1479dc605",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "항공·숙박",
+          "new_category": true,
+          "age_hours": 21.67,
+          "published_at": "2026-12-23T18:05:53+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "f9ef8bf82681e597d4",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "인바운드",
+          "new_category": false,
+          "age_hours": 15.51,
+          "published_at": "2026-12-24T00:15:00+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "710762b071d1e5b30b",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-24T08:03:02+09:00"
+        },
+        {
+          "article_id": "322f26613a2c30bd4a",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-24T00:10:00+09:00"
+        },
+        {
+          "article_id": "1fae682a2bb74a4691",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-24T00:10:00+09:00"
+        },
+        {
+          "article_id": "6c7e43c59a4c54347b",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-23T19:26:25+09:00"
+        },
+        {
+          "article_id": "3e3fcd717b2dd545dc",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-23T15:50:43+09:00"
+        }
+      ]
     }
   ]
 }

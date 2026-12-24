@@ -1,15 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T19:21:55.153761+09:00",
-  "status": "not_due",
+  "checked_at": "2026-12-24T15:48:30.689993+09:00",
+  "status": "ok",
   "sources": [
     {
       "id": "kto_monthly_statistics",
       "name": "한국관광공사 한국관광통계",
-      "status": "not_due",
+      "status": "ok",
       "reason": null,
-      "last_successful_check": "2026-12-23T17:03:07.428960+09:00",
-      "reference_period": "2026-10"
+      "last_successful_check": "2026-12-24T15:48:30.689993+09:00",
+      "reference_period": "2026-11",
+      "release_published_at": "2026-12-24T09:21:00+09:00",
+      "observations": 497,
+      "new_observations": 7,
+      "unchanged_observations": 490,
+      "value_corrections": 0,
+      "status_changes": 0
     },
     {
       "id": "ecos_general_travel",
@@ -90,31 +96,31 @@
       "collection_state": "disabled"
     }
   ],
-  "new_observations": 0,
-  "unchanged_observations": 0,
+  "new_observations": 7,
+  "unchanged_observations": 490,
   "value_corrections": 0,
   "status_changes": 0,
-  "successful_sources": 0,
-  "attempted_sources": 0,
+  "successful_sources": 1,
+  "attempted_sources": 1,
   "pending_sources": 8,
   "connected_indicators": 9,
   "connected_primary_indicators": 4,
-  "observation_count": 628,
+  "observation_count": 635,
   "indicators": [
     {
       "id": "kto_inbound",
       "connected": true,
       "first_period": "2021-01",
-      "latest_period": "2026-10",
-      "months": 70,
+      "latest_period": "2026-11",
+      "months": 71,
       "missing_periods": []
     },
     {
       "id": "kto_outbound",
       "connected": true,
       "first_period": "2021-01",
-      "latest_period": "2026-10",
-      "months": 70,
+      "latest_period": "2026-11",
+      "months": 71,
       "missing_periods": []
     },
     {
@@ -137,40 +143,40 @@
       "id": "kto_inbound_cn",
       "connected": true,
       "first_period": "2021-01",
-      "latest_period": "2026-10",
-      "months": 70,
+      "latest_period": "2026-11",
+      "months": 71,
       "missing_periods": []
     },
     {
       "id": "kto_inbound_jp",
       "connected": true,
       "first_period": "2021-01",
-      "latest_period": "2026-10",
-      "months": 70,
+      "latest_period": "2026-11",
+      "months": 71,
       "missing_periods": []
     },
     {
       "id": "kto_inbound_tw",
       "connected": true,
       "first_period": "2021-01",
-      "latest_period": "2026-10",
-      "months": 70,
+      "latest_period": "2026-11",
+      "months": 71,
       "missing_periods": []
     },
     {
       "id": "kto_inbound_us",
       "connected": true,
       "first_period": "2021-01",
-      "latest_period": "2026-10",
-      "months": 70,
+      "latest_period": "2026-11",
+      "months": 71,
       "missing_periods": []
     },
     {
       "id": "kto_inbound_vn",
       "connected": true,
       "first_period": "2021-01",
-      "latest_period": "2026-10",
-      "months": 70,
+      "latest_period": "2026-11",
+      "months": 71,
       "missing_periods": []
     },
     {
