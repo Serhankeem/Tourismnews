@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-24T19:41:06+09:00",
+  "checked_at": "2026-12-25T02:33:03+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -194,9 +194,9 @@
       "decision": "exclude"
     },
     {
-      "id": "af5aca24883383312a",
-      "title": "1,000원으로 즐기는 야간 스케이팅! '서울광장 스케이트장' 운영 시간은?",
-      "url": "https://mediahub.seoul.go.kr/archives/2020442",
+      "id": "62d51e2b91840f38c0",
+      "title": "222m 외벽에 리본이 풀렸다…한 해의 마지막은 '서울라이트DDP'와 함께",
+      "url": "https://mediahub.seoul.go.kr/archives/2020428",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -212,9 +212,9 @@
       "decision": "exclude"
     },
     {
-      "id": "62d51e2b91840f38c0",
-      "title": "222m 외벽에 리본이 풀렸다…한 해의 마지막은 '서울라이트DDP'와 함께",
-      "url": "https://mediahub.seoul.go.kr/archives/2020428",
+      "id": "af5aca24883383312a",
+      "title": "1,000원으로 즐기는 야간 스케이팅! '서울광장 스케이트장' 운영 시간은?",
+      "url": "https://mediahub.seoul.go.kr/archives/2020442",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -466,26 +466,6 @@
       "decision": "exclude"
     },
     {
-      "id": "7a4e97815ed65cf319",
-      "title": "하늘? 땅? 어디로 갈까? 둘다 가봐야지! 인사도시유적전시관 & 국립항공박물관",
-      "url": "https://mediahub.seoul.go.kr/archives/2020361",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
       "id": "b60b89a6a650aa90da",
       "title": "광화문에서 청계천까지 이어지는 환상의 빛, '서울윈터페스티벌' 야간 산책",
       "url": "https://mediahub.seoul.go.kr/archives/2020392",
@@ -518,6 +498,26 @@
         "signals": [],
         "impact_targets": [],
         "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "7a4e97815ed65cf319",
+      "title": "하늘? 땅? 어디로 갈까? 둘다 가봐야지! 인사도시유적전시관 & 국립항공박물관",
+      "url": "https://mediahub.seoul.go.kr/archives/2020361",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
       },
       "decision": "exclude"
     },
@@ -2224,70 +2224,6 @@
       "id": "684df3a19e91c00240",
       "title": "여행사부터 명동 상인까지, 서울관광 숨은 공신들",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500955",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9ad07d4690b060c83a",
-      "title": "에어텔 예약 28.4% 급증했다는 여행사, 어떤 상품 내놨나? [주간 여행산업 동향]",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500953",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "여행산업",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "여행사"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "33a27a9865df8f492e",
-      "title": "지방공항 노선 늘려도 슬롯·적자에 유지는 ‘불안’",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500946",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "daf3ccb98b72e51ce3",
-      "title": "K-콘텐츠 관광, 선구자의 외로움과 행정의 책임을 생각하며",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500934",
       "source_id": "traveltimes",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4175,6 +4111,24 @@
       "decision": "exclude"
     },
     {
+      "id": "6215404042b9ce6b61",
+      "title": "Which AI Is Best for Hotels in 2027? 27 Questions Owners and GMs Ask Before They Buy, Answered",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136244/which-ai-is-best-for-hotels-in-2027-27-questions-owners-and-gms-ask-before-they-buy-answered",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "b46e3046f4e17f9b45",
       "title": "Beyond the Glass",
       "url": "https://www.hospitalitynet.org/opinion/4136238/beyond-the-glass",
@@ -4229,9 +4183,9 @@
       "decision": "exclude"
     },
     {
-      "id": "5f30045d2c6d172903",
-      "title": "The Best AI Phone Answering for Boutique Hotels Under 30 Rooms in 2027: 7 Picks and 5 Pricing Traps",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136243/the-best-ai-phone-answering-for-boutique-hotels-under-30-rooms-in-2027-7-picks-and-5-pricing-traps",
+      "id": "fdec2ed128e82314bb",
+      "title": "The Best AI Phone Answering for Boutique Hotels in 2027: 7 Picks and 5 Costs to Check First",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136243/the-best-ai-phone-answering-for-boutique-hotels-in-2027-7-picks-and-5-costs-to-check-first",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4513,24 +4467,6 @@
       "id": "398f6d5c716e4c1373",
       "title": "Canary Technologies and Clock Announce Two-Way PMS Integration for Independent Hotels Across Europe",
       "url": "https://www.hospitalitynet.org/news/4136224/canary-technologies-and-clock-announce-two-way-pms-integration-for-independent-hotels-across-europe",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "bace17894ff42be3f5",
-      "title": "When the Breach Is at Your Provider: What Hotels Should Ask About Hospitality Cybersecurity",
-      "url": "https://www.hospitalitynet.org/opinion/4136222/when-the-breach-is-at-your-provider-what-hotels-should-ask-about-hospitality-cybersecurity",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
