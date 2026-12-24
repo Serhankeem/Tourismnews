@@ -133,6 +133,7 @@
   window.MarketSignalUI?.render(db,{failed,healthUnknown,integrity,failureReason:loadFailureReason});
   window.DataObservation?.render(db,health,failed||healthUnknown);
   window.MarketObservation?.render(db, sourceState);
+  window.dispatchEvent(new Event('macro-state'));
  }
  async function load(){
   if(loading)return;loading=true;
@@ -162,6 +163,6 @@
   finally{loading=false;render();}
  }
  el('macro-metric').addEventListener('change',e=>{metric=e.target.value;render();});el('macro-range').addEventListener('change',e=>{range=Number(e.target.value);renderCharts();});
- window.MacroMonitor={load,renderCharts,render,renderReadOnlyChart:(container,indicator,mode)=>chart(container,indicator,12,mode==='growth'),get database(){return db;},get health(){return health;}};
+ window.MacroMonitor={load,renderCharts,render,renderReadOnlyChart:(container,indicator,mode)=>chart(container,indicator,12,mode==='growth'),get verification(){return {failed,healthUnknown,verified:integrity?.verified===true};},get database(){return db;},get health(){return health;}};
  load();setInterval(load,300000);
 })();
