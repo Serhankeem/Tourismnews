@@ -51,3 +51,11 @@ node --test tests/relative-rating-contract.test.cjs
 5. 기존 Gate가 현재 원장·권리·입력/구현 해시를 다시 검사한 뒤 Seal·Feed·이력을 생성하고 기존 Pages가 검증한다. 오류 시 기존 공개 사이트를 보존한다.
 
 이 PR에서는 위 3~5단계를 수행하지 않는다. 롤백은 새 모델 Feed를 운영자가 승인된 기존 발행 경로로 철회한 뒤 이전 검증된 Pages 배포본을 복구하는 방식이다. 데이터 원장 강제 롤백이나 과거 점수의 현재 값 재사용은 하지 않는다. 새 Feed가 없는 코드 상태는 기존 v1.1을 유지한다.
+
+## 로컬 검증 결과
+
+- 전체 Python 899개 통과(추가한 dispatch 라우팅 검사까지 포함한 전용 12개도 별도 통과).
+- 전체 Node 단위·계약·엔진 155개 통과.
+- 31개월/124축 정확 산술 재계산과 기존 연구 core SHA 일치, 최근 12개월 투영 일치.
+- 실제 미승인 candidate는 `manual_main_dispatch_required`로 복원·서명 이전 차단.
+- 실제 원본/검수본과 스크린샷은 `/workspace/work/relative-rating-integration/`에만 보존하며 저장소에는 포함하지 않는다.
