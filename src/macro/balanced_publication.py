@@ -47,6 +47,9 @@ def _project(input,code,at):
 
 def validate_public(payload,code,at):
     """Revalidate rights and strict allowlist; this alone is NOT publication approval."""
+    if payload.get('schema_version')==3:
+        from .relative_publication import validate_public as validate_relative
+        return validate_relative(payload,code,at)
     script="const q=JSON.parse(require('fs').readFileSync(0,'utf8'));if(!require(q.code+'/site/balanced-weather-contract.js').valid(q.payload))process.exit(1);"
     try:subprocess.run(['node','-e',script],input=json.dumps({'code':str(Path(code).resolve()),'payload':payload}),text=True,capture_output=True,timeout=30,check=True)
     except Exception:raise gate.GateError('balanced_public_contract_invalid') from None
@@ -137,11 +140,14 @@ class Request:
         index['seal']=release.seal((index,archive))
         return dispatch.encoded({'index':index,'archive':archive})
 
+    def transport_allowed(self):
+        return gate.decode(self.raw).get('version')==2
+
     def apply(self,stage,code,at):
         from ..collector import write_atomic
         stage=Path(stage).resolve();code=Path(code).resolve()
         gate.require(stage!=code and code not in stage.parents and stage not in code.parents,'isolated_publication_stage_required')
-        gate.require(code==self.code.resolve() and gate.decode(self.raw)['version']==2,'balanced_transport_candidate_required')
+        gate.require(code==self.code.resolve() and self.transport_allowed(),'balanced_transport_candidate_required')
         old=_verified_history(stage)
         verify_update_health(stage)
         raw=self.prepare(at);envelope=gate.decode(raw);payload=envelope['archive']['content']
@@ -171,9 +177,12 @@ def verify_sealed(raw,code,at):
     import hmac
     try:
         d=gate.decode(raw)
+        if d.get('index',{}).get('kind')=='approved_international_relative_rating':
+            from .relative_publication import verify_sealed as verify_relative
+            return verify_relative(raw,code,at)
         gate.require(set(d)=={'index','archive'} and set(d['archive'])=={'content'},'balanced_envelope_invalid')
         i=d['index']
-        gate.require(set(i)=={'schema_version','kind','expires_at','seal'} and i['schema_version']==1 and i['kind']=='approved_balanced_weather','balanced_envelope_invalid')
+        gate.require(set(i)=={'schema_version','kind','expires_at','seal'} and i['schema_version']==1 and i['kind']=='approved_balanced_weather' and d['archive']['content'].get('schema_version') in (1,2),'balanced_envelope_invalid')
         gate.require(isinstance(i['seal'],str) and hmac.compare_digest(i['seal'],release.seal((i,d['archive']))),'balanced_signature_mismatch')
         gate.require(at<=gate.public_time(i['expires_at']),'balanced_release_expired')
         return validate_public(d['archive']['content'],code,at)
@@ -211,6 +220,9 @@ def review(input,markets):
 
 
 def input_fingerprint(input,payload):
+    if payload.get('schema_version')==3:
+        from .relative_publication import input_fingerprint as relative_fingerprint
+        return relative_fingerprint(input,payload)
     rows=[]
     for name,m in payload['markets'].items():
         if m['status'] not in ('observed','historical'):continue
@@ -241,6 +253,9 @@ def verify_update_health(stage):
 
 
 def snapshot_fingerprint(stage,code,payload):
+    if payload.get('schema_version')==3:
+        from .relative_publication import snapshot_fingerprint as relative_fingerprint
+        return relative_fingerprint(stage,code,payload)
     db=gate.engine.read(Path(stage)/'site/data/macro.json');rows=[]
     for name,m in payload['markets'].items():
         if m['status'] not in ('observed','historical'):continue
@@ -298,7 +313,7 @@ def verify_feed(root,code,at):
         history=_verified_history(root)
         if history is None:return None
         payload=verify_sealed((Path(root)/PUBLIC_FILE).read_bytes(),code,at)
-        gate.require(payload['schema_version']==2,'balanced_feed_contract_version_invalid')
+        gate.require(payload['schema_version'] in (2,3),'balanced_feed_contract_version_invalid')
         gate.require(snapshot_fingerprint(root,code,payload)==history['editions'][-1]['input_fingerprint'],'balanced_canonical_input_changed')
         return payload
     except gate.GateError:raise
