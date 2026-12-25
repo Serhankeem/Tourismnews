@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-25T19:52:48+09:00",
+  "checked_at": "2026-12-25T23:07:28+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -4073,6 +4073,42 @@
       "decision": "exclude"
     },
     {
+      "id": "adbf7a7a51c6b13de9",
+      "title": "Lifestyle hotels are so back",
+      "url": "https://www.hospitalitynet.org/opinion/4136028/lifestyle-hotels-are-so-back",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "424fd5d2e99cef75d9",
+      "title": "Your Best Employees Are Often Carrying Your Worst Processes",
+      "url": "https://www.hospitalitynet.org/opinion/4136057/your-best-employees-are-often-carrying-your-worst-processes",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "a124a1deda727313fb",
       "title": "The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch",
       "url": "https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch",
@@ -4395,53 +4431,6 @@
         "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
-    },
-    {
-      "id": "e5e90ce0e5402c2092",
-      "title": "The Best AI Guest Experience Platforms for Multi-Property Hotel Groups in 2027",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136241/the-best-ai-guest-experience-platforms-for-multi-property-hotel-groups-in-2027",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "6c7e43c59a4c54347b",
-      "title": "How hotel teams can build a winning direct booking strategy",
-      "url": "https://www.hospitalitynet.org/explainer/4136225/how-hotel-teams-can-build-a-winning-direct-booking-strategy",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 8,
-        "rules": [
-          "english_industry_change"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "hotel",
-              "strategy"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "공식 제목에 관광기업·항공·숙박 등 산업 대상과 운영 또는 재무 변화가 함께 명시되어 있습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
     }
   ]
 }
