@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-25T15:18:13+09:00",
+  "checked_at": "2026-12-25T17:07:14+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -4075,6 +4075,24 @@
       "decision": "exclude"
     },
     {
+      "id": "a124a1deda727313fb",
+      "title": "The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "6215404042b9ce6b61",
       "title": "Which AI Is Best for Hotels in 2027? 27 Questions Owners and GMs Ask Before They Buy, Answered",
       "url": "https://www.hospitalitynet.org/whitepaper/4136244/which-ai-is-best-for-hotels-in-2027-27-questions-owners-and-gms-ask-before-they-buy-answered",
@@ -4426,24 +4444,6 @@
         "evidence_status": "industry_subject_in_feed"
       },
       "decision": "publish"
-    },
-    {
-      "id": "398f6d5c716e4c1373",
-      "title": "Canary Technologies and Clock Announce Two-Way PMS Integration for Independent Hotels Across Europe",
-      "url": "https://www.hospitalitynet.org/news/4136224/canary-technologies-and-clock-announce-two-way-pms-integration-for-independent-hotels-across-europe",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
     }
   ]
 }
