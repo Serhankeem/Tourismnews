@@ -1,15 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T19:55:56.185103+09:00",
-  "status": "not_due",
+  "checked_at": "2026-12-26T15:15:50.275726+09:00",
+  "status": "ok",
   "sources": [
     {
       "id": "kto_monthly_statistics",
       "name": "한국관광공사 한국관광통계",
-      "status": "not_due",
+      "status": "ok",
       "reason": null,
-      "last_successful_check": "2026-12-25T15:20:39.534824+09:00",
-      "reference_period": "2026-11"
+      "last_successful_check": "2026-12-26T15:15:50.275726+09:00",
+      "reference_period": "2026-11",
+      "release_published_at": "2026-12-24T09:21:00+09:00",
+      "observations": 497,
+      "new_observations": 0,
+      "unchanged_observations": 497,
+      "value_corrections": 0,
+      "status_changes": 0
     },
     {
       "id": "ecos_general_travel",
@@ -91,11 +97,11 @@
     }
   ],
   "new_observations": 0,
-  "unchanged_observations": 0,
+  "unchanged_observations": 497,
   "value_corrections": 0,
   "status_changes": 0,
-  "successful_sources": 0,
-  "attempted_sources": 0,
+  "successful_sources": 1,
+  "attempted_sources": 1,
   "pending_sources": 8,
   "connected_indicators": 9,
   "connected_primary_indicators": 4,
