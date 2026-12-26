@@ -1,8 +1,198 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-26T19:19:38+09:00",
+  "checked_at": "2026-12-26T22:23:44+09:00",
   "scope": "successful_sources_this_run",
   "items": [
+    {
+      "id": "0f9404c4cae1121b71",
+      "title": "반디돌봄센터 찾은 강유정 장관, “예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것”",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22930",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "cffef6e65ca61fe52b",
+      "title": "‘암표 이제 그만!’ 문체부, ‘‘착!’한 운전 캠페인‘ 경찰청, 국민이 직접 4분기 정책 소통 혁신 사례로 선정",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22928",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9ef54c1bb56780427f",
+      "title": "강유정 장관, 젊은 서점인들과 지역서점 활성화 방안 모색",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22927",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "710762b071d1e5b30b",
+      "title": "올해 11월까지 외국인 관광객 2,115만 명 입국",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22926",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "인바운드",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "외국인관광객"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "2c2eec5b42424ba613",
+      "title": "강유정 장관, “국악계 이번에는 반드시 제대로 바꾸겠다고 약속”",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22925",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9290c014674aafbb86",
+      "title": "‘나만의 케이’를 찾는 여정, ‘2027 코리아그랜드세일’ 개막",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22924",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "eb31b2fed400ad8896",
+      "title": "창작 현장이 꼽은 문화기술 핵심 방향성, 문체부 연구개발 정책에 반영한다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22923",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2d7539ef0b705abaae",
+      "title": "옛 전남도청 운영조직 ‘국립5·18민주항쟁역사관’ 신설",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22922",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f34155046981f9b055",
+      "title": "운영자 검거·사이트 폐쇄에도 끊임없이 되살아나는 불법사이트, 끝까지 추적해 추가 검거",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22921",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "fd0b3589b75337c5a6",
+      "title": "’27년, 11개 시도의 23개 국제대회 개최 지원, 지역·관광 경제 도약 이끈다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22920",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
     {
       "id": "62d51e2b91840f38c0",
       "title": "222m 외벽에 리본이 풀렸다…한 해의 마지막은 '서울라이트DDP'와 함께",
@@ -3883,6 +4073,24 @@
       "decision": "exclude"
     },
     {
+      "id": "bc99edfbcaf1266891",
+      "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "adbf7a7a51c6b13de9",
       "title": "Lifestyle hotels are so back",
       "url": "https://www.hospitalitynet.org/opinion/4136028/lifestyle-hotels-are-so-back",
@@ -4210,24 +4418,6 @@
       "id": "f0f770a2a1f87df536",
       "title": "Guests Often Arrive Already Upset. Most Front Desks Misread Why.",
       "url": "https://www.hospitalitynet.org/opinion/4136229/guests-often-arrive-already-upset-most-front-desks-misread-why",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1648b3de12b735cc68",
-      "title": "The RM Couch Expert: Putting on speedos doesn't make you Michael Phelps",
-      "url": "https://www.hospitalitynet.org/opinion/4136228/the-rm-couch-expert-putting-on-speedos-doesnt-make-you-michael-phelps",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
