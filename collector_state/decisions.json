@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-26T22:23:44+09:00",
+  "checked_at": "2026-12-27T04:08:14+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -4073,9 +4073,9 @@
       "decision": "exclude"
     },
     {
-      "id": "bc99edfbcaf1266891",
-      "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
+      "id": "46045237548a2c720c",
+      "title": "How to Choose the Best AI Tools for Campgrounds and RV Parks in 2027: Missed Calls, Reservations and Guest Messages",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136248/how-to-choose-the-best-ai-tools-for-campgrounds-and-rv-parks-in-2027-missed-calls-reservations-and-guest-messages",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4083,10 +4083,12 @@
         "decision": "exclude",
         "category": null,
         "score": 0,
-        "rules": [],
+        "rules": [
+          "general_industry_howto_not_operating_news"
+        ],
         "signals": [],
         "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+        "reason": "일반적인 방법 안내 제목은 실제 산업 변화 뉴스로 간주하지 않습니다."
       },
       "decision": "exclude"
     },
@@ -4109,6 +4111,44 @@
       "decision": "exclude"
     },
     {
+      "id": "a124a1deda727313fb",
+      "title": "The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "e9fd0b06c74c3f3aec",
+      "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "general_industry_howto_not_operating_news"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "일반적인 방법 안내 제목은 실제 산업 변화 뉴스로 간주하지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "424fd5d2e99cef75d9",
       "title": "Your Best Employees Are Often Carrying Your Worst Processes",
       "url": "https://www.hospitalitynet.org/opinion/4136057/your-best-employees-are-often-carrying-your-worst-processes",
@@ -4127,9 +4167,9 @@
       "decision": "exclude"
     },
     {
-      "id": "a124a1deda727313fb",
-      "title": "The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch",
+      "id": "bc99edfbcaf1266891",
+      "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4382,42 +4422,6 @@
       "id": "5ed5d3abcd908c5176",
       "title": "Who Carries the Cost of AI-Powered Travel Discovery?",
       "url": "https://www.hospitalitynet.org/opinion/4136234/who-carries-the-cost-of-ai-powered-travel-discovery",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "6af260d5ecb15a3a94",
-      "title": "IHG Buys Homestay Platform Plum Guide, Influencers Test the Promise of Privacy, and Why Guests Reach the Front Desk Already Upset",
-      "url": "https://www.hospitalitynet.org/editorial/4136233/ihg-buys-homestay-platform-plum-guide-influencers-test-the-promise-of-privacy-and-why-guests-reach-the-front-desk-already-upset",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "f0f770a2a1f87df536",
-      "title": "Guests Often Arrive Already Upset. Most Front Desks Misread Why.",
-      "url": "https://www.hospitalitynet.org/opinion/4136229/guests-often-arrive-already-upset-most-front-desks-misread-why",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
