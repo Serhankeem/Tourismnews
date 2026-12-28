@@ -2126,6 +2126,67 @@
       "generated_at": "2026-12-27T15:03:13+09:00",
       "mode": "live_rss",
       "decisions": []
+    },
+    {
+      "briefing_date": "2026-12-28",
+      "generated_at": "2026-12-28T11:37:39+09:00",
+      "mode": "live_rss",
+      "decisions": [
+        {
+          "article_id": "f71e8e453cddab4abf",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "인바운드",
+          "new_category": true,
+          "age_hours": 11.38,
+          "published_at": "2026-12-28T00:15:00+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "adee30e163a9977c73",
+          "decision": "selected",
+          "tier": "korea_direct",
+          "category": "경제·시장",
+          "new_category": true,
+          "age_hours": 11.46,
+          "published_at": "2026-12-28T00:10:00+09:00",
+          "basis": [
+            "authorized_newsroom",
+            "verified_timestamp_last24h",
+            "korea_priority_then_category_diversity",
+            "conservative_title_similarity"
+          ]
+        },
+        {
+          "article_id": "f7cfe1bb805d840029",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-28T00:20:00+09:00"
+        },
+        {
+          "article_id": "f92371ea10b42ceb79",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-28T00:10:00+09:00"
+        },
+        {
+          "article_id": "9ecc788a4aeefac53b",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-27T20:57:02+09:00"
+        },
+        {
+          "article_id": "859d5eb9dd308e3633",
+          "decision": "editorial_ineligible",
+          "tier": "reference",
+          "published_at": "2026-12-27T20:56:58+09:00"
+        }
+      ]
     }
   ]
 }
