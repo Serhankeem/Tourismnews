@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-28T15:31:03+09:00",
+  "checked_at": "2026-12-28T15:48:03+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -3233,6 +3233,37 @@
       "decision": "exclude"
     },
     {
+      "id": "24ac297736d7dc00fb",
+      "title": "진에어, 12월 24일 인천~호찌민 주 7회 신규 취항… 15kg 무료 수하물 제공",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175998",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 8,
+        "rules": [
+          "named_company_operating_change"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "진에어",
+              "취항"
+            ]
+          }
+        ],
+        "impact_targets": [
+          "관광기업"
+        ],
+        "reason": "관광기업의 이름과 구체적인 운영·매출·노선 변화가 제목에 함께 명시되어 있습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
       "id": "4421c53d3cf2363be3",
       "title": "목포시, 개항 130주년의 시작 알리는 ‘2027 새해맞이 타종식’ 개최",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175996",
@@ -4104,24 +4135,6 @@
       "id": "d3eb8a699f22ecf500",
       "title": "한전KPS, 경상북도·영덕군과 풍력 전문인력 양성 업무협약 체결",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175592",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c86e1e6cd74e5be7d3",
-      "title": "농협, ‘2026 지역사회공헌 인정기관’에 범농협 16개 기관 선정",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175755",
       "source_id": "ttlnews",
       "relevance_evidence": {
         "rule_version": "0.2",
