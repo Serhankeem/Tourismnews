@@ -1,8 +1,198 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-28T04:11:03+09:00",
+  "checked_at": "2026-12-28T09:12:47+09:00",
   "scope": "successful_sources_this_run",
   "items": [
+    {
+      "id": "640df5b903df768688",
+      "title": "2027년 ‘인공지능’, ‘취향’, ‘관계’, ‘가족’, ‘건강’, ‘경제생활’, ‘케이-컬처’ 등 7대 사회문화 흐름 전망",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22932",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f984fc8e6bfcc7281e",
+      "title": "국민 문화예술 현장 경험 늘고, 취향과 경험 중심의 여가활동 확대",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22931",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "0f9404c4cae1121b71",
+      "title": "반디돌봄센터 찾은 강유정 장관, “예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것”",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22930",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "cffef6e65ca61fe52b",
+      "title": "‘암표 이제 그만!’ 문체부, ‘‘착!’한 운전 캠페인‘ 경찰청, 국민이 직접 4분기 정책 소통 혁신 사례로 선정",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22928",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9ef54c1bb56780427f",
+      "title": "강유정 장관, 젊은 서점인들과 지역서점 활성화 방안 모색",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22927",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "710762b071d1e5b30b",
+      "title": "올해 11월까지 외국인 관광객 2,115만 명 입국",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22926",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "인바운드",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "외국인관광객"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "2c2eec5b42424ba613",
+      "title": "강유정 장관, “국악계 이번에는 반드시 제대로 바꾸겠다고 약속”",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22925",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9290c014674aafbb86",
+      "title": "‘나만의 케이’를 찾는 여정, ‘2027 코리아그랜드세일’ 개막",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22924",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "eb31b2fed400ad8896",
+      "title": "창작 현장이 꼽은 문화기술 핵심 방향성, 문체부 연구개발 정책에 반영한다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22923",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2d7539ef0b705abaae",
+      "title": "옛 전남도청 운영조직 ‘국립5·18민주항쟁역사관’ 신설",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22922",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
     {
       "id": "af5aca24883383312a",
       "title": "1,000원으로 즐기는 야간 스케이팅! '서울광장 스케이트장' 운영 시간은?",
@@ -1553,6 +1743,244 @@
       "decision": "publish"
     },
     {
+      "id": "f7cfe1bb805d840029",
+      "title": "2027년 여행업계, 모객 경쟁에서 수익성·사업 확장 경쟁으로",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500973",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "여행산업",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "여행업"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "af932a448e36c1b711",
+      "title": "외형은 커지고 수익은 갈렸다…변화의 문턱에서 마무리한 2026년",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500975",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f71e8e453cddab4abf",
+      "title": "방한객 2,000만 넘고 메가캐리어 뜨고…새 판 짜는 여행산업",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500974",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "인바운드",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "방한객"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "a569cef08ba846c78f",
+      "title": "일본 공항시설사용료 잇따라 인상…내년 4월부터 나리타·간사이도 합류",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500996",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "adee30e163a9977c73",
+      "title": "방한 관광 소비 20조 원 육박, 관광객 증가율의 두 배 웃돌아",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500994",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "경제·시장",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "관광소비"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "3927b0295690d3fa53",
+      "title": "관광객 하루 58만 명 시대 온다, 서울관광 과제는?",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500993",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f92371ea10b42ceb79",
+      "title": "한중 무비자 연장에 여행업계 불확실성 완화",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500981",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "관광정책",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "무비자"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "81b7e265634bded7e1",
+      "title": "3,000만 명 해외여행 시대의 아이러니 [기자수첩]",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500978",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "981d5c4d22ec8cba7b",
+      "title": "한국 출발 항공권인데 왜 해외 OTA가 더 저렴할까…“유통 구조에 답 있다”",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500976",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "225ccc4b03113031b7",
+      "title": "청주-장자제, 탑승률 70%에서 89%로 상승",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500995",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "8817469d953fbf8927",
+      "title": "근로감독 강화, 기업이 사전에 점검해야 할 사항은",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500968",
+      "source_id": "traveltimes",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "ce510162e760b5567e",
       "title": "송미선 전 하나투어 대표, 웍스피어 신임 대표로",
       "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500997",
@@ -2807,6 +3235,442 @@
       "decision": "exclude"
     },
     {
+      "id": "1dc0c0391af3c9669d",
+      "title": "LG생활건강 비욘드·유시몰, 31일 올리브영서 ‘해리포터 콜라보 에디션’ 출시",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175885",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "3e9a06d1f580cb4245",
+      "title": "공연기획자 강지연, ‘선율의 항해’로 인천 140여 년의 역사를 음악에 담다",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175924",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "278e64d26837937f37",
+      "title": "삼성전자, 실외기 한 대로 냉방·바닥 난방·급탕 제공 ‘EHS 올인원’ 국내 출시",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175873",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f829d2236436a23190",
+      "title": "하나금융그룹, 발달장애인 일자리·자립 지원 ‘사랑하나 Gallery Cafe’ 오픈",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175822",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d9dc43f753b6bfd251",
+      "title": "경기도, 2027년 생활정책 7개 분야 개편…어린이집 20곳·청년기본소득 30개 시군",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175870",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "38f8abf7a2b173ba15",
+      "title": "KT&G, 성평등가족부 '가족친화기업' 인증 재획득… 생애주기 복지 주효",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175860",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "c64f7138c679fa908e",
+      "title": "현대백화점, 전 점포서 설 선물세트 예약 판매… 물량 25% 확대·최대 25% 할인",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175803",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "6c3b034d95045597c4",
+      "title": "서울특별시교육청, 2027년 1월 1일자 4급 이상 24명 승진·전보",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3173939",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "7687f02766c37b977a",
+      "title": "수협 노조 \"이전 비용·피해 어업인 전가 우려\"… 대정부 투쟁 예고",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175883",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "eafed84e7260889d77",
+      "title": "성동구, '2026년 국민행복민원실' 최우수기관 선정… 4회 연속 인증 달성",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175863",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "63822cff02039c168c",
+      "title": "SK하이닉스, 1c D램·12나노 베이스 다이 적용한 HBM4E 8단 양산 앞당겨",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175881",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "dfd9ce608a3f5a9848",
+      "title": "LG헬로비전 김지훈 CEO, 취임 한 달 맞아 '현장·AX·긍정' 3대 경영 약속 제시",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175674",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "931dbae875d3b665a5",
+      "title": "[인터뷰] 덕화푸드 장종수 대표, 명란에 담긴 역사를 지속가능한 바다와 인권으로 잇다",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175798",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "3a3ee3c38d05cf6ffe",
+      "title": "\"공부의 목적은 선한 영향력\"… 한국사회공헌협회, 교육나눔콘서트 '인생을 서술하라' 개최",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175738",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9179cf6246f3186a8c",
+      "title": "청소년이 차린 밥상, 지역에 996명 나눔… 쌍문동청소년문화의집 '월간 청소년 식당' 마무리",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175739",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "78755e127f605e47f7",
+      "title": "우리금융그룹, 우리금융지주·우리은행 임원 및 소속장 인사",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175845",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ac1c44a0e3a366cc21",
+      "title": "코웨이 블루휠스, 평내중 3학년 180여 명에 휠체어농구 체험교실 진행",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175685",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2ae8b526691a895202",
+      "title": "키움증권, 부장·차장 승진 인사…부장 28명·차장 32명",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175799",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "48556ffe88a8747afa",
+      "title": "KB라이프, 2027년 경영진 인사…신규 선임·승진·전적 6명 발령",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175819",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "e7f6b29ba1c3778c00",
+      "title": "KB국민카드, 2027년 1월 1일자 경영진 인사…신규 상무 6명 선임",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175837",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "aed378a9a899fc8921",
+      "title": "농협중앙회, 농촌지역 농축협에 도농상생기금 5099억원 지원",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175753",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "95191e1c37c2fbb4b6",
+      "title": "부영그룹 무주덕유산리조트, 25일 산타 이벤트·밤 10시 불꽃놀이 개최",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175571",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "d2f3b4d8598675574c",
+      "title": "'임팩트온' 205곳 지원, 32곳이 엠블럼 받았다… 수여 기업 기준 경쟁률 6.4대 1",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175735",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9a26a4e4a4da2fe522",
+      "title": "KB손해보험, 2027년 1월 1일자 임원인사…전무 승진 3명·신규 임원 10명",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175794",
+      "source_id": "ttlnews",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "d3eb8a699f22ecf500",
       "title": "한전KPS, 경상북도·영덕군과 풍력 전문인력 양성 업무협약 체결",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175592",
@@ -3279,442 +4143,6 @@
         "signals": [],
         "impact_targets": [],
         "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "8199415609247c8db4",
-      "title": "교원투어 여행이지, 울란바토르 국제마라톤 참가권 포함 런트립 상품 선봬",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175528",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "5634da65602b923e3c",
-      "title": "동아에스티, 일라이 릴리 AI 신약개발 플랫폼 Lilly TuneLab 참여",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175636",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "85329efa36cca39da6",
-      "title": "넷마블, ‘어설트 모드’ 멜리오다스 대규모 업데이트 앞두고 브랜드 사이트 오픈",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175476",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "7aa567a84f3aa6a3ef",
-      "title": "신한은행, 장나라와 연말 유기동물 사랑 나눔 행사…수익금·모금액 전달",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175556",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "236398ed3a1f655970",
-      "title": "한전, 위기관리 매뉴얼 우수사례 경진대회서 행정안전부 장관상 수상",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175667",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "599817501077955c8d",
-      "title": "한미그룹, 한미사이언스·한미약품 지역사회공헌 인정제 최고등급 획득",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175601",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e010559c373188be80",
-      "title": "NH농협은행, 소상공인 경영컨설팅 성과 인정받아 금융감독원장상 수상",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175678",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "df4bdd26a21bb4a16c",
-      "title": "라면 한 봉지부터 기업 후원까지…광산구에 이어지는 연말 나눔",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175731",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "0817a9c55eeef3a157",
-      "title": "한국관광공사, 외래객 지역 방문 비중 2029년까지 5:5로 개선 추진",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175655",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "71dc1b08fdddacf490",
-      "title": "SK증권, 노후 IT 자산 840대 기증…경기도 사회복지기관에 무상 보급",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175726",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "050e0fd4d0f6a4c7bd",
-      "title": "대우건설, 보령시·한국수소연료전지산업협회와 신재생에너지 육성 협약",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175493",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "91e665a82ec3219ee4",
-      "title": "과학고·KAIST 출신 치과의사 부부 “선행보다는 심화”…교육나눔콘서트서 강연",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175666",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "edd40f3351445953ac",
-      "title": "영주시, 하반기 4급 이하 승진 인사…정교완 4급 승진",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175706",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "fe5dc8de4ac6310a5f",
-      "title": "DL이앤씨, 플랜트사업본부 조직개편 마무리…신임 임원·팀장과 정상화 간담회",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175670",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "3d5cf9c36c99ac8a8a",
-      "title": "한화 건설부문, 서울형 친환경 공사장 유공자 포상서 서울시장 표창 3건 수상",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175509",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1c288eee2c72493e72",
-      "title": "KB국민카드, 한부모가정에 식료품·생활용품 담은 상생키트 전달",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175590",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "8d953977e257100676",
-      "title": "한국농어촌공사 무진장지사, 6개 현장 환경관리비 의혹에 '준공·향후 개선' 회신 논란",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175516",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "8ccad4686d896dd1ae",
-      "title": "해남군, 축산기자재 종합물류센터 준공, 축산농가 경영부담 줄인다",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175662",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a71d5cf039ce03dfa5",
-      "title": "LG 누적 이웃사랑성금 2600억원 넘어…전자·디스플레이·이노텍 등 임직원 동참",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3174589",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "b20374f18972af62a2",
-      "title": "매출 85억원서 3000억원으로…LS에코에너지 베트남 법인, AI 데이터센터·희토류로 제2 도약",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175022",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2a9396ac8fc02ba9bd",
-      "title": "안양 경부선 철도 지하화, 국가 종합계획 신규 사업(조건부) 반영 최종 고시",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175656",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "cross_sentence_unproven"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "67e96ae065f3b9e9e9",
-      "title": "의왕시, 2027년 출생아부터 출산장려금 대폭 상향",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175657",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a3384ee4fa109ba606",
-      "title": "오산시, 2027년 상반기 공공일자리 123명 모집",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175658",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9e4e54aa40e72f482c",
-      "title": "IBK기업은행, 유일광 전무이사 포용금융 최고책임자 지정…실행력 강화",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175607",
-      "source_id": "ttlnews",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     },
