@@ -14,7 +14,7 @@ function clear(reason='not_published'){
 }
 function refresh(now=new Date()){
  if(!envelope)return;
- try{const relative=envelope.archive?.content?.schema_version===3,p=relative?Relative.read(envelope,now):read(envelope,now),a=areas();if(relative&&!Relative.sourceReady(window.MacroMonitor?.database,window.MacroMonitor?.verification,p,window.MacroMonitor?.health)){result=null;state='withheld';a.oldHome.hidden=true;a.oldDetail.hidden=true;for(const root of [a.home,a.detail]){root.hidden=false;root.replaceChildren();const message=document.createElement('p');message.setAttribute('role','status');message.textContent='공식 입력 확인 실패 · Rating 및 관련 수치 표시 유보';root.append(message);}return;}result=p;state='approved_feed';lastMonth=p.presentation_month;a.oldHome.hidden=true;a.oldDetail.hidden=true;a.home.hidden=false;a.detail.hidden=false;const draw=relative?Relative.render:render;draw(a.home,p,{compact:true});draw(a.detail,p);}catch{clear('withheld');}
+ try{const relative=[3,4].includes(envelope.archive?.content?.schema_version),p=relative?Relative.read(envelope,now):read(envelope,now),a=areas();if(relative&&!Relative.sourceReady(window.MacroMonitor?.database,window.MacroMonitor?.verification,p,window.MacroMonitor?.health)){result=null;state='withheld';a.oldHome.hidden=true;a.oldDetail.hidden=true;for(const root of [a.home,a.detail]){root.hidden=false;root.replaceChildren();const message=document.createElement('p');message.setAttribute('role','status');message.textContent='공식 입력 확인 실패 · Rating 및 관련 수치 표시 유보';root.append(message);}return;}result=p;state='approved_feed';lastMonth=p.presentation_month;a.oldHome.hidden=true;a.oldDetail.hidden=true;a.home.hidden=false;a.detail.hidden=false;const draw=relative?Relative.render:render;draw(a.home,p,{compact:true});draw(a.detail,p);}catch{clear('withheld');}
 }
 async function load(now=new Date()){
  const pin=document.querySelector('meta[name="balanced-feed-sha256"]')?.content||'';
@@ -25,7 +25,7 @@ async function load(now=new Date()){
   const bytes=await response.arrayBuffer(),sha=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(b=>b.toString(16).padStart(2,'0')).join('');
   if(sha!==pin)throw Error('balanced_bytes_changed');
   const parsed=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
-  if(![2,3].includes(parsed?.archive?.content?.schema_version))throw Error('balanced_feed_version_invalid');
+  if(![2,3,4].includes(parsed?.archive?.content?.schema_version))throw Error('balanced_feed_version_invalid');
   envelope=parsed;refresh(now);
  }catch{clear('withheld');}
 }
