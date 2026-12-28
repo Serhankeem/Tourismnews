@@ -1,0 +1,8 @@
+/* Loopback-only unapproved editorial overlay; no Feed, Seal or public writes. */
+'use strict';const fs=require('fs'),path=require('path'),http=require('http'),base=require('../relative_rating_preview/server.cjs'),S=require('../../src/balanced_weather/store.cjs'),Q=require('./check.cjs');
+function create(input,result,draftFile){
+ const file=fs.realpathSync(draftFile);S.privateRoot(path.dirname(file));const p=JSON.parse(fs.readFileSync(path.join(result,'research.json'))).content;
+ const draft=()=>Q.validate(JSON.parse(fs.readFileSync(file)),p);draft();const parent=base.create(input,result);
+ return http.createServer((req,res)=>{const routes={'/private/view.js':['view.js','text/javascript'],'/private/editorial-render.js':['render.js','text/javascript'],'/private/editorial.json':[null,'application/json']},route=routes[req.url];if(!route)return parent.emit('request',req,res);if(req.method!=='GET'||req.headers.host!==`127.0.0.1:${req.socket.localPort}`){res.writeHead(403);return res.end();}res.setHeader('Cache-Control','no-store');res.setHeader('X-Robots-Tag','noindex,nofollow');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Cross-Origin-Resource-Policy','same-origin');try{res.setHeader('Content-Type',route[1]+'; charset=utf-8');res.end(route[0]?fs.readFileSync(path.join(__dirname,route[0])):JSON.stringify(draft()));}catch{res.writeHead(422);res.end('editorial_review_unavailable');}});
+}
+if(require.main===module)create(...process.argv.slice(2,5)).listen(Number(process.argv[5]||8799),'127.0.0.1',()=>console.log('Private editorial review ready on loopback. No approval or publication.'));module.exports={create};
