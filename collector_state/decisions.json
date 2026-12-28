@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-28T20:48:59+09:00",
+  "checked_at": "2026-12-29T04:19:21+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -338,24 +338,6 @@
       "decision": "exclude"
     },
     {
-      "id": "62d51e2b91840f38c0",
-      "title": "222m 외벽에 리본이 풀렸다…한 해의 마지막은 '서울라이트DDP'와 함께",
-      "url": "https://mediahub.seoul.go.kr/archives/2020428",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
       "id": "e5d44bd47104d7b939",
       "title": "산타·캔디를 찾아라! 뚝섬 '한강플플'에서 만나는 달콤한 크리스마스",
       "url": "https://mediahub.seoul.go.kr/archives/2020415",
@@ -377,6 +359,24 @@
       "id": "af5aca24883383312a",
       "title": "1,000원으로 즐기는 야간 스케이팅! '서울광장 스케이트장' 운영 시간은?",
       "url": "https://mediahub.seoul.go.kr/archives/2020442",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "62d51e2b91840f38c0",
+      "title": "222m 외벽에 리본이 풀렸다…한 해의 마지막은 '서울라이트DDP'와 함께",
+      "url": "https://mediahub.seoul.go.kr/archives/2020428",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -2191,38 +2191,10 @@
       "decision": "exclude"
     },
     {
-      "id": "d8e9854098f6ebfa5f",
-      "title": "“공고 전에 채용한 직원도 지원받나요” 2027 KATA 인바운드 지원사업 미리보기",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500962",
-      "source_id": "traveltimes",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "인바운드",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "인바운드"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "dba8d744e07e003d37",
-      "title": "서울 밖에서 더 가파른 성장세…데이터로 본 방한 외국인 여행객 변화상",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500971",
-      "source_id": "traveltimes",
+      "id": "dc5d6ff2fbeba6173d",
+      "title": "[송년특집-①] 2026 여행산업을 기록하다",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73165",
+      "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -2237,10 +2209,194 @@
       "decision": "exclude"
     },
     {
-      "id": "cd74a621915bdd2156",
-      "title": "일정표만 넣으면 1분 만에 팀 전용 예약 사이트 완성",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500965",
-      "source_id": "traveltimes",
+      "id": "1db5e418912664754a",
+      "title": "투어비스, 2027년 상반기 해외여행 예약",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73164",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f76766bcd31e59d80c",
+      "title": "스타드림, 싱가포르 모항 시즌 운항 확대",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73163",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "97c9dc87704fbe4d49",
+      "title": "국제선 지속가능항공유 의무화 세부 방안 확정",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73162",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "항공·숙박",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "국제선"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "aedb84a97898c3eac1",
+      "title": "에어프레미아, 스마트폰 시대에도 IFE 경쟁력 강화",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73161",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "51b151783a64084817",
+      "title": "진에어, 올해 최다 탑승 고객 88회 이용",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73160",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "180ec0b05c754d63cc",
+      "title": "스포츠·웰니스로 즐기는 2027년 '브리즈번'",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73158",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "30f3c9f11a3dd86c34",
+      "title": "트립닷컴이 제안하는 합리적 연말연시 여행",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73159",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9b5d44cb84001a89ee",
+      "title": "롯데관광, 유럽 GRAND 페스타 진행",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73156",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "c447d91490ab919187",
+      "title": "마을·게임·AI로 살펴본 지역관광의 미래",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73155",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "문화·트렌드",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "지역관광"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "a71c355f6d651a60a7",
+      "title": "이스타항공, 장애인 고용·운항 안전 강화 공로 수상",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73157",
+      "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -2987,237 +3143,6 @@
       "id": "b2780e85238ef855e6",
       "title": "에어프레미아, 국제항공안전평가 재인증",
       "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73113",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "bdd6703ffb92aaa4cd",
-      "title": "모두투어, “사업 체질 개선 하겠다”",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73111",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "eed982fd37ed1d71f9",
-      "title": "일본 여행간 한국인 1천 만 명 돌파",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73095",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "335827375133939d02",
-      "title": "1월 국제선 유류할증료 전 구간 인하",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73109",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "국제선"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "cfe877e302100a863f",
-      "title": "中 아웃바운드 시장 개방···설문조사 진행",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73108",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "94e0f5eb76864620b4",
-      "title": "트리니티항공, 부산~하네다 매일 운항",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73107",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "7c7a4daead160563d0",
-      "title": "양양공항, 3년 7개월 만에 국제선 정기편 재개",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73106",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "국제선"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "d266f37e0f2205089d",
-      "title": "하나투어, ‘2026 올해의 상품’ 선정",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73105",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "96b0df8e5c7244832f",
-      "title": "인천공항, 2027년 여객 8000만 시대 열린다",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73104",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "cbf68bcd8901863f3f",
-      "title": "홍콩익스프레스, 연간 탑승객 800만 명 돌파",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73103",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9e795ac718f403b50d",
-      "title": "방한 외국인 야간관광 수요 증가",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73102",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "인바운드",
-        "score": 7,
-        "rules": [
-          "inbound_arrival_record"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "방한외국인",
-              "증가"
-            ]
-          }
-        ],
-        "impact_targets": [
-          "관광기업"
-        ],
-        "reason": "제목에 관광산업의 수요·공급·사업·정책 변화가 함께 명시되어 있습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "a92443ef6e0f7ee930",
-      "title": "롯데관광, 알래스카 크루즈 패키지 출시",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73101",
       "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4162,6 +4087,60 @@
       "decision": "exclude"
     },
     {
+      "id": "86d42b16de05aca525",
+      "title": "AI Brings Modern Guest Communication to a Historic Resort",
+      "url": "https://www.hospitalitynet.org/casestudy/4136003/ai-brings-modern-guest-communication-to-a-historic-resort",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "62da397c25c804707e",
+      "title": "2027, the year of meaningful friction",
+      "url": "https://www.hospitalitynet.org/opinion/4136029/2027-the-year-of-meaningful-friction",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "13f7f85471c3085c19",
+      "title": "“You Don’t Have to Love It, Just Don’t Hate It”: Martin Soler Explains Hotel Branding to the Aliens",
+      "url": "https://www.hospitalitynet.org/podcast/4136251/you-dont-have-to-love-it-just-dont-hate-it-martin-soler-explains-hotel-branding-to-the-aliens",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "c32c72bffc2d916d1d",
       "title": "Hotel pricing software: what small hotels should look for",
       "url": "https://www.hospitalitynet.org/explainer/4136226/hotel-pricing-software-what-small-hotels-should-look-for",
@@ -4457,60 +4436,6 @@
       "id": "afb46d9314049b006f",
       "title": "A hotel collection that changes from one floor to another",
       "url": "https://www.hospitalitynet.org/opinion/4136220/a-hotel-collection-that-changes-from-one-floor-to-another",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "fdec2ed128e82314bb",
-      "title": "The Best AI Phone Answering for Boutique Hotels in 2027: 7 Picks and 5 Costs to Check First",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136243/the-best-ai-phone-answering-for-boutique-hotels-in-2027-7-picks-and-5-costs-to-check-first",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "edeada4b7e8217251c",
-      "title": "“Spiritless”: A New Chapter in the Art of Alcohol-Free Mixology",
-      "url": "https://www.hospitalitynet.org/news/4136227/spiritless-a-new-chapter-in-the-art-of-alcohol-free-mixology",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "68437165e687e39354",
-      "title": "Your Hotel is Unique - Just Like Everyone Else's",
-      "url": "https://www.hospitalitynet.org/opinion/4136232/your-hotel-is-unique-just-like-everyone-elses",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
