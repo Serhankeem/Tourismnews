@@ -1,5 +1,7 @@
 import {el} from './monthly-market-weather-view.js';
+import './monthly-editorial-contract.js';
 import './relative-rating-contract.js';
+import * as Editorial from './monthly-editorial-reader.js';
 /* Shape/time/source display checks, never Dispatch or HMAC authentication. */
 const K=globalThis.RelativeRatingContract;export const valid=K.valid;
 export function view(payload,now=new Date()){
@@ -35,6 +37,7 @@ function chart(p){
  const table=el('table',{},el('caption',{},p.series[0].period+'~'+p.period+' 월별 Rating'));for(const v of p.series)table.append(el('tr',{},el('th',{scope:'row'},v.period),el('td',{},v.rating)));wrap.append(el('details',{},el('summary',{},'월별 수치 보기'),el('div',{class:'relative-table-wrap',tabindex:'0','aria-label':'월별 Rating 수치표'},table)));return wrap;
 }
 function report(p){
+ if(p.schema_version===4)return Editorial.render(p);
  const a=el('article',{class:'relative-report',tabindex:'-1','data-relative-report':''},el('h3',{},p.report.title),el('p',{},p.report.summary),el('p',{},'표시 점수 기준 전월 변화 '+(p.report.change===null?'비교 자료 부족':p.report.change+'점')),el('p',{},'Inbound 상대 강도 '+p.report.inbound_strength+' · Outbound '+p.report.outbound_strength));
  for(const x of p.report.evidence)a.append(el('p',{},x));
  for(const x of p.axes)a.append(el('section',{'data-relative-axis':x.id},el('h4',{},x.label),el('p',{},new Intl.NumberFormat('ko-KR').format(Number(x.value))+' '+x.unit+' · YoY '+(Number(x.yoy)>0?'+':'')+Number(x.yoy).toFixed(2)+'% · 기준 '+x.period),el('p',{},'상대점수 '+x.relative_score+' · 합성 기여 '+Number(x.contribution).toFixed(2)+'점 (25%)'),el('details',{},el('summary',{},'정의·평활값·통계 상태'),el('p',{},x.definition+' · 3개월 평균 YoY '+Number(x.smoothed_yoy).toFixed(2)+'% · '+(x.finality==='not_stated'?'잠정·확정 미확인':x.finality)+' · '+x.revision)),el('a',{href:x.source.url,target:'_blank',rel:'noopener noreferrer'},x.source.provider+' 공식 출처')));
