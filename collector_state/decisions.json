@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-29T21:51:00+09:00",
+  "checked_at": "2026-12-30T06:29:51+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -2103,10 +2103,10 @@
       "decision": "exclude"
     },
     {
-      "id": "e91108d891d549cc66",
-      "title": "“기존 중국 여행사 인수하면 2년 단축되나” 한중 FTA 타결에 쏟아진 질문들",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500960",
-      "source_id": "traveltimes",
+      "id": "2133178cb0e465bb82",
+      "title": "[송년특집-②] 데이터로 읽는 여행시장의 변화",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73178",
+      "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -2121,66 +2121,190 @@
       "decision": "exclude"
     },
     {
-      "id": "2e048b633a37cd91c9",
-      "title": "또 뚫렸다…올 하반기 여행업계 보안 사고 잇따라",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500980",
-      "source_id": "traveltimes",
+      "id": "709e5c2677edb0c59b",
+      "title": "부킹닷컴, 새로운 흐름 이끌 9대 트렌드 발표",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73177",
+      "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "여행산업",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "여행업"
-            ]
-          }
-        ],
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
         "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
-      "decision": "publish"
+      "decision": "exclude"
     },
     {
-      "id": "d1510365fa1010ed58",
-      "title": "지방 하늘길이 열려야 지역 관광과 경제가 살아난다",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500970",
-      "source_id": "traveltimes",
+      "id": "f0fad302603ef2dad1",
+      "title": "요모, 누적 거래액 40억 원 돌파",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73175",
+      "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "문화·트렌드",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "지역관광"
-            ]
-          }
-        ],
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
         "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
-      "decision": "publish"
+      "decision": "exclude"
     },
     {
-      "id": "44d456bfd0074baabf",
-      "title": "송년회에서 인솔자 노하우 대방출…‘현장 경쟁력 강화’",
-      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500969",
-      "source_id": "traveltimes",
+      "id": "2f15f3b9217267fe48",
+      "title": "크리에이트립, 비수도권 상품 예약 건수 77% 증가",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73174",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "01092287afc281b7df",
+      "title": "서울국제트래블마트, 6월 확정",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73173",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "7630e80e8abd29d163",
+      "title": "하나투어, 프로 동반 골프 기획전 오픈",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73172",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "aaaeb66dc0fbef7e62",
+      "title": "국립공원 그 너머···‘유타’",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73171",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "a44e77c7b45d0c1ef3",
+      "title": "'서울관광재단·120다산콜재단' 협력 대폭 강화",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73170",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "cb0dfd54a6028dd827",
+      "title": "부산, 야간관광 4년의 결실",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73169",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "9d669b8e57ade47ddf",
+      "title": "호시노 리조트 리조나레 괌, 비치 클럽 탄생",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73168",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "8967308ed20c2b33c6",
+      "title": "세계가 ‘저장’한 제주",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73167",
+      "source_id": "traveldaily",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "ebc10f43b4acd016ca",
+      "title": "[여행단신] 서울관광재단·노랑풍선·킨녹·트리니티",
+      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73166",
+      "source_id": "traveldaily",
       "relevance_evidence": {
         "rule_version": "0.2",
         "label": "Irrelevant",
@@ -3788,6 +3912,80 @@
       "decision": "exclude"
     },
     {
+      "id": "f417037660ed9a7a14",
+      "title": "How to Choose the Best AI Guest Messaging Software for Hotels in 2027",
+      "url": "https://www.hospitalitynet.org/whitepaper/4136256/how-to-choose-the-best-ai-guest-messaging-software-for-hotels-in-2027",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "general_industry_howto_not_operating_news"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "일반적인 방법 안내 제목은 실제 산업 변화 뉴스로 간주하지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2d42029c63704d05ed",
+      "title": "How Dream Inn Santa Cruz Drives Revenue and Keeps Guests Informed With Digital Compendium",
+      "url": "https://www.hospitalitynet.org/casestudy/4136004/how-dream-inn-santa-cruz-drives-revenue-and-keeps-guests-informed-with-digital-compendium",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2654298a2584a16eaf",
+      "title": "The Next Test for Hotel AI Is Delivering on Its Promise",
+      "url": "https://www.hospitalitynet.org/opinion/4136189/the-next-test-for-hotel-ai-is-delivering-on-its-promise",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "6ce02512dc00c77837",
+      "title": "How Gaiarooms went from one pilot to more than 80 properties on Pricepoint",
+      "url": "https://www.hospitalitynet.org/casestudy/4136255/how-gaiarooms-went-from-one-pilot-to-more-than-80-properties-on-pricepoint",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "9ebe2db6ff85cf7cbd",
       "title": "The Hotel Industry Does Not Need Another AI Revolution. It Needs a Revolution in Thinking.",
       "url": "https://www.hospitalitynet.org/opinion/4136254/the-hotel-industry-does-not-need-another-ai-revolution-it-needs-a-revolution-in-thinking",
@@ -4072,82 +4270,6 @@
         "signals": [],
         "impact_targets": [],
         "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "46045237548a2c720c",
-      "title": "How to Choose the Best AI Tools for Campgrounds and RV Parks in 2027: Missed Calls, Reservations and Guest Messages",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136248/how-to-choose-the-best-ai-tools-for-campgrounds-and-rv-parks-in-2027-missed-calls-reservations-and-guest-messages",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "general_industry_howto_not_operating_news"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "일반적인 방법 안내 제목은 실제 산업 변화 뉴스로 간주하지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "adbf7a7a51c6b13de9",
-      "title": "Lifestyle hotels are so back",
-      "url": "https://www.hospitalitynet.org/opinion/4136028/lifestyle-hotels-are-so-back",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "a124a1deda727313fb",
-      "title": "The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e9fd0b06c74c3f3aec",
-      "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [
-          "general_industry_howto_not_operating_news"
-        ],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "일반적인 방법 안내 제목은 실제 산업 변화 뉴스로 간주하지 않습니다."
       },
       "decision": "exclude"
     }
