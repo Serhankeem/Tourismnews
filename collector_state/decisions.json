@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-29T20:15:47+09:00",
+  "checked_at": "2026-12-29T21:51:00+09:00",
   "scope": "successful_sources_this_run",
   "items": [
     {
@@ -2882,286 +2882,6 @@
       "decision": "publish"
     },
     {
-      "id": "4a969da7c5495e8e8b",
-      "title": "호텔스컴바인, 2027 여행 트렌드 ‘F.L.O.W’ 발표",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73128",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "c98e33a3edff064dcb",
-      "title": "글로벌 캠페인마다 늘어난 한국행 예약",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73127",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9835cfe296e7cb2d04",
-      "title": "부산, 겨울 비수기 앞두고 신중 전망",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73126",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "05413eeb8c8f618efe",
-      "title": "홍콩, ‘아시아 50 베스트 레스토랑’ 2년 연속 개최",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73125",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "2960fd1cb6450c1ef5",
-      "title": "한국관광공사·KOTRA, 해외 조직망 감사 협력",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73124",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1953c22fc56188d88e",
-      "title": "부산관광기업 116개 사 맞춤형 컨설팅 지원",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73123",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "여행산업",
-        "score": 6,
-        "rules": [
-          "explicit_industry_subject"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "관광기업"
-            ]
-          }
-        ],
-        "impact_targets": [],
-        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
-      "id": "1ad6133faa68d04823",
-      "title": "크루지아, 2027년 설 연휴 크루즈 20개 추천",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73122",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "08224584a8afca57a4",
-      "title": "롯데관광, 중국 리버크루즈 독점 판매 지속",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73121",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "376cdc3b9e21e7c24f",
-      "title": "부산관광공사, AI 활용 관광 혁신 추진",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73119",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "66937504a70d8ea64f",
-      "title": "핀에어, 리투아니아 팔랑가 신규 취항",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73118",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "66dca4afaedf039971",
-      "title": "2027년 주목할 폴란드 여행의 매력은?",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73117",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "58deee71b75bc47f2a",
-      "title": "노랑풍선, 휴양지 아닌 뉴욕으로 허니문",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73116",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "44164f254150fcf03d",
-      "title": "제주 MICE업계, G20 정상회의 유치 총력",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73115",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "d15e57c2e532521587",
-      "title": "트리니티항공, 온라인 브랜드샵 오픈",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73114",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "b2780e85238ef855e6",
-      "title": "에어프레미아, 국제항공안전평가 재인증",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73113",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
       "id": "71f0862623945d2088",
       "title": "호시노 리조트 리조나레 괌, 프라이빗 비치 클럽 및 전용 패키지 선보여",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3176513",
@@ -4068,6 +3788,42 @@
       "decision": "exclude"
     },
     {
+      "id": "9ebe2db6ff85cf7cbd",
+      "title": "The Hotel Industry Does Not Need Another AI Revolution. It Needs a Revolution in Thinking.",
+      "url": "https://www.hospitalitynet.org/opinion/4136254/the-hotel-industry-does-not-need-another-ai-revolution-it-needs-a-revolution-in-thinking",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "24e88bbe564a62bac4",
+      "title": "Review Fraud on Booking.com: What Rules Apply to Hotels and When Does Account Closure Become a Risk?",
+      "url": "https://www.hospitalitynet.org/opinion/4136252/review-fraud-on-bookingcom-what-rules-apply-to-hotels-and-when-does-account-closure-become-a-risk",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "f299891c1d3695601c",
       "title": "Stop Calling Your Spa an Amenity",
       "url": "https://www.hospitalitynet.org/opinion/4136231/stop-calling-your-spa-an-amenity",
@@ -4392,42 +4148,6 @@
         "signals": [],
         "impact_targets": [],
         "reason": "일반적인 방법 안내 제목은 실제 산업 변화 뉴스로 간주하지 않습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "424fd5d2e99cef75d9",
-      "title": "Your Best Employees Are Often Carrying Your Worst Processes",
-      "url": "https://www.hospitalitynet.org/opinion/4136057/your-best-employees-are-often-carrying-your-worst-processes",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "bc99edfbcaf1266891",
-      "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
-      "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     }
