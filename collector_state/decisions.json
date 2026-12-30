@@ -1,8 +1,204 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-30T17:30:00+09:00",
+  "checked_at": "2026-12-30T20:02:56+09:00",
   "scope": "successful_sources_this_run",
   "items": [
+    {
+      "id": "81ba70afd3507a640c",
+      "title": "인문으로 ‘인간다움’ 되찾고, 서로 연결되는 공동체 만든다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22945",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "05a34d61d731fba3fe",
+      "title": "강유정 장관, 청년 영화인 만나 ‘한국 영화의 내일’ 묻다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22943",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "7c416f16ac6fd328c3",
+      "title": "강유정 장관, 이스포츠 선수 만나 권익 보호 방안 논의",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22940",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2c7ae714c31b79e0c3",
+      "title": "방한 관광객 역대 최다 2,260만 명 달성 등 문체부 주역 58명에게 특별성과 포상",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22939",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Direct",
+        "decision": "publish",
+        "category": "인바운드",
+        "score": 6,
+        "rules": [
+          "explicit_industry_subject"
+        ],
+        "signals": [
+          {
+            "field": "title",
+            "terms": [
+              "방한관광객"
+            ]
+          }
+        ],
+        "impact_targets": [],
+        "reason": "RSS 제목 또는 설명에서 구체적인 관광산업 대상·사업 신호를 확인했습니다.",
+        "evidence_status": "industry_subject_in_feed"
+      },
+      "decision": "publish"
+    },
+    {
+      "id": "1a3f5b254fe98e1f88",
+      "title": "모두의 일상을 이롭게 이끄는 공공디자인을 조성한다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22938",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1b4c02a7eb8ecf7520",
+      "title": "불법사이트 긴급·접속차단 제도 시행 이후 불법사이트 이용 경험 응답자 74.4%가 이용 중단 또는 감소",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22937",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "c90735717301628619",
+      "title": "국민 10명 중 9명, “한국 사람이라는 것이 자랑스럽다”",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22936",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "65881e8299ce6d7b3d",
+      "title": "‘한중 문화로 가까이 협의체(TF)’ 출범, 문화 교류·협력 넓힌다",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22935",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "fe0d003e5f4c95976d",
+      "title": "‘마약제로 대한민국’을 위한 당신의 선택은? 정부 첫 상호작용(인터랙티브) 영화에서 확인하세요",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22934",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "1c2b4c5e0698cb35d5",
+      "title": "청년의 시선으로 문화정책 함께 만들어 갈 ‘제3기 문체부 2030 청년자문단’ 모집",
+      "url": "http://www.mcst.go.kr/web/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22933",
+      "source_id": "mcst_press",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
     {
       "id": "cb063c28f7172d260f",
       "title": "밤하늘 날아볼까? 빛으로 물든 도시 '서울윈터페스티벌'",
@@ -43,6 +239,80 @@
       "id": "eacbf9388802df6c39",
       "title": "춥다고 집콕? 서울광장서 빙판 돌고 겨울간식 먹방까지!",
       "url": "https://mediahub.seoul.go.kr/archives/2020467",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "52e8009631f0d0d972",
+      "title": "함박눈 내린 밤, 서울광장에서 즐긴 겨울 낭만 '서울 온 아이스'",
+      "url": "https://mediahub.seoul.go.kr/archives/2020497",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "b1334b28b1bf0cfaf6",
+      "title": "무료 전시 보고 빛의 축제까지! 수고한 나에게 연말 나들이 선물, 어때요?",
+      "url": "https://mediahub.seoul.go.kr/archives/2020479",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [
+          "cross_sentence_unproven"
+        ],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "4e80bb750d613a044e",
+      "title": "퇴근 후 만나는 초록빛 힐링…직장인을 위한 '가드닝 클래스' 참여기",
+      "url": "https://mediahub.seoul.go.kr/archives/2020498",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "40db6a8c3a28eb878e",
+      "title": "야외 스케이트장부터 실내 산타마을까지! 아이와 함께 가기 좋은 시청 나들이",
+      "url": "https://mediahub.seoul.go.kr/archives/2020453",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -114,9 +384,9 @@
       "decision": "exclude"
     },
     {
-      "id": "dc0b6fbd2dfba90f0d",
-      "title": "귀여운 캐릭터들의 댄스 챌린지! DDP에 찾아온 겨울 선물 '서울라이트'",
-      "url": "https://mediahub.seoul.go.kr/archives/2020474",
+      "id": "927f969e73321e7d16",
+      "title": "크리스마스가 지나도 괜찮아! 서울의 겨울밤은 아직 반짝인다",
+      "url": "https://mediahub.seoul.go.kr/archives/2020473",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -150,24 +420,6 @@
       "decision": "exclude"
     },
     {
-      "id": "927f969e73321e7d16",
-      "title": "크리스마스가 지나도 괜찮아! 서울의 겨울밤은 아직 반짝인다",
-      "url": "https://mediahub.seoul.go.kr/archives/2020473",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
       "id": "bc1a3e25cb637897ad",
       "title": "창동에서 만난 기술과 상상력…로봇인공지능과학관부터 사진미술관까지",
       "url": "https://mediahub.seoul.go.kr/archives/2020432",
@@ -184,6 +436,24 @@
         "signals": [],
         "impact_targets": [],
         "reason": "다른 산업 기사에서 관광 키워드만으로 영향 관계를 만들지 않습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "dc0b6fbd2dfba90f0d",
+      "title": "귀여운 캐릭터들의 댄스 챌린지! DDP에 찾아온 겨울 선물 '서울라이트'",
+      "url": "https://mediahub.seoul.go.kr/archives/2020474",
+      "source_id": "seoul_culture",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
       },
       "decision": "exclude"
     },
@@ -281,78 +551,6 @@
       "id": "c603c5d72ad7b0aa5e",
       "title": "겨울방학엔 '미스터리 실험실'…서울시립과학관 이색 체험",
       "url": "https://mediahub.seoul.go.kr/archives/2020493",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "6f503b912e0127bd7c",
-      "title": "요즘 천원으로 뭐 하지? '서울광장 스케이트장'에서 겨울 낭만 만끽!",
-      "url": "https://mediahub.seoul.go.kr/archives/2020411",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "e89647a1f0295a8e8b",
-      "title": "연말 나들이로 딱! '서울라이트 DDP' 명당부터 이벤트까지",
-      "url": "https://mediahub.seoul.go.kr/archives/2020462",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1bfad071e8308b8a21",
-      "title": "아이와 함께 가도 대만족! 추위도 잊게 만든 빛의 물결, '서울라이트 광화문'",
-      "url": "https://mediahub.seoul.go.kr/archives/2020451",
-      "source_id": "seoul_culture",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "1fc91947bd9f50b53c",
-      "title": "할머니는 어릴 때 뭐 하고 놀았어요? 가족 시간여행 '서울생활사박물관'",
-      "url": "https://mediahub.seoul.go.kr/archives/2020456",
       "source_id": "seoul_culture",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -2871,37 +3069,6 @@
       "decision": "exclude"
     },
     {
-      "id": "adb084add1479dc605",
-      "title": "에어부산, 국제선 전 노선 대상 프로모션",
-      "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73130",
-      "source_id": "traveldaily",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Direct",
-        "decision": "publish",
-        "category": "항공·숙박",
-        "score": 8,
-        "rules": [
-          "named_company_operating_change"
-        ],
-        "signals": [
-          {
-            "field": "title",
-            "terms": [
-              "에어부산",
-              "국제선"
-            ]
-          }
-        ],
-        "impact_targets": [
-          "관광기업"
-        ],
-        "reason": "관광기업의 이름과 구체적인 운영·매출·노선 변화가 제목에 함께 명시되어 있습니다.",
-        "evidence_status": "industry_subject_in_feed"
-      },
-      "decision": "publish"
-    },
-    {
       "id": "6948626be8c6792e62",
       "title": "목포시, 민선 9기 공약 실행·조직 안정 이끌 2027년 상반기 정기인사 단행",
       "url": "http://www.ttlnews.com/news/articleView.html?idxno=3176848",
@@ -3816,6 +3983,60 @@
       "decision": "exclude"
     },
     {
+      "id": "d8c98497151f9db9f9",
+      "title": "What Is Dead Zoning, and What Should Hotels Do About It?",
+      "url": "https://www.hospitalitynet.org/opinion/4136257/what-is-dead-zoning-and-what-should-hotels-do-about-it",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "2c677ff7891a609768",
+      "title": "Hotels in 2027: Thinner Rates, AI at the Booking Desk and Guests Who Want Quiet",
+      "url": "https://www.hospitalitynet.org/editorial/4136118/hotels-in-2027-thinner-rates-ai-at-the-booking-desk-and-guests-who-want-quiet",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
+      "id": "f299891c1d3695601c",
+      "title": "Stop Calling Your Spa an Amenity",
+      "url": "https://www.hospitalitynet.org/opinion/4136231/stop-calling-your-spa-an-amenity",
+      "source_id": "hospitalitynet",
+      "relevance_evidence": {
+        "rule_version": "0.2",
+        "label": "Irrelevant",
+        "decision": "exclude",
+        "category": null,
+        "score": 0,
+        "rules": [],
+        "signals": [],
+        "impact_targets": [],
+        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
+      },
+      "decision": "exclude"
+    },
+    {
       "id": "f417037660ed9a7a14",
       "title": "How to Choose the Best AI Guest Messaging Software for Hotels in 2027",
       "url": "https://www.hospitalitynet.org/whitepaper/4136256/how-to-choose-the-best-ai-guest-messaging-software-for-hotels-in-2027",
@@ -3911,24 +4132,6 @@
       "id": "24e88bbe564a62bac4",
       "title": "Review Fraud on Booking.com: What Rules Apply to Hotels and When Does Account Closure Become a Risk?",
       "url": "https://www.hospitalitynet.org/opinion/4136252/review-fraud-on-bookingcom-what-rules-apply-to-hotels-and-when-does-account-closure-become-a-risk",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "f299891c1d3695601c",
-      "title": "Stop Calling Your Spa an Amenity",
-      "url": "https://www.hospitalitynet.org/opinion/4136231/stop-calling-your-spa-an-amenity",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
@@ -4127,42 +4330,6 @@
       "id": "efe11c3e8e61bc0d6c",
       "title": "Before You Blame GLP-1, Count the Banquet Plates",
       "url": "https://www.hospitalitynet.org/opinion/4136245/before-you-blame-glp-1-count-the-banquet-plates",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "9684856cb427bd0ac8",
-      "title": "HVS 2026 Canadian Hotel Development Cost Survey",
-      "url": "https://www.hospitalitynet.org/report/4136249/hvs-2026-canadian-hotel-development-cost-survey",
-      "source_id": "hospitalitynet",
-      "relevance_evidence": {
-        "rule_version": "0.2",
-        "label": "Irrelevant",
-        "decision": "exclude",
-        "category": null,
-        "score": 0,
-        "rules": [],
-        "signals": [],
-        "impact_targets": [],
-        "reason": "관광산업에 대한 구체적 대상·영향 근거가 없습니다."
-      },
-      "decision": "exclude"
-    },
-    {
-      "id": "22bf3475a7a271711c",
-      "title": "The Sleep Lab at Equinox Hotel New York as a Decade-Long Pursuit of Better Sleep",
-      "url": "https://www.hospitalitynet.org/opinion/4135639/the-sleep-lab-at-equinox-hotel-new-york-as-a-decade-long-pursuit-of-better-sleep",
       "source_id": "hospitalitynet",
       "relevance_evidence": {
         "rule_version": "0.2",
